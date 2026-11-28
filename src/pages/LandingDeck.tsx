@@ -350,7 +350,7 @@ const LandingDeck = ({ pdfMode: pdfModeProp }: LandingDeckProps = {}) => {
     // В PDF-режиме НЕ грузим Google Drive — это главная причина зависаний экспорта.
     // Используем только локальные аватары; иначе показываем монограмму.
     const driveImage = (id?: string) =>
-      !isPdf && id ? `https://drive.google.com/thumbnail?id=${id}&sz=w400` : undefined;
+      !isPdf && id ? `/reviews/${id}.jpg` : undefined;
 
     // Расширенный парсер: понимает «Точка А:», «ЕГО ТОЧКА А», «МОЯ ТОЧКА Б», варианты с/без двоеточия
     const splitText = (text: string) => {
@@ -1036,7 +1036,7 @@ const LandingDeck = ({ pdfMode: pdfModeProp }: LandingDeckProps = {}) => {
               <div className="flex items-start justify-between gap-4 flex-wrap">
                 <header className="flex items-center gap-4">
                   <img
-                    src="https://drive.google.com/thumbnail?id=1NdDFC31rr5NX_d3zs2PDMQiq-Q4OkCBB&sz=w800"
+                    src="/reviews/1NdDFC31rr5NX_d3zs2PDMQiq-Q4OkCBB.jpg"
                     alt="Юлия"
                     loading="lazy"
                     className="w-14 h-14 md:w-16 md:h-16 rounded-full object-cover border border-background/20 shrink-0"

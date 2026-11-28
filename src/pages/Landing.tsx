@@ -592,7 +592,7 @@ const Landing = () => {
               <div className="flex items-start justify-between gap-4 flex-wrap">
                 <header className="flex items-center gap-4">
                   <img
-                    src="https://drive.google.com/thumbnail?id=1NdDFC31rr5NX_d3zs2PDMQiq-Q4OkCBB&sz=w800"
+                    src="/reviews/1NdDFC31rr5NX_d3zs2PDMQiq-Q4OkCBB.jpg"
                     alt="Юлия"
                     loading="lazy"
                     className="w-14 h-14 md:w-16 md:h-16 rounded-full object-cover border border-background/20 shrink-0"

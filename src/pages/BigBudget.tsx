@@ -10,7 +10,7 @@ import expertPhoto from "@/assets/bigbudget/expert.png";
 import pennyAvatar from "@/assets/bigbudget/penny.png";
 import sheldonAvatar from "@/assets/bigbudget/sheldon.png";
 
-const BIGBUDGET_OG = "https://storage.googleapis.com/gpt-engineer-file-uploads/CEQZIQSuo1TccWnlhIZOGYc4SUe2/social-images/social-1778340347363-Screenshot_2026-05-09_182452.webp";
+const BIGBUDGET_OG = "https://vasyaifin.ru/bigbudget-og.webp";
 const BIGBUDGET_TITLE = "Теория большого бюджета — практикум 2–4 июня";
 const BIGBUDGET_DESC = "Бесплатный практикум по личным финансам от Василия Мещерякова.";
 

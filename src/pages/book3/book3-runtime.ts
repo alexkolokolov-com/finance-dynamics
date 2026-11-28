@@ -20,7 +20,7 @@ const HERO_WORDS: Word[] = [
 ];
 
 const FONTS_HREF =
-  "https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=Jost:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Caveat:wght@600&display=swap";
+  "/fonts/fonts.css";
 const NS = "http://www.w3.org/2000/svg";
 const COL: Record<string, string> = { accent: "var(--accent)", bg: "var(--bg)", ink2: "var(--ink-3)", ink: "var(--ink)" };
 const NAMES: Record<string, string> = {

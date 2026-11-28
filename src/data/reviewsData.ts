@@ -194,7 +194,7 @@ export const reviews: Review[] = [
     results: ["появилась_система", "появился_долгосрочный_план", "доход_вырос"],
     photoId: "1uFb3q9T8BNzclODcbXKv__bk0knFQs2d",
     videoId: "1U4itqrDMfbI6YCnhoHCnIGpXqmR7LJ3G",
-    photoUrl: "https://drive.google.com/file/d/1uFb3q9T8BNzclODcbXKv__bk0knFQs2d/view?usp=drivesdk",
+    photoUrl: "/reviews/1uFb3q9T8BNzclODcbXKv__bk0knFQs2d.jpg",
     videoUrl: "https://clck.ru/3Sby9c",
   },
   {
@@ -240,7 +240,7 @@ export const reviews: Review[] = [
     results: ["появилась_система", "спокойствие_и_контроль", "появился_долгосрочный_план"],
     photoId: "1hdj1nHjxz5HypwVbYbO4lWqQS7Pokfk_",
     videoId: "1KIpO27NhFbXqDNYnO4ZbJtHEZG6elRD9",
-    photoUrl: "https://drive.google.com/file/d/1hdj1nHjxz5HypwVbYbO4lWqQS7Pokfk_/view?usp=drivesdk",
+    photoUrl: "/reviews/1hdj1nHjxz5HypwVbYbO4lWqQS7Pokfk_.jpg",
     videoUrl: "https://clck.ru/3SbyJK",
   },
   {

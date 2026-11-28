@@ -2,7 +2,7 @@ import { useMemo, useState } from "react";
 import { reviews } from "@/data/reviewsData";
 
 const driveImage = (id?: string) =>
-  id ? `https://drive.google.com/thumbnail?id=${id}&sz=w800` : undefined;
+  id ? `/reviews/${id}.jpg` : undefined;
 const driveVideoEmbed = (id?: string) =>
   id ? `https://drive.google.com/file/d/${id}/preview` : undefined;
 

@@ -312,7 +312,7 @@ const LandingDeck2 = ({ pdfMode: pdfModeProp }: LandingDeck2Props = {}) => {
   const renderReviewSlides = (indices: number[], pageStartIdx: number, totalPages: number, firstSlideId?: string) => {
     const isPdf = !!effectivePdfMode;
     const driveImage = (id?: string) =>
-      !isPdf && id ? `https://drive.google.com/thumbnail?id=${id}&sz=w400` : undefined;
+      !isPdf && id ? `/reviews/${id}.jpg` : undefined;
 
     const splitText = (text: string) => {
       const parts: { label?: string; body: string[] }[] = [];
@@ -711,7 +711,7 @@ const LandingDeck2 = ({ pdfMode: pdfModeProp }: LandingDeck2Props = {}) => {
               <div className="flex items-start justify-between gap-4 flex-wrap">
                 <header className="flex items-center gap-4">
                   <img
-                    src="https://drive.google.com/thumbnail?id=1NdDFC31rr5NX_d3zs2PDMQiq-Q4OkCBB&sz=w800"
+                    src="/reviews/1NdDFC31rr5NX_d3zs2PDMQiq-Q4OkCBB.jpg"
                     alt="Юлия"
                     loading="lazy"
                     className="w-14 h-14 md:w-16 md:h-16 rounded-full object-cover border border-background/20 shrink-0"

@@ -1,5 +1,4 @@
 import { useEffect } from "react";
-import { hasCookieConsent, useCookieConsent } from "@/lib/cookieConsent";
 
 const EXP_SRC = "https://abt.s3.yandex.net/expjs/latest/exp.js";
 const COUNTER = "metrika.109783521";
@@ -19,9 +18,7 @@ type VarioqubProps = {
 
 /** Varioqub experiments (Яндекс) — подключается один раз за загрузку страницы. */
 export const Varioqub = ({ antiFlicker = false }: VarioqubProps) => {
-  const accepted = useCookieConsent();
   useEffect(() => {
-    if (!accepted || !hasCookieConsent()) return;
     const w = window;
     const root = document.documentElement;
 
@@ -72,7 +69,7 @@ export const Varioqub = ({ antiFlicker = false }: VarioqubProps) => {
       if (timer) window.clearTimeout(timer);
       root.classList.remove(ANTIFLICKER_CLASS);
     };
-  }, [antiFlicker, accepted]);
+  }, [antiFlicker]);
 
   return null;
 };

@@ -2,15 +2,10 @@ import { useEffect, useRef } from "react";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { acceptCookies, useCookieConsent } from "@/lib/cookieConsent";
-import { startMetrika } from "@/lib/yandexMetrika";
 
 export function CookieNotice() {
   const accepted = useCookieConsent();
   const panel = useRef<HTMLDivElement>(null);
-
-  useEffect(() => {
-    if (accepted) startMetrika();
-  }, [accepted]);
 
   useEffect(() => {
     const element = panel.current;

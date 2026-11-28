@@ -1,6 +1,6 @@
 # Project architecture
 
-- Keep Yandex loaders, Varioqub anti-flicker and goal sends behind the shared cookieConsent gate, with one app-level notice and one Metrika initialization per page load, to prevent pre-consent requests and duplicate counters.
+- Initialize the site Metrika counter only in index.html, keeping the informational cookie notice independent of analytics loaders and goal helpers, to avoid duplicate counter initialization.
 - Use the same scoped legal-document layout for the offer and Markdown legal pages; change presentation without rewriting legal source text.
 
 - Keep book-page editorial content in src/data/book.ts, sourced from the author's manuscript; do not serve the manuscript or invent purchase links, so unpublished content stays private.

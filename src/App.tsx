@@ -33,6 +33,9 @@ import Decisions from "./pages/Decisions.tsx";
 import Event from "./pages/Event.tsx";
 import Negotiations from "./pages/Negotiations.tsx";
 import Oferta from "./pages/Oferta.tsx";
+import Privacy from "./pages/Privacy.tsx";
+import Consent from "./pages/Consent.tsx";
+import ConsentAds from "./pages/ConsentAds.tsx";
 import Reviews from "./pages/Reviews.tsx";
 import NotFound from "./pages/NotFound.tsx";
 import Plan2027 from "./pages/Plan2027.tsx";
@@ -80,6 +83,9 @@ const App = () => (
           <Route path="/event" element={<Event />} />
           <Route path="/negotiations" element={<Negotiations />} />
           <Route path="/oferta" element={<Oferta />} />
+          <Route path="/privacy" element={<Privacy />} />
+          <Route path="/consent" element={<Consent />} />
+          <Route path="/consent-ads" element={<ConsentAds />} />
           <Route path="/reviews" element={<Reviews />} />
           <Route path="/plan2027" element={<Plan2027 />} />
           <Route path="/hr-web" element={<HrWeb />} />

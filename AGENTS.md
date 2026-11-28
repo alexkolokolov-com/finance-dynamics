@@ -1,5 +1,8 @@
 # Project architecture
 
+- Keep Yandex loaders, Varioqub anti-flicker and goal sends behind the shared cookieConsent gate, with one app-level notice and one Metrika initialization per page load, to prevent pre-consent requests and duplicate counters.
+- Use the same scoped legal-document layout for the offer and Markdown legal pages; change presentation without rewriting legal source text.
+
 - Keep book-page editorial content in src/data/book.ts, sourced from the author's manuscript; do not serve the manuscript or invent purchase links, so unpublished content stays private.
 - Register public pages as direct imports and literal Route entries in src/App.tsx so the existing sitemap and prerender scripts discover them automatically.
 - Keep Plan2027 source content and calculation rules in src/data/plan2027.ts, with programme tabs and calculator in focused components so presentation stays separate from testable offer rules.

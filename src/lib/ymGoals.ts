@@ -1,5 +1,6 @@
 // Yandex.Metrika goal helpers + UTM forwarding.
 // Each goal is fired at most once per browser session (sessionStorage).
+import { hasCookieConsent } from "./cookieConsent";
 
 declare global {
   interface Window {
@@ -29,7 +30,7 @@ const TRACKED_PARAMS = [
 ];
 
 const sendGoalOnce = (goal: string) => {
-  if (typeof window === "undefined") return;
+  if (typeof window === "undefined" || !hasCookieConsent()) return;
   const key = STORAGE_PREFIX + goal;
   try {
     if (window.sessionStorage.getItem(key)) return;
@@ -37,6 +38,7 @@ const sendGoalOnce = (goal: string) => {
     // ignore storage errors
   }
   const fire = () => {
+    if (!hasCookieConsent()) return false;
     if (typeof window.ym !== "function") return false;
     window.ym(COUNTER_ID, "reachGoal", goal);
     try {
@@ -51,7 +53,7 @@ const sendGoalOnce = (goal: string) => {
   let attempts = 0;
   const timer = window.setInterval(() => {
     attempts += 1;
-    if (fire() || attempts > 40) window.clearInterval(timer);
+    if (!hasCookieConsent() || fire() || attempts > 40) window.clearInterval(timer);
   }, 250);
 };
 

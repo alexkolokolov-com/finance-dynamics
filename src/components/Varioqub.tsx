@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+import { hasCookieConsent, useCookieConsent } from "@/lib/cookieConsent";
 
 const EXP_SRC = "https://abt.s3.yandex.net/expjs/latest/exp.js";
 const COUNTER = "metrika.109783521";
@@ -18,7 +19,9 @@ type VarioqubProps = {
 
 /** Varioqub experiments (Яндекс) — подключается один раз за загрузку страницы. */
 export const Varioqub = ({ antiFlicker = false }: VarioqubProps) => {
+  const accepted = useCookieConsent();
   useEffect(() => {
+    if (!accepted || !hasCookieConsent()) return;
     const w = window;
     const root = document.documentElement;
 
@@ -42,7 +45,7 @@ export const Varioqub = ({ antiFlicker = false }: VarioqubProps) => {
       }
       root.classList.add(ANTIFLICKER_CLASS);
       const cb = () => root.classList.remove(ANTIFLICKER_CLASS);
-      w.ymab!.antiFlicker = { [COUNTER]: true, callback: cb };
+      w.ymab.antiFlicker = { [COUNTER]: true, callback: cb };
       timer = window.setTimeout(cb, 4000);
     }
 
@@ -56,19 +59,20 @@ export const Varioqub = ({ antiFlicker = false }: VarioqubProps) => {
           const fn = list[list.length - 1];
           if (typeof fn === "function") (fn as (o: unknown) => void)({ flags: {} });
         };
-        if (Array.isArray(w.ymab?.a)) w.ymab!.a!.forEach(cb);
+        const pending = w.ymab?.a;
+        if (Array.isArray(pending)) pending.forEach(cb);
         w.ymab = ((...args: unknown[]) => cb(args)) as Window["ymab"];
         root.classList.remove(ANTIFLICKER_CLASS);
       });
       document.head.appendChild(s);
-      w.ymab!(COUNTER, "init");
+      w.ymab?.(COUNTER, "init");
     }
 
     return () => {
       if (timer) window.clearTimeout(timer);
       root.classList.remove(ANTIFLICKER_CLASS);
     };
-  }, [antiFlicker]);
+  }, [antiFlicker, accepted]);
 
   return null;
 };

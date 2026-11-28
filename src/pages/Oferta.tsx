@@ -5,20 +5,20 @@ import { Footer } from "@/components/sections/Footer";
 
 function H2({ children }: { children: ReactNode }) {
   return (
-    <h2 className="font-chalk chalk-accent text-3xl md:text-4xl mt-12 mb-5">
+    <h2 className="font-display font-semibold tracking-normal text-2xl md:text-3xl mt-12 mb-5">
       {children}
     </h2>
   );
 }
 
 function P({ children }: { children: ReactNode }) {
-  return <p className="chalk-text text-base md:text-lg leading-relaxed mb-4">{children}</p>;
+  return <p className="text-foreground text-base md:text-lg leading-relaxed mb-4">{children}</p>;
 }
 
 function Li({ children }: { children: ReactNode }) {
   return (
-    <li className="flex gap-3 chalk-text text-base md:text-lg leading-relaxed">
-      <span className="chalk-accent shrink-0">•</span>
+    <li className="flex gap-3 text-foreground text-base md:text-lg leading-relaxed">
+      <span className="text-foreground shrink-0">•</span>
       <span>{children}</span>
     </li>
   );
@@ -32,18 +32,18 @@ const Oferta = () => {
   }, []);
 
   return (
-    <main className="bigbudget-theme min-h-screen px-4 py-10 md:py-16 pt-24 md:pt-28">
+    <main className="legal-document min-h-screen bg-card text-foreground font-body">
       <SiteHeader />
-      <div className="mx-auto max-w-3xl blackboard-frame">
-        <article className="blackboard-inner relative px-5 py-10 md:px-14 md:py-14">
+      <div className="mx-auto max-w-3xl px-5 pb-14 pt-28 md:px-10 md:pb-20 md:pt-36">
+        <article className="relative">
           <div className="text-center mb-10">
-            <div className="font-chalk chalk-warm text-xl md:text-2xl mb-3">
+            <div className="font-body text-base md:text-lg mb-3">
               Российская Федерация, г. Раменское · 22.04.2026
             </div>
-            <h1 className="font-chalk chalk-text text-3xl md:text-5xl leading-tight">
-              <span className="chalk-underline">Публичная оферта</span>
+            <h1 className="font-display font-semibold tracking-normal text-3xl md:text-4xl leading-tight">
+              <span className="tracking-normal">Публичная оферта</span>
             </h1>
-            <p className="mt-4 font-chalk chalk-text text-xl md:text-2xl">
+            <p className="mt-4 font-body text-lg md:text-xl">
               на заключение договора возмездного оказания
               <br />
               консультационно-информационных услуг
@@ -52,7 +52,7 @@ const Oferta = () => {
 
           <P>
             Настоящий документ — Публичная оферта — является предложением{" "}
-            <strong className="chalk-accent">
+            <strong className="text-foreground">
               Общества с ограниченной ответственностью «ВАСЯ И ФИНАНСЫ»
             </strong>{" "}
             (ОГРН: 1255000069213, ИНН: 5040197296, КПП: 504001001) в лице Директора
@@ -206,7 +206,7 @@ const Oferta = () => {
             Заказчиком в целях предоставления информации о порядке оказания услуг.
             В случае возникновения технических трудностей Заказчик обязан направить
             сообщение на электронную почту Исполнителя:{" "}
-            <a className="chalk-accent underline" href="mailto:nivz@mail.ru">
+            <a className="text-foreground underline" href="mailto:nivz@mail.ru">
               nivz@mail.ru
             </a>
             .
@@ -335,17 +335,17 @@ const Oferta = () => {
           </P>
           <P>
             7.6. В случае нарушения исключительных прав Исполнителя — штраф{" "}
-            <strong className="chalk-accent">500 000 ₽</strong> за каждый факт
+            <strong className="text-foreground">500 000 ₽</strong> за каждый факт
             нарушения.
           </P>
           <P>
             7.7. В случае предоставления третьим лицам доступа к своему аккаунту —
-            штраф <strong className="chalk-accent">300 000 ₽</strong> за каждый
+            штраф <strong className="text-foreground">300 000 ₽</strong> за каждый
             факт нарушения.
           </P>
           <P>
             7.8. В случае разглашения конфиденциальной информации — штраф{" "}
-            <strong className="chalk-accent">100 000 ₽</strong> за каждый факт
+            <strong className="text-foreground">100 000 ₽</strong> за каждый факт
             нарушения.
           </P>
           <P>
@@ -373,7 +373,7 @@ const Oferta = () => {
           <P>
             8.4. Заявление о возврате денежных средств направляется на электронный
             адрес{" "}
-            <a className="chalk-accent underline" href="mailto:nivz@mail.ru">
+            <a className="text-foreground underline" href="mailto:nivz@mail.ru">
               nivz@mail.ru
             </a>{" "}
             не позднее даты окончания оказания услуг.
@@ -446,7 +446,7 @@ const Oferta = () => {
           </P>
 
           <H2>12. Реквизиты Исполнителя</H2>
-          <div className="chalk-card p-6 md:p-8 space-y-2 chalk-text text-base md:text-lg">
+          <div className="space-y-2 text-foreground text-base md:text-lg leading-relaxed">
             <div>
               Общество с ограниченной ответственностью «ВАСЯ И ФИНАНСЫ» в лице
               Директора Мещерякова Василия Ивановича, действующего на основании
@@ -461,12 +461,12 @@ const Oferta = () => {
             </div>
             <div>
               E-mail:{" "}
-              <a className="chalk-accent underline" href="mailto:nivz@mail.ru">
+              <a className="text-foreground underline" href="mailto:nivz@mail.ru">
                 nivz@mail.ru
               </a>
             </div>
             <div>Телефон: +7 961 526-44-55</div>
-            <div className="pt-3 font-chalk chalk-warm text-xl">Банковские реквизиты:</div>
+            <div className="pt-3 font-display font-semibold tracking-normal text-xl">Банковские реквизиты:</div>
             <div>Банк: АО «ТБанк»</div>
             <div>БИК: 044525974</div>
             <div>Расчётный счёт: 40702810710001942589</div>
@@ -474,7 +474,7 @@ const Oferta = () => {
           </div>
 
           <div className="mt-12 text-center">
-            <a href="/bigbudget" className="btn-chalk">
+            <a href="/bigbudget" className="text-foreground underline underline-offset-4 hover:text-accent">
               ← Вернуться на марафон
             </a>
           </div>

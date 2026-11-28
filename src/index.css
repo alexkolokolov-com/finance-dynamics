@@ -127,6 +127,11 @@
 }
 
 @layer components {
+  .legal-document { overflow-wrap: anywhere; }
+  #root { padding-bottom: var(--cookie-notice-height, 0px); }
+  html { scroll-padding-bottom: var(--cookie-notice-height, 0px); }
+  .cookie-notice { padding-bottom: env(safe-area-inset-bottom, 0px); }
+
   .container-px { @apply px-6 md:px-10 lg:px-16; }
 
   /* Совместимость: больше не «мел», просто тихий текст */

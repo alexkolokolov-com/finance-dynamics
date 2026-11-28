@@ -96,15 +96,19 @@ export const Footer = () => (
         <div>ИНН&nbsp;5040197296</div>
         <div>ОГРН&nbsp;1255000069213</div>
         <a
-          href="https://nivz.getcourse.ru/PDP_Policy"
-          target="_blank"
-          rel="noopener noreferrer"
+          href="/privacy"
           className={linkCls}
         >
           Политика обработки персональных&nbsp;данных
         </a>
         <a href="/oferta" className={linkCls}>
           Оферта
+        </a>
+        <a href="/consent" className={linkCls}>
+          Согласие на обработку персональных&nbsp;данных
+        </a>
+        <a href="/consent-ads" className={linkCls}>
+          Согласие на рекламную&nbsp;рассылку
         </a>
       </div>
     </div>

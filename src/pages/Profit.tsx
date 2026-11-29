@@ -106,7 +106,7 @@ const Profit = () => {
     <main className="min-h-screen bg-background text-foreground">
       <SiteHeader pageNav={profitNav} />
 
-      <header className="relative overflow-hidden bg-background pb-10 pt-28 md:pb-14 md:pt-32">
+      <header className="relative overflow-hidden bg-background pb-10 pt-[146px] md:pb-14">
         {/* Меловой радиальный фон — как на /landing */}
         <div className="pointer-events-none absolute inset-0" style={{ background: "var(--grad-chalk)" }} />
         {/* Динамическая биржевая линия — единый фоновый слой за всем первым экраном */}

@@ -11,6 +11,7 @@ const text = readFileSync(path.join(root, "public/llms.txt"), "utf8").replace(
 
 // Страницы, закрытые от поиска в robots.txt и через noindex.
 const CLOSED = [
+  "/event",
   "/landing2",
   "/landing-deck",
   "/landing-deck-2",

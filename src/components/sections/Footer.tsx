@@ -4,13 +4,9 @@ const services = [
   { href: "/consultations", label: "Консультации" },
   { href: "/landing", label: "Сопровождение «Профит»" },
   { href: "/profit", label: "Курс «Профит»" },
-  { href: "/support-2026", label: "Сопровождение 2026" },
-  { href: "/bigbudget", label: "Марафон" },
   { href: "/corporate", label: "Для компаний" },
   { href: "/lectures", label: "Лекции" },
   { href: "/decisions", label: "Бизнес-решения" },
-  { href: "/negotiations", label: "Переговоры" },
-  { href: "/event", label: "Бизнес-завтрак" },
   { href: "/conference", label: "Конференция" },
 ];
 
@@ -19,7 +15,6 @@ const materials = [
   { href: "/checklist", label: "Чек-лист" },
   { href: "/calculator", label: "Калькулятор" },
   { href: "/reviews", label: "Отзывы" },
-  { href: "/oferta", label: "Оферта" },
 ];
 
 const articles = [

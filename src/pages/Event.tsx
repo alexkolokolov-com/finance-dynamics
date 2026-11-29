@@ -82,7 +82,7 @@ const quoteParagraphs = [
 ];
 
 const Event = () => {
-  usePageMeta({ title: "Бизнес-завтрак", description: "Бизнес-завтрак «Вася и финансы»: живое мероприятие о личных финансах, инвестициях и спокойном отношении к деньгам." });
+  usePageMeta({ title: "Бизнес-завтрак", description: "Бизнес-завтрак «Вася и финансы»: живое мероприятие о личных финансах, инвестициях и спокойном отношении к деньгам.", noindex: true });
   useEffect(() => {
     document.title = "Бизнес-завтрак «Вася и финансы»";
     const desc = document.querySelector('meta[name="description"]');

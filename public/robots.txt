@@ -24,12 +24,11 @@ Disallow: /landing-deck
 Disallow: /landing-deck-2
 Disallow: /traffic
 Disallow: /old
-
 # Завершившиеся офферы
 Disallow: /support-2026
 Disallow: /negotiations
 Disallow: /bigbudget
-
+Disallow: /event
 # Юридические страницы - без поисковой ценности
 Disallow: /oferta
 

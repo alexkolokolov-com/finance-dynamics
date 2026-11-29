@@ -64,7 +64,7 @@ export const HeroProfit = ({ pdfMode = false, ctaTarget = "pricing" }: HeroProfi
   const profitOffsetCls = pdfMode ? "mt-28 md:mt-32" : "";
 
   return (
-    <section className="relative overflow-hidden bg-background pt-28 pb-16 md:pt-32 md:pb-24">
+    <section className="relative overflow-hidden bg-background pt-[146px] pb-16 md:pb-24">
       {/* Меловой радиальный фон */}
       <div
         className="absolute inset-0 pointer-events-none"

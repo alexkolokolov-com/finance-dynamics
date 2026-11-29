@@ -331,7 +331,7 @@ const Consultations = () => {
             </h2>
             <div className="mt-8 flex flex-col md:flex-row md:items-end md:justify-between gap-8">
               <p className="font-serif-display text-xl md:text-2xl leading-snug text-foreground/80 max-w-3xl">
-                Забронируйте консультацию сейчас по&nbsp;выгодной цене и&nbsp;воспользуйтесь ей к&nbsp;концу года — когда будете планировать стратегию на&nbsp;следующий.
+                Забронируйте консультацию сейчас по&nbsp;выгодной цене и&nbsp;воспользуйтесь ею к&nbsp;концу года — когда будете планировать стратегию на&nbsp;следующий.
               </p>
               <BookButton className="shrink-0 w-full md:w-auto" />
             </div>

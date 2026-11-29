@@ -17,7 +17,6 @@ const EXCLUDED = new Set([
   "/landing-deck-2",
   "/traffic",
   "/old",
-  "/oferta",
   // Завершившиеся офферы — закрыты от индексации
   "/support-2026",
   "/negotiations",

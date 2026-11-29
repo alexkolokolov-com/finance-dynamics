@@ -163,10 +163,10 @@ export default function Book3() {
             <div className="acc-i"><button className="acc-b" type="button" aria-expanded="false" aria-controls="p1" id="p1b"><span className="n">I</span><span className="t">Часть 1. Очень нелегкие&nbsp;– первые шаги</span><i className="chev" aria-hidden="true"></i></button>
               <div className="acc-p" id="p1" role="region" aria-labelledby="p1b"><div><div className="in">
                 <div className="chap"><span className="k">Глава 1</span><span className="v">Почему все боятся слова «бюджет» как&nbsp;огня?</span></div>
-                <div className="chap"><span className="k">Глава 2</span><span className="v">Принцип шестерёнок: вечный двигатель ваших финансов<span className="key">Ключевая по&nbsp;мнению автора</span></span></div>
+                <div className="chap"><span className="k">Глава 2</span><span className="v">Принцип шестерёнок: вечный двигатель ваших финансов<span className="key">Ключевая, по&nbsp;мнению автора</span></span></div>
                 <div className="chap"><span className="k">Глава 3</span><span className="v">Ищем серые зоны в&nbsp;расходах</span></div>
                 <div className="chap"><span className="k">Глава 4</span><span className="v">Дерево роста доходов</span></div>
-                <div className="chap"><span className="k">Глава 5</span><span className="v">17&nbsp;способов роста дохода<span className="key">Ключевая по&nbsp;мнению автора</span></span></div>
+                <div className="chap"><span className="k">Глава 5</span><span className="v">17&nbsp;способов роста дохода<span className="key">Ключевая, по&nbsp;мнению автора</span></span></div>
                 <div className="chap"><span className="k">Глава 6</span><span className="v">Денежный поток</span></div>
                 <div className="chap"><span className="k">Глава 7</span><span className="v">Активы для жизни и&nbsp;подушка безопасности</span></div>
                 <div className="chap"><span className="k">Вопросы</span><span className="v">Частые вопросы и&nbsp;ответы&nbsp;— Часть&nbsp;1</span></div>

@@ -63,8 +63,10 @@ const Card = () => {
             >
               <div className="relative w-full max-w-[360px] sm:max-w-[420px] md:max-w-lg aspect-[4/5] mx-auto md:mx-0 overflow-hidden rounded-[1.75rem]">
                 <img
-                  src={vasilyPortrait.url}
+                  src="/images/vasily-hero.webp"
                   alt="Василий Мещеряков"
+                  width={1024}
+                  height={1536}
                   className="absolute inset-0 w-full h-full object-cover object-center scale-[0.9]"
                 />
 

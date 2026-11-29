@@ -18,6 +18,10 @@ const EXCLUDED = new Set([
   "/traffic",
   "/old",
   "/oferta",
+  // Юридические страницы с noindex — в карте сайта их быть не должно
+  "/privacy",
+  "/consent",
+  "/consent-ads",
   // Завершившиеся офферы — закрыты от индексации
   "/support-2026",
   "/negotiations",

@@ -35,9 +35,8 @@ describe("llms.txt", () => {
     }
   });
 
-  it("lists the main public pages", () => {
+  it("lists the main public pages with a trailing slash", () => {
     for (const p of [
-      "/",
       "/consultations",
       "/profit",
       "/corporate",
@@ -49,7 +48,16 @@ describe("llms.txt", () => {
       "/book",
       "/book-3",
     ]) {
-      expect(text).toContain(`](${p})`);
+      expect(text).toContain(`](${p}/)`);
     }
+    // Главная — без слэша в конце.
+    expect(text).toContain("](/)");
+  });
+
+  it("keeps file links without a trailing slash", () => {
+    expect(text).toContain("](/sitemap.xml)");
+    expect(text).toContain("](/robots.txt)");
+    expect(text).not.toContain("](/sitemap.xml/)");
+    expect(text).not.toContain("](/robots.txt/)");
   });
 });

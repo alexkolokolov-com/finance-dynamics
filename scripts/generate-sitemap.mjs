@@ -7,7 +7,9 @@ import { writeFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { BASE_URL, getIndexableRoutes } from "./routes.mjs";
 
-const entries = getIndexableRoutes();
+// Юридические страницы с noindex: страницы собираются как обычно, но в карту сайта не попадают.
+const NOT_IN_SITEMAP = new Set(["/privacy", "/consent", "/consent-ads"]);
+const entries = getIndexableRoutes().filter((e) => !NOT_IN_SITEMAP.has(e.path));
 
 const xml = [
   `<?xml version="1.0" encoding="UTF-8"?>`,

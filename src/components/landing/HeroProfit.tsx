@@ -56,9 +56,12 @@ const outlineStyle: React.CSSProperties = {
   WebkitTextStroke: "2px hsl(var(--foreground))",
 };
 
-type HeroProfitProps = { pdfMode?: boolean; ctaTarget?: string };
+type HeroProfitProps = { pdfMode?: boolean; ctaTarget?: string;
+  /** Общие классы кнопок сайта; закрытые страницы оставляют прежний вид. */
+  unifiedButtons?: boolean;
+};
 
-export const HeroProfit = ({ pdfMode = false, ctaTarget = "pricing" }: HeroProfitProps = {}) => {
+export const HeroProfit = ({ pdfMode = false, ctaTarget = "pricing", unifiedButtons = false }: HeroProfitProps = {}) => {
   // высота, которую занимают кнопки + их верхний отступ (mt-10/14 + py-3 + border):
   // mt-14 ≈ 56px, кнопка ≈ 50px → ~106px. Округляем до 7rem (112px).
   const profitOffsetCls = pdfMode ? "mt-28 md:mt-32" : "";
@@ -117,13 +120,13 @@ export const HeroProfit = ({ pdfMode = false, ctaTarget = "pricing" }: HeroProfi
           <div className="mt-10 md:mt-14 flex flex-wrap gap-3 relative">
             <button
               onClick={() => scrollTo("program")}
-              className="inline-flex items-center gap-2 px-5 py-3 border border-foreground/40 text-foreground font-mono text-xs uppercase tracking-widest hover:bg-foreground hover:text-background transition-colors"
+              className={unifiedButtons ? "btn-secondary" : "inline-flex items-center gap-2 px-5 py-3 border border-foreground/40 text-foreground font-mono text-xs uppercase tracking-widest hover:bg-foreground hover:text-background transition-colors"}
             >
               Программа
             </button>
             <button
               onClick={() => scrollTo(ctaTarget)}
-              className="inline-flex items-center gap-2 px-5 py-3 bg-foreground text-background font-mono text-xs uppercase tracking-widest hover:bg-accent hover:text-accent-foreground transition-colors hard-shadow"
+              className={unifiedButtons ? "btn-primary hard-shadow" : "inline-flex items-center gap-2 px-5 py-3 bg-foreground text-background font-mono text-xs uppercase tracking-widest hover:bg-accent hover:text-accent-foreground transition-colors hard-shadow"}
             >
               Записаться&nbsp;→
             </button>

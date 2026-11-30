@@ -38,7 +38,7 @@ export const HrWebQuiz = () => {
         <img src={cover} alt="HR-специалист спокойно заполняет чек-лист, команда общается за чаем" width={1200} height={896} className="w-full rounded-2xl border border-border bg-card object-cover md:order-last" />
         <div className="min-w-0">
           <h1 className="text-[clamp(2rem,6vw,3.5rem)] font-semibold leading-[1.02]">{nbsp("Индекс финансового спокойствия команды")}</h1>
-          <Button onClick={() => setStep(0)} className={`${ctaClass} mt-8 w-full bg-primary text-primary-foreground hover:bg-accent hover:text-accent-foreground sm:w-auto`}>Пройти диагностику<ArrowRight /></Button>
+          <button type="button" onClick={() => setStep(0)} className="btn-primary mt-8 w-full sm:w-auto">Пройти диагностику<ArrowRight size={16} /></button>
         </div>
       </div>
     );

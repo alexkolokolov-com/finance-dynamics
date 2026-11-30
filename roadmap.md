@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] Кнопки: в src/index.css добавлены btn-primary, btn-primary-inverse, btn-accent, btn-secondary (+ btn-on-dark); кнопки публичных страниц переведены на них, надписи поправлены (Consultations, Lectures, BudgetMethods, Checklist, Blog, Cashback). Проверено на 21 странице при 390/768/1440 px: текст не обрезается, прокрутки вбок нет.
+
 - [x] Читаемость: изменены только указанные акцентные цвета и бледные подписи, исключённые страницы и book3.css сохранены; тексты, размеры и отступы не изменены, 42 теста прошли, на 28 страницах при 390/768/1440 px горизонтальной прокрутки нет.
 
 - [x] SEO/robots: robots.txt переведён на одну группу User-agent (запреты действуют на Googlebot, YandexBot и остальных, Allow убраны); /privacy, /consent, /consent-ads исключены из sitemap; checkout в deploy-pages.yml с fetch-depth: 0 (lastmod = дата правки страницы); ссылки в llms.txt со слэшем на конце; фото первого экрана главной — локальное public/images/vasily-hero.webp. Проверено: sitemap 25 записей без юр. страниц, 42 теста OK, сборка OK, фото грузится с сайта (200, 1024×1536).

@@ -156,10 +156,10 @@ const RequestButton = ({ className = "" }: { className?: string }) => (
     href="https://t.me/Vasily_Mescheryakov"
     target="_blank"
     rel="noopener noreferrer"
-    className={`inline-flex items-center justify-center gap-2 px-8 py-4 bg-foreground text-background font-mono text-xs uppercase tracking-widest hover:bg-accent hover:text-foreground transition-colors hard-shadow ${className}`}
+    className={`btn-primary hard-shadow ${className}`}
   >
     <span>Запросить программу</span>
-    <span className="text-base">→</span>
+    <span>→</span>
   </a>
 );
 
@@ -534,17 +534,17 @@ const Corporate = () => {
                   href="https://t.me/nivz2"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 px-6 py-3 border border-foreground/20 hover:border-accent hover:text-accent transition-colors"
+                  className="btn-secondary"
                 >
                   <Send size={16} strokeWidth={1.5} />
-                  <span className="font-mono text-xs uppercase tracking-widest">Telegram @nivz2</span>
+                  <span>Telegram @nivz2</span>
                 </a>
                 <a
                   href="mailto:nivz@mail.ru"
-                  className="inline-flex items-center justify-center gap-2 px-6 py-3 border border-foreground/20 hover:border-accent hover:text-accent transition-colors"
+                  className="btn-secondary"
                 >
                   <Mail size={16} strokeWidth={1.5} />
-                  <span className="font-mono text-xs uppercase tracking-widest">nivz@mail.ru</span>
+                  <span>nivz@mail.ru</span>
                 </a>
               </div>
             </div>
@@ -570,14 +570,14 @@ const Corporate = () => {
                   href="https://t.me/Vasily_Mescheryakov"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-primary-foreground text-primary font-mono text-xs uppercase tracking-widest hover:bg-accent hover:text-primary-foreground transition-colors"
+                  className="btn-primary-inverse"
                 >
                   <span>Обсудить диагностику</span>
-                  <span className="text-base">→</span>
+                  <span>→</span>
                 </a>
                 <a
                   href="mailto:nivz@mail.ru"
-                  className="inline-flex items-center justify-center gap-2 px-8 py-4 border border-primary-foreground/30 text-primary-foreground font-mono text-xs uppercase tracking-widest hover:bg-primary-foreground/10 transition-colors"
+                  className="btn-secondary btn-on-dark"
                 >
                   <span>Написать на e-mail</span>
                 </a>

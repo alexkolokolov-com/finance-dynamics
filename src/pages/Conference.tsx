@@ -171,7 +171,7 @@ const Conference = () => {
                 </div>
                 <a
                   href="#register"
-                  className="mt-2 inline-flex items-center justify-center gap-2 px-5 py-3 bg-foreground text-background font-mono text-xs uppercase tracking-widest hover:bg-accent hover:text-accent-foreground transition-colors hard-shadow"
+                  className="btn-primary hard-shadow mt-2"
                 >
                   Забронировать место <ArrowRight size={14} />
                 </a>
@@ -432,13 +432,13 @@ const Conference = () => {
               href="https://t.me/Vasily_Mescheryakov"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-foreground text-background font-mono text-xs uppercase tracking-widest hover:bg-accent hover:text-accent-foreground transition-colors hard-shadow"
+              className="btn-primary hard-shadow"
             >
               Зарегистрироваться <ArrowRight size={14} />
             </a>
             <Link
               to="/"
-              className="inline-flex items-center justify-center gap-2 px-6 py-3 border border-foreground/40 font-mono text-xs uppercase tracking-widest hover:border-foreground transition-colors"
+              className="btn-secondary"
             >
               На главную
             </Link>

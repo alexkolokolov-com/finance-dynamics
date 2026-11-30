@@ -115,13 +115,12 @@ const BookButton = ({
 }) => {
   const content = (
     <>
-      <span>Забронировать</span>
-      <span className="font-body italic normal-case text-sm opacity-90">: заранее</span>
-      <span className="text-base">→</span>
+      <span>Забронировать заранее</span>
+      <span>→</span>
     </>
   );
 
-  const baseClasses = `inline-flex items-center justify-center gap-2 px-8 py-4 bg-foreground text-background font-mono text-xs uppercase tracking-widest hover:bg-accent hover:text-foreground transition-colors ${className}`;
+  const baseClasses = `btn-primary ${className}`;
 
   if (href) {
     return (

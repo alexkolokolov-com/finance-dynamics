@@ -162,6 +162,64 @@
     @apply font-display font-semibold leading-none;
     font-feature-settings: "tnum";
   }
+
+  /* Три вида кнопок сайта: тёмная, терракотовая, с рамкой */
+  .btn-primary,
+  .btn-primary-inverse,
+  .btn-accent,
+  .btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 48px;
+    padding: 12px 28px;
+    border-radius: 12px;
+    border: 1px solid;
+    font-family: 'Google Sans', system-ui, sans-serif;
+    font-size: 16px;
+    line-height: 1.2;
+    font-weight: 500;
+    text-transform: none;
+    letter-spacing: normal;
+    transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+  }
+  @media (min-width: 768px) {
+    .btn-primary,
+    .btn-primary-inverse,
+    .btn-accent,
+    .btn-secondary { min-height: 52px; }
+  }
+
+  .btn-primary {
+    background-color: hsl(var(--foreground));
+    border-color: hsl(var(--foreground));
+    color: hsl(var(--background));
+  }
+  .btn-primary:hover { background-color: hsl(var(--foreground) / 0.88); }
+
+  .btn-primary-inverse {
+    background-color: hsl(var(--background));
+    border-color: hsl(var(--background));
+    color: hsl(var(--foreground));
+  }
+
+  .btn-accent {
+    background-color: hsl(var(--accent));
+    border-color: hsl(var(--accent));
+    color: #FFFFFF;
+  }
+  .btn-accent:hover { background-color: #9F442D; }
+
+  .btn-secondary {
+    border-color: #CFC6B8;
+    color: hsl(var(--foreground));
+  }
+  .btn-secondary:hover { border-color: hsl(var(--foreground)); }
+  .btn-secondary.btn-on-dark {
+    border-color: hsl(var(--background) / 0.5);
+    color: hsl(var(--background));
+  }
 }
 
 @layer utilities {

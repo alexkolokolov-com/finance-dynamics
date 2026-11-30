@@ -83,16 +83,16 @@ const BudgetMethods = () => {
               href={YT_URL}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-2 px-5 py-3 bg-foreground text-background font-mono text-xs uppercase tracking-widest hover:bg-accent hover:text-accent-foreground transition-colors"
+              className="btn-primary"
             >
               <Youtube size={14} />
-              смотреть на youtube
+              Смотреть на YouTube
             </a>
             <a
               href="#list"
-              className="inline-flex items-center gap-2 px-5 py-3 border border-foreground/30 font-mono text-xs uppercase tracking-widest hover:border-accent hover:text-accent transition-colors"
+              className="btn-secondary"
             >
-              читать список →
+              Читать список →
             </a>
           </div>
         </div>

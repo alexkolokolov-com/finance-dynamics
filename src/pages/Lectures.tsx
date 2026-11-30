@@ -74,11 +74,10 @@ const RequestButton = ({ className = "" }: { className?: string }) => (
     trigger={
       <button
         type="button"
-        className={`inline-flex items-center justify-center gap-2 px-8 py-4 bg-foreground text-background font-mono text-xs uppercase tracking-widest hover:bg-accent hover:text-foreground transition-colors ${className}`}
+        className={`btn-primary ${className}`}
       >
         <span>Оставить заявку</span>
-        <span className="font-body italic normal-case text-sm opacity-90">: обсудить</span>
-        <span className="text-base">→</span>
+        <span>→</span>
       </button>
     }
   />

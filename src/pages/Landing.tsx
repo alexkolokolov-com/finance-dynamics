@@ -155,7 +155,7 @@ const Landing = () => {
     <main className="physics-theme min-h-screen">
       <SiteHeader pageNav={landingPageNav} />
       {/* ============== HERO ============== */}
-      <HeroProfit />
+      <HeroProfit unifiedButtons />
 
       {/* ============== AUDIENCE ============== */}
       <section className="relative py-20 md:py-28 border-t border-foreground/10">
@@ -571,7 +571,7 @@ const Landing = () => {
                 href="https://nivz.getcourse.ru/diagnostic"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-foreground text-background font-mono text-xs uppercase tracking-widest hover:bg-accent hover:text-accent-foreground transition-colors"
+                className="btn-primary"
               >
                 Оставить заявку →
               </a>
@@ -614,7 +614,7 @@ const Landing = () => {
                   href="https://clck.ru/3SffWb"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 px-4 py-2.5 bg-accent text-accent-foreground font-mono text-[11px] uppercase tracking-widest hover:opacity-90 transition-opacity"
+                  className="btn-accent"
                 >
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden>
                     <path d="M8 5v14l11-7z" />
@@ -728,7 +728,7 @@ const Landing = () => {
               <div className="mt-10 flex justify-center">
               <a
                   href="#pricing"
-                  className="inline-flex items-center gap-2 px-7 py-4 bg-accent text-accent-foreground font-mono text-xs uppercase tracking-widest hover:bg-background hover:text-foreground transition-colors"
+                  className="btn-accent"
                 >
                   к тарифам →
                 </a>

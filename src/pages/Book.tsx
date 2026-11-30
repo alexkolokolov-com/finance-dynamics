@@ -1,7 +1,6 @@
 import { ArrowDown, BookOpen, Check } from "lucide-react";
 import { SiteHeader, type HeaderNavLink } from "@/components/SiteHeader";
 import { Footer } from "@/components/sections/Footer";
-import { Button } from "@/components/ui/button";
 import { book, bookChapters } from "@/data/book";
 import { usePageMeta } from "@/hooks/usePageMeta";
 import { nbsp } from "@/lib/nbsp";
@@ -32,7 +31,7 @@ const Book = () => {
               <span className="badge-tag mb-6 hidden md:inline-flex"><BookOpen size={16} className="text-accent" />Книга</span>
               <h1 className="font-display text-4xl font-semibold leading-[1.02] tracking-normal md:text-5xl lg:text-7xl">{nbsp(book.title)}</h1>
               <p className="mt-4 max-w-lg text-lg leading-snug md:mt-6 md:text-2xl">{nbsp(book.lead)}</p>
-              <Button asChild size="lg" className="mt-5 h-auto min-h-14 w-full whitespace-normal px-7 py-4 text-base sm:w-auto md:mt-8"><a href="#contents">{nbsp("Смотреть содержание")}<ArrowDown /></a></Button>
+              <a href="#contents" className="btn-primary mt-5 w-full sm:w-auto md:mt-8">{nbsp("Смотреть содержание")}<ArrowDown size={16} /></a>
             </div>
           </div>
         </section>

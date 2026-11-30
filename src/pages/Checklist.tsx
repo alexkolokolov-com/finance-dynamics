@@ -178,16 +178,16 @@ const Checklist = () => {
               href={pdfHref}
               download="checklist-finance-family.pdf"
               onClick={handlePdfDownload}
-              className="inline-flex items-center gap-2 px-5 py-3 bg-foreground text-background font-mono text-xs uppercase tracking-widest hover:bg-accent hover:text-accent-foreground transition-colors"
+              className="btn-primary"
             >
               <Download size={14} />
-              скачать pdf
+              Скачать PDF
             </a>
             <a
               href="#blocks"
-              className="inline-flex items-center gap-2 px-5 py-3 border border-foreground/30 font-mono text-xs uppercase tracking-widest hover:border-accent hover:text-accent transition-colors"
+              className="btn-secondary"
             >
-              читать онлайн →
+              Читать онлайн →
             </a>
           </div>
         </div>

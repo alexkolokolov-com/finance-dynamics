@@ -54,20 +54,20 @@ const Eyebrow = ({ children }: { children: React.ReactNode }) => (
 );
 
 const GoldBtn = ({ href, onClick, children, block }: { href?: string; onClick?: () => void; children: React.ReactNode; block?: boolean }) => {
-  const cls = `inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-accent text-accent-foreground font-display font-semibold text-sm tracking-wide rounded-md hard-shadow ${block ? "w-full" : ""}`;
+  const cls = `btn-accent hard-shadow ${block ? "w-full" : ""}`;
   if (href) return <a href={href} onClick={onClick} className={cls}>{children}</a>;
   return <button type="button" onClick={onClick} className={cls}>{children}</button>;
 };
 
 const DarkBtn = ({ href, onClick, children, block }: { href?: string; onClick?: () => void; children: React.ReactNode; block?: boolean }) => {
-  const cls = `inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-foreground text-background font-display font-semibold text-sm tracking-wide rounded-md hover:bg-foreground/85 transition-colors ${block ? "w-full" : ""}`;
+  const cls = `btn-primary ${block ? "w-full" : ""}`;
   if (href) return <a href={href} onClick={onClick} className={cls}>{children}</a>;
   return <button type="button" onClick={onClick} className={cls}>{children}</button>;
 };
 
 
 const LightBtn = ({ href, onClick, children, block, type }: { href?: string; onClick?: () => void; children: React.ReactNode; block?: boolean; type?: "submit" | "button" }) => {
-  const cls = `inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-background text-foreground border border-foreground/25 font-display font-semibold text-sm tracking-wide rounded-md hover:border-foreground transition-colors ${block ? "w-full" : ""}`;
+  const cls = `btn-secondary bg-background ${block ? "w-full" : ""}`;
   if (type === "submit") return <button type="submit" onClick={onClick} className={cls}>{children}</button>;
   return <a href={href} onClick={onClick} className={cls}>{children}</a>;
 };

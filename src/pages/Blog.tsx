@@ -23,7 +23,7 @@ const Blog = () => {
         <div className="container-px max-w-7xl mx-auto relative">
           <div className="animate-fade-up">
             <h1 className="font-serif-display font-semibold leading-[0.95] tracking-tight text-[clamp(2.5rem,8vw,6rem)]">
-              <span className="italic font-normal">Блог</span>.
+              <span className="italic font-normal">Блог</span>
             </h1>
             <p className="mt-8 font-serif-display text-xl md:text-2xl leading-snug text-foreground/80 max-w-3xl">
               Заметки, инструменты и&nbsp;разборы — то, что помогает увидеть деньги

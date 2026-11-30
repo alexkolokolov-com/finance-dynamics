@@ -7,7 +7,6 @@ import { ProfitLevels } from "@/components/landing/ProfitLevels";
 import { InlineReviewGrid, InlineReviewPair } from "@/components/landing/InlineReviews";
 import { CardAbout } from "@/components/sections/CardAbout";
 import { Footer } from "@/components/sections/Footer";
-import { Button } from "@/components/ui/button";
 import { nbsp } from "@/lib/nbsp";
 import { usePageMeta } from "@/hooks/usePageMeta";
 import { appendStoredParams } from "@/lib/ymGoals";
@@ -179,11 +178,8 @@ const Profit = () => {
               <p className="mt-4 max-w-2xl font-body text-base leading-relaxed text-foreground/80 md:text-lg">{nbsp("Заполните короткую анкету и мы свяжемся с вами в течение суток.")}</p>
             </div>
             <div className="flex flex-col items-start gap-4">
-              <Button asChild size="lg" className="h-14 rounded-none bg-foreground px-9 text-lg text-background hover:bg-accent hover:text-accent-foreground [&_svg]:size-5">
-                <a href="https://nivz.getcourse.ru/reservation" target="_blank" rel="noopener noreferrer" onClick={trackedHref}>
-                  {nbsp("Заполнить анкету")} <ArrowUpRight aria-hidden="true" />
-                </a>
-              </Button>
+              <a href="https://nivz.getcourse.ru/reservation" target="_blank" rel="noopener noreferrer" onClick={trackedHref} className="btn-primary">
+                  {nbsp("Заполнить анкету")} <ArrowUpRight size={16} aria-hidden="true" /></a>
               <p className="font-body text-base font-semibold text-foreground/70">{nbsp("Предложение доступно до 10 октября")}</p>
             </div>
           </article>
@@ -231,9 +227,7 @@ const Profit = () => {
         <div className="container-px mx-auto max-w-7xl">
           <div className="bg-board p-8 text-center md:p-14">
             <h2 className="mx-auto max-w-4xl font-display text-4xl font-semibold leading-none text-background md:text-6xl">{nbsp("Выберите задачу, с которой хотите начать")}</h2>
-            <Button asChild size="lg" className="mt-9 rounded-none bg-accent px-7 text-accent-foreground hover:bg-background hover:text-foreground">
-              <a href="#levels">{nbsp("Посмотреть ступени")}</a>
-            </Button>
+            <a href="#levels" className="btn-accent mt-9">{nbsp("Посмотреть ступени")}</a>
           </div>
         </div>
       </section>

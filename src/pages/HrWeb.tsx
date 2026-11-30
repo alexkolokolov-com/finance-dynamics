@@ -2,7 +2,6 @@ import { ExpertPhotoBadge } from "@/components/ExpertPhotoBadge";
 import { ArrowRight, Briefcase, CalendarDays } from "lucide-react";
 import { SiteHeader, type HeaderNavLink } from "@/components/SiteHeader";
 import { Footer } from "@/components/sections/Footer";
-import { Button } from "@/components/ui/button";
 import { CardAbout, type FactCard } from "@/components/sections/CardAbout";
 import { HrWebRegisterForm } from "@/components/hrweb/HrWebRegisterForm";
 import { WellbeingSprout } from "@/components/hrweb/WellbeingSprout";
@@ -28,7 +27,6 @@ const pageNav: HeaderNavLink[] = [
   { href: "#program", label: "Программа", id: "program" },
   { href: "#registration", label: "Регистрация", id: "registration", cta: true },
 ];
-const ctaClass = "h-auto min-h-14 whitespace-normal rounded-none bg-primary px-8 py-4 text-base text-primary-foreground hover:bg-accent hover:text-accent-foreground";
 const sectionClass = "container-px mx-auto max-w-7xl py-12 md:py-16";
 const expertFacts: FactCard[] = [
   { kind: "bio", label: "карьера", title: "Procter & Gamble", sub: nbsp("Директор по продажам (Band 3)"), icon: Briefcase },
@@ -60,7 +58,7 @@ const HrWeb = () => {
               </div>
               <h1 className="text-[clamp(2rem,9vw,2.75rem)] md:text-[clamp(2.5rem,5.5vw,4.5rem)] font-semibold leading-[0.98] tracking-normal">{nbsp("Финансовое благополучие")} <span className="font-normal italic">сотрудников</span></h1>
               <p className="mt-4 max-w-xl text-lg leading-snug md:mt-6 md:text-2xl">{nbsp(`${hrWebOffer.subtitle.split(". ")[0]}.`)}</p>
-              <Button asChild className={`${ctaClass} mt-5 w-full sm:w-auto md:mt-8`}><a href="#registration">Зарегистрироваться<ArrowRight /></a></Button>
+              <a href="#registration" className="btn-primary mt-5 w-full sm:w-auto md:mt-8">Зарегистрироваться<ArrowRight size={16} /></a>
             </div>
           </div>
         </section>

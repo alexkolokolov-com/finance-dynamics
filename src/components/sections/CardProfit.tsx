@@ -34,10 +34,10 @@ export const CardProfit = () => {
           </div>
           <Link
             to="/landing"
-            className="shrink-0 inline-flex items-center justify-center gap-2 px-8 py-4 bg-foreground text-background font-mono text-xs uppercase tracking-widest hover:bg-accent hover:text-foreground transition-colors"
+            className="btn-primary shrink-0"
           >
             <span>Подробнее</span>
-            <span className="text-base">→</span>
+            <span>→</span>
           </Link>
         </div>
 

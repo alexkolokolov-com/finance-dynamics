@@ -296,7 +296,7 @@ export const HorizonQuiz = () => {
             <button
               type="button"
               onClick={() => setStarted(true)}
-              className="mt-6 inline-flex items-center justify-center px-7 py-4 rounded-full bg-accent text-background font-body text-[15px] font-medium hover:bg-foreground transition-colors"
+              className="btn-accent mt-6"
             >
               {nbsp("Начать")}
             </button>

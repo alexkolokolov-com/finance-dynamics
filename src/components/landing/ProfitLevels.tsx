@@ -1,6 +1,5 @@
 import type { ReactNode } from "react";
 import { ArrowUpRight, Check } from "lucide-react";
-import { Button } from "@/components/ui/button";
 import { appendStoredParams } from "@/lib/ymGoals";
 import { nbsp } from "@/lib/nbsp";
 import { profitLevels, type ProfitLevel } from "@/data/profitLevels";
@@ -24,11 +23,8 @@ const LevelCard = ({ level, programLink, tariffHref }: { level: ProfitLevel; pro
       <h3 className="mt-2 font-display text-4xl font-semibold leading-none md:text-5xl">{nbsp(level.title)}</h3>
       <p className="mt-5 max-w-xl font-body text-lg leading-relaxed text-foreground/75">{nbsp(level.description)}</p>
       <div className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-4">
-        <Button asChild size="lg" className="rounded-none px-6">
-          <a href={tariffHref ?? level.href} target="_blank" rel="noopener noreferrer" onClick={trackedHref}>
-            {nbsp("Выбрать тариф")} <ArrowUpRight aria-hidden="true" />
-          </a>
-        </Button>
+        <a href={tariffHref ?? level.href} target="_blank" rel="noopener noreferrer" onClick={trackedHref} className="btn-primary">
+            {nbsp("Выбрать тариф")} <ArrowUpRight size={16} aria-hidden="true" /></a>
         {programLink && (
           <a
             href={`#level${level.number}-program`}
@@ -77,11 +73,8 @@ export const ProfitLevels = ({ programLink = false, tariffHref, afterIntro }: { 
           <h3 className="mt-3 max-w-4xl font-display text-4xl font-semibold leading-none text-background md:text-6xl">{nbsp("От шаблона бюджета до инвестиций и долгосрочного плана")}</h3>
           <p className="mt-6 font-body text-xl text-background/75">{nbsp("11 недель + личная консультация Василия")}</p>
         </div>
-        <Button asChild size="lg" className="rounded-none bg-accent px-6 text-accent-foreground hover:bg-background hover:text-foreground">
-          <a href="https://nivz.getcourse.ru/profit_level3" target="_blank" rel="noopener noreferrer" onClick={trackedHref}>
-            {nbsp("Выбрать тариф")} <ArrowUpRight aria-hidden="true" />
-          </a>
-        </Button>
+        <a href="https://nivz.getcourse.ru/profit_level3" target="_blank" rel="noopener noreferrer" onClick={trackedHref} className="btn-accent">
+            {nbsp("Выбрать тариф")} <ArrowUpRight size={16} aria-hidden="true" /></a>
       </article>
     </div>
   </section>

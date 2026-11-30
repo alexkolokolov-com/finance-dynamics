@@ -49,10 +49,10 @@ const Card = () => {
               <div className="hidden md:block mt-8 md:mt-10">
                 <Link
                   to="/consultations"
-                  className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-foreground text-background font-mono text-xs uppercase tracking-widest hover:bg-accent hover:text-foreground transition-colors"
+                  className="btn-primary"
                 >
                   <span>Записаться на&nbsp;консультацию</span>
-                  <span className="text-base">→</span>
+                  <span>→</span>
                 </Link>
               </div>
             </div>
@@ -76,10 +76,10 @@ const Card = () => {
               <div className="md:hidden mt-6 w-full max-w-[360px] sm:max-w-[420px] mx-auto">
                 <Link
                   to="/consultations"
-                  className="flex w-full items-center justify-center gap-2 px-6 py-4 bg-foreground text-background font-mono text-xs uppercase tracking-widest hover:bg-accent hover:text-foreground transition-colors"
+                  className="btn-primary w-full"
                 >
                   <span>Записаться на&nbsp;консультацию</span>
-                  <span className="text-base">→</span>
+                  <span>→</span>
                 </Link>
               </div>
             </div>

@@ -174,13 +174,13 @@ const Decisions = () => {
               <div className="mt-10 flex flex-wrap gap-3">
                 <a
                   href="#mistakes"
-                  className="inline-flex items-center gap-2 px-5 py-3 bg-foreground text-background font-mono text-xs uppercase tracking-widest hover:bg-accent hover:text-accent-foreground transition-colors hard-shadow"
+                  className="btn-primary hard-shadow"
                 >
                   Показать ошибки
                 </a>
                 <a
                   href="#method"
-                  className="inline-flex items-center gap-2 px-5 py-3 border border-foreground/40 text-foreground font-mono text-xs uppercase tracking-widest hover:border-accent hover:text-accent transition-colors"
+                  className="btn-secondary"
                 >
                   Как их&nbsp;не&nbsp;повторять
                 </a>
@@ -373,7 +373,7 @@ const Decisions = () => {
               <div className="col-span-12 md:col-span-4 md:text-right">
                 <a
                   href="/consultations"
-                  className="inline-flex items-center gap-2 px-6 py-4 bg-accent text-accent-foreground font-mono text-xs uppercase tracking-widest hover:bg-background hover:text-foreground transition-colors"
+                  className="btn-accent"
                 >
                   Записаться на консультацию →
                 </a>

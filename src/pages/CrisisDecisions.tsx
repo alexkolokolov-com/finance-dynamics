@@ -502,7 +502,7 @@ const CrisisDecisions = () => {
             target="_blank"
             rel="noopener noreferrer"
             onClick={handleDiagnosticClick}
-            className="mt-8 inline-flex items-center rounded-full bg-accent text-accent-foreground font-body font-semibold text-sm uppercase tracking-[0.08em] px-8 py-4 hover:bg-background hover:text-foreground transition-colors"
+            className="btn-accent mt-8"
           >
             Записаться на&nbsp;диагностику
           </a>

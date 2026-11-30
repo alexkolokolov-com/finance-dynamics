@@ -359,7 +359,7 @@ const CrisisDecisions = () => {
           <blockquote className="pl-6 border-l-4 border-accent font-display font-semibold leading-[1.35] text-[clamp(1.3rem,2.6vw,1.8rem)]">
             Количество решений растёт&nbsp;—{" "}
             <span className="italic font-normal text-accent">
-              качество каждого следующего падает
+              качество каждого следующего&nbsp;падает
             </span>
             .
           </blockquote>

@@ -340,7 +340,7 @@ const FinancialPlan = () => {
           <h1 className="font-display font-semibold leading-[1.08] tracking-tight text-[clamp(2rem,5.4vw,3.6rem)]">
             Вы&nbsp;заработали деньги. Теперь главное –{" "}
             <span className="italic font-normal text-accent">
-              не&nbsp;потерять их
+              не&nbsp;потерять&nbsp;их
             </span>
           </h1>
           <p className="mt-6 font-body text-lg md:text-xl leading-relaxed text-foreground/75 max-w-2xl mx-auto">

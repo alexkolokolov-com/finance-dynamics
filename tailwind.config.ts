@@ -12,9 +12,9 @@ export default {
     },
     extend: {
       fontFamily: {
-        display: ['Outfit', 'system-ui', 'sans-serif'],
-        body: ['Figtree', 'system-ui', 'sans-serif'],
-        mono: ['Figtree', 'system-ui', 'sans-serif'],
+        display: ['Google Sans', 'system-ui', 'sans-serif'],
+        body: ['Google Sans', 'system-ui', 'sans-serif'],
+        mono: ['Google Sans', 'system-ui', 'sans-serif'],
       },
       colors: {
         border: "hsl(var(--border))",

@@ -276,7 +276,7 @@ export default function PuzzleWeeks({ variant = "default", forceProgress, title 
             aria-hidden
             className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center text-center px-4"
             style={{
-              fontFamily: "'Space Grotesk', system-ui, sans-serif",
+              fontFamily: "'Google Sans', system-ui, sans-serif",
               fontWeight: 700,
               letterSpacing: "-0.04em",
               lineHeight: 1,

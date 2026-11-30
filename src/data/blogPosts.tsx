@@ -38,16 +38,16 @@ const budgetIllustration = (
     ))}
     <line x1="140" y1="20" x2="140" y2="180" stroke="hsl(var(--foreground))" strokeWidth="1" opacity="0.35" />
     <line x1="220" y1="20" x2="220" y2="180" stroke="hsl(var(--foreground))" strokeWidth="1" opacity="0.35" />
-    <text x="100" y="42" fontFamily="Figtree, sans-serif" fontSize="11" fill="hsl(var(--foreground))" textAnchor="middle">доходы</text>
-    <text x="180" y="42" fontFamily="Figtree, sans-serif" fontSize="11" fill="hsl(var(--foreground))" textAnchor="middle">расходы</text>
-    <text x="260" y="42" fontFamily="Figtree, sans-serif" fontSize="11" fill="hsl(var(--foreground))" textAnchor="middle">сбережения</text>
-    <text x="100" y="78" fontFamily="Figtree, sans-serif" fontSize="13" fill="hsl(var(--foreground))" textAnchor="middle">120 000 ₽</text>
-    <text x="180" y="78" fontFamily="Figtree, sans-serif" fontSize="13" fill="hsl(var(--foreground))" textAnchor="middle">85 000 ₽</text>
-    <text x="260" y="78" fontFamily="Figtree, sans-serif" fontSize="13" fill="hsl(var(--accent))" textAnchor="middle">+35 000 ₽</text>
-    <text x="100" y="113" fontFamily="Figtree, sans-serif" fontSize="13" fill="hsl(var(--foreground))" textAnchor="middle">95 000 ₽</text>
-    <text x="180" y="113" fontFamily="Figtree, sans-serif" fontSize="13" fill="hsl(var(--foreground))" textAnchor="middle">70 000 ₽</text>
-    <text x="260" y="113" fontFamily="Figtree, sans-serif" fontSize="13" fill="hsl(var(--accent))" textAnchor="middle">+25 000 ₽</text>
-    <text x="180" y="155" fontFamily="Figtree, sans-serif" fontSize="44" fill="hsl(var(--accent))" textAnchor="middle">19</text>
+    <text x="100" y="42" fontFamily="Google Sans, sans-serif" fontSize="11" fill="hsl(var(--foreground))" textAnchor="middle">доходы</text>
+    <text x="180" y="42" fontFamily="Google Sans, sans-serif" fontSize="11" fill="hsl(var(--foreground))" textAnchor="middle">расходы</text>
+    <text x="260" y="42" fontFamily="Google Sans, sans-serif" fontSize="11" fill="hsl(var(--foreground))" textAnchor="middle">сбережения</text>
+    <text x="100" y="78" fontFamily="Google Sans, sans-serif" fontSize="13" fill="hsl(var(--foreground))" textAnchor="middle">120 000 ₽</text>
+    <text x="180" y="78" fontFamily="Google Sans, sans-serif" fontSize="13" fill="hsl(var(--foreground))" textAnchor="middle">85 000 ₽</text>
+    <text x="260" y="78" fontFamily="Google Sans, sans-serif" fontSize="13" fill="hsl(var(--accent))" textAnchor="middle">+35 000 ₽</text>
+    <text x="100" y="113" fontFamily="Google Sans, sans-serif" fontSize="13" fill="hsl(var(--foreground))" textAnchor="middle">95 000 ₽</text>
+    <text x="180" y="113" fontFamily="Google Sans, sans-serif" fontSize="13" fill="hsl(var(--foreground))" textAnchor="middle">70 000 ₽</text>
+    <text x="260" y="113" fontFamily="Google Sans, sans-serif" fontSize="13" fill="hsl(var(--accent))" textAnchor="middle">+25 000 ₽</text>
+    <text x="180" y="155" fontFamily="Google Sans, sans-serif" fontSize="44" fill="hsl(var(--accent))" textAnchor="middle">19</text>
     <line x1="316" y1="100" x2="338" y2="78" stroke="hsl(var(--foreground))" strokeWidth="2" strokeLinecap="round" />
     <circle cx="338" cy="78" r="4" fill="hsl(var(--accent))" stroke="hsl(var(--foreground))" strokeWidth="1.5" />
   </svg>

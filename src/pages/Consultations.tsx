@@ -258,8 +258,8 @@ const Consultations = () => {
           <div className="font-mono text-xs uppercase tracking-widest text-accent mb-6 animate-fade-up">
             Для кого
           </div>
-          <h2 className="font-serif-display font-semibold leading-[0.95] tracking-tight text-4xl md:text-6xl animate-fade-up max-w-4xl">
-            Типовые запросы, с которыми&nbsp;приходят
+          <h2 className="font-serif-display font-semibold leading-[0.95] tracking-tight text-4xl md:text-6xl animate-fade-up max-w-4xl text-balance">
+            Типовые запросы, с&nbsp;которыми приходят
           </h2>
 
           <div className="mt-12 grid grid-cols-1 sm:grid-cols-2 gap-6 lg:gap-8">

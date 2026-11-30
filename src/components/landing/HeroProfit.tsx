@@ -48,7 +48,7 @@ const ChartLine = ({ className = "" }: { className?: string }) => (
 );
 
 const outlineStyle: React.CSSProperties = {
-  fontFamily: "'Space Grotesk', system-ui, sans-serif",
+  fontFamily: "'Google Sans', system-ui, sans-serif",
   fontWeight: 700,
   letterSpacing: "-0.04em",
   lineHeight: 0.85,

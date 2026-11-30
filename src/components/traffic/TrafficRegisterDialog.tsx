@@ -75,7 +75,7 @@ export const TrafficRegisterDialog = ({
     <base target="_parent" />
     <link href="/fonts/fonts.css" rel="stylesheet" />
     <style>
-      html,body{margin:0;padding:0;background:transparent;color:#1a1a1a;font-family:'Inter',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;-webkit-font-smoothing:antialiased;}
+      html,body{margin:0;padding:0;background:transparent;color:#1a1a1a;font-family:'Google Sans',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;-webkit-font-smoothing:antialiased;}
       body{padding:8px 4px 16px;}
       form,.gc-widget,.gc-form{max-width:100% !important;}
       input[type="text"],input[type="email"],input[type="tel"],input:not([type="checkbox"]):not([type="radio"]):not([type="submit"]){

@@ -1,7 +1,7 @@
 /* Лендинг книги «Ленивый бюджет» — страница /book-3.
    Все стили изолированы под .lb3 и не влияют на остальной сайт.
    Перенесено 1:1 из HTML-версии. Не менять без необходимости.
-   Шрифты (Golos Text, Jost, Caveat) подключает book3-runtime.ts. */
+   Шрифты (Google Sans, Caveat) подключает book3-runtime.ts. */
 
 .lb3{display:block;--bg:#F8F6F1;       
   --card:#FFFFFF;     
@@ -9,8 +9,8 @@
   --accent:#C4553D;   
   --line:#E4DED6;     
   --ink-2:#5E5751; --ink-3:#958D85; --dot:#DCD5CA; --accent-soft:#F4E5DE; --paper:#FCFAF6; --err-dark:#F2A48F;
-  --f-body:"Golos Text","Segoe UI",system-ui,sans-serif;
-  --f-num:"Jost","Golos Text",system-ui,sans-serif;
+  --f-body:"Google Sans","Segoe UI",system-ui,sans-serif;
+  --f-num:"Google Sans",system-ui,sans-serif;
   --barH:60px;
   color-scheme:light;}
 .lb3,.lb3 *{box-sizing:border-box}

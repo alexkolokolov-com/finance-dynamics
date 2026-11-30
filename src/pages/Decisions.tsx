@@ -303,7 +303,7 @@ const Decisions = () => {
                 Дело не&nbsp;в&nbsp;том, что вы&nbsp;<span className="text-accent">не&nbsp;умеете считать</span>
               </h2>
               <p className="mt-6 font-body text-base md:text-lg text-foreground/75 leading-relaxed max-w-md">
-                Дорогие ошибки в деньгах совершают и айтишники, и финансисты. Причина — не в интеллекте, а в системе, которой нет.
+                Дорогие ошибки в деньгах совершают и айтишники, и финансисты. Причина — не в интеллекте, а в системе, которой&nbsp;нет.
               </p>
             </div>
 

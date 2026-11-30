@@ -368,7 +368,7 @@ const CrisisDecisions = () => {
 
       <section
         id="strategiya"
-        className="py-10 md:py-14 mt-6 md:mt-8 scroll-mt-24"
+        className="py-12 md:py-16 mt-6 md:mt-8 scroll-mt-24"
         style={{ background: "hsl(var(--accent-soft) / 0.35)" }}
       >
         <ArticleFlow>

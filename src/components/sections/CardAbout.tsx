@@ -66,6 +66,8 @@ type CardAboutProps = {
   heading?: ReactNode;
   quote?: ReactNode;
   scale?: "hero" | "article" | "deck";
+  /** Отступ сверху по общей шкале блоков; закрытые страницы не включают. */
+  unifiedSpacing?: boolean;
   cta?: {
     label: string;
     href: string;
@@ -104,6 +106,7 @@ export const CardAbout = ({
   cta,
   hideEducation = false,
   factsOverride,
+  unifiedSpacing = false,
 }: CardAboutProps = {}) => {
   const isArticle = scale === "article";
   const isDeck = scale === "deck";
@@ -116,7 +119,9 @@ export const CardAbout = ({
           ? "pt-6 md:pt-8 pb-16 md:pb-20"
           : isDeck
             ? "py-8 md:py-9"
-            : "pt-8 md:pt-12 pb-24 md:pb-32"
+            : unifiedSpacing
+              ? "pt-12 md:pt-16 pb-24 md:pb-32"
+              : "pt-8 md:pt-12 pb-24 md:pb-32"
       }`}
     >
       {/* плавный градиент-перетекание */}

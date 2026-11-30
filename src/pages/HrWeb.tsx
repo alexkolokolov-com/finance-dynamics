@@ -87,7 +87,7 @@ const HrWeb = () => {
 
         <section className="relative overflow-hidden bg-primary text-primary-foreground">
           <WellbeingSprout className="pointer-events-none absolute inset-y-0 right-0 z-0 h-full w-auto text-accent-on-dark" />
-          <div className={`${sectionClass} relative z-10 md:py-20`}>
+          <div className={`${sectionClass} relative z-10`}>
             <h2 className="text-3xl font-semibold tracking-normal md:text-4xl">{nbsp("Financial well-being")}</h2>
             <p className="mt-6 max-w-3xl text-lg font-semibold leading-snug text-accent-on-dark md:mt-8 md:text-2xl">{nbsp("Можно жить лучше за те же деньги!")}</p>
             <p className="mt-3 max-w-3xl text-lg leading-relaxed text-primary-foreground/80 md:text-2xl">{nbsp("Продолжая работать в вашей компании, сотрудники станут увеличивать свой капитал и лояльность к работодателю.")}</p>

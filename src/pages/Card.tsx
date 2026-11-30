@@ -88,7 +88,7 @@ const Card = () => {
         </div>
       </section>
 
-      <CardAbout />
+      <CardAbout unifiedSpacing />
       <CardConsultations />
       <CardProfit />
       <CardCashback />

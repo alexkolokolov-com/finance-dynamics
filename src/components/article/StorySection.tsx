@@ -35,7 +35,7 @@ export const StorySection = ({
   );
 
   return (
-    <section id={id} className="py-10 md:py-14 scroll-mt-24">
+    <section id={id} className="py-12 md:py-16 scroll-mt-24">
       <div className="container-px max-w-6xl mx-auto">
         <div className="grid gap-8 lg:gap-12 lg:grid-cols-3 lg:items-start">
           {/* Текст: 2/3 */}

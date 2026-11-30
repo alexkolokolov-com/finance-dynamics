@@ -145,7 +145,7 @@ const Profit = () => {
         </div>
       </header>
 
-      <section id="tasks" className="scroll-mt-24 pb-12 pt-6 md:pb-16 md:pt-8">
+      <section id="tasks" className="scroll-mt-24 pb-12 pt-12 md:pb-16 md:pt-16">
         <div className="container-px mx-auto max-w-7xl">
           <h2 className="max-w-3xl font-display text-5xl font-semibold leading-[0.95] md:text-7xl">{nbsp("У каждого своё «болит»")}</h2>
           <p className="mt-7 max-w-xl font-body text-xl leading-relaxed text-foreground/75">{nbsp("Разная точка старта, разные цели и разный темп. Финансовых сложностей гораздо больше, чем один универсальный шаблон способен решить.")}</p>
@@ -186,7 +186,7 @@ const Profit = () => {
         )}
       />
 
-      <section className="border-y border-foreground/10 bg-grid py-10 md:py-14">
+      <section className="border-y border-foreground/10 bg-grid py-12 md:py-16">
         <div className="container-px mx-auto max-w-7xl">
           <h2 className="font-display text-4xl font-semibold leading-none md:text-6xl">{nbsp("Во всех тарифах")}</h2>
           <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
@@ -201,6 +201,7 @@ const Profit = () => {
       </section>
 
       <CardAbout
+        unifiedSpacing
         heading="Василий Мещеряков"
         hideEducation
         quote={(

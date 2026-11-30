@@ -158,7 +158,7 @@ const Landing = () => {
       <HeroProfit unifiedButtons />
 
       {/* ============== AUDIENCE ============== */}
-      <section className="relative py-20 md:py-28 border-t border-foreground/10">
+      <section className="relative py-16 md:py-24 border-t border-foreground/10">
         <div className="container-px max-w-7xl mx-auto">
           <h2 className="font-serif-display font-semibold text-foreground text-4xl md:text-6xl leading-[0.95] tracking-tight max-w-4xl">
             Вы уперлись в{" "}
@@ -188,7 +188,7 @@ const Landing = () => {
 
 
       {/* ============== GOALS ============== */}
-      <section className="relative py-20 md:py-28 border-t border-foreground/10">
+      <section className="relative py-16 md:py-24 border-t border-foreground/10">
         <div className="container-px max-w-7xl mx-auto">
           <div className="grid grid-cols-12 gap-6 lg:gap-10 mb-14 items-end">
             <div className="col-span-12 md:col-span-7">
@@ -224,7 +224,7 @@ const Landing = () => {
       </section>
 
       {/* ============== EXPERT (с главной) ============== */}
-      <CardAbout eyebrow="Автор программы" heading="Василий Мещеряков" />
+      <CardAbout unifiedSpacing eyebrow="Автор программы" heading="Василий Мещеряков" />
 
       {/* отзывы — продолжение блока про эксперта */}
       <InlineReviewPair indices={[0, 1]} bgClass="bg-grid" />
@@ -233,7 +233,7 @@ const Landing = () => {
 
 
       {/* ============== PROGRAM ============== */}
-      <section id="program" className="relative py-20 md:py-28 border-t border-foreground/10">
+      <section id="program" className="relative py-16 md:py-24 border-t border-foreground/10">
         <div className="container-px max-w-7xl mx-auto">
           <div className="grid grid-cols-12 gap-6 lg:gap-10 mb-14 items-end">
             <div className="col-span-12 md:col-span-8">
@@ -484,10 +484,10 @@ const Landing = () => {
       </section>
 
       {/* отзывы — продолжение блока программы */}
-      <InlineReviewPair indices={[5, 7]} bgClass="bg-grid" />
+      <InlineReviewPair indices={[5, 7]} bgClass="bg-grid !-mt-12 md:!-mt-20" />
 
       {/* ============== HOW IT WORKS ============== */}
-      <section className="relative py-20 md:py-28 border-t border-foreground/10">
+      <section className="relative py-16 md:py-24 border-t border-foreground/10">
         <div className="container-px max-w-7xl mx-auto">
           <div className="mb-14 max-w-4xl">
             <h2 className="font-serif-display font-semibold text-foreground text-4xl md:text-6xl leading-[0.95] tracking-tight">
@@ -533,7 +533,7 @@ const Landing = () => {
       {/* ============== PRICING ============== */}
       <section
         id="pricing"
-        className="relative py-20 md:py-28 border-t border-foreground/10 bg-grid scroll-mt-24"
+        className="relative py-16 md:py-24 border-t border-foreground/10 bg-grid scroll-mt-24"
       >
         <div className="container-px max-w-7xl mx-auto">
           <div className="mb-14">
@@ -585,7 +585,7 @@ const Landing = () => {
 
 
       {/* Кейс Юлии — продолжение блока стоимости (тот же клетчатый фон) */}
-      <section className="relative -mt-16 md:-mt-24 pt-0 pb-16 md:pb-24 bg-grid">
+      <section className="relative -mt-12 md:-mt-20 pt-0 pb-16 md:pb-24 bg-grid">
         <div className="container-px max-w-7xl mx-auto">
           <figure className="border border-foreground/20 bg-foreground text-background overflow-hidden">
             <div className="p-6 md:p-8 lg:p-10 flex flex-col">
@@ -652,7 +652,7 @@ const Landing = () => {
 
 
       {/* ============== RESULTS ============== */}
-      <section id="results" className="relative py-20 md:py-28 border-t border-foreground/10 scroll-mt-24">
+      <section id="results" className="relative py-16 md:py-24 border-t border-foreground/10 scroll-mt-24">
         <div className="container-px max-w-7xl mx-auto">
           <div className="grid grid-cols-12 gap-6 lg:gap-10 mb-14 items-end">
             <div className="col-span-12 md:col-span-8">
@@ -713,7 +713,7 @@ const Landing = () => {
 
 
       {/* ============== FOOTER CTA ============== */}
-      <section className="relative py-20 md:py-28 border-t border-foreground/10">
+      <section className="relative py-16 md:py-24 border-t border-foreground/10">
         <div className="container-px max-w-7xl mx-auto">
           <div className="bg-board relative overflow-hidden p-10 md:p-16 text-center">
             <div className="absolute -top-20 -right-20 w-64 h-64 rounded-full border-2 border-background/10" />

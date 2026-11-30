@@ -220,7 +220,7 @@ const Decisions = () => {
       </section>
 
       {/* PRICE OF MISTAKES — банер */}
-      <section className="relative py-16 md:py-20 border-y border-foreground/10 bg-accent-soft/25">
+      <section className="relative py-16 md:py-16 border-y border-foreground/10 bg-accent-soft/25">
         <div className="container-px max-w-7xl mx-auto">
           <div className="grid grid-cols-12 gap-8 items-center">
             <div className="col-span-12 md:col-span-7">
@@ -383,7 +383,7 @@ const Decisions = () => {
         </div>
       </section>
 
-      <CardAbout />
+      <CardAbout unifiedSpacing />
       <CardConsultations />
       <CardOffers />
       <CardTextbook />

@@ -184,7 +184,7 @@ const Corporate = () => {
       <SiteHeader pageNav={pageNav} />
 
       {/* Hero */}
-      <section className="relative pt-20 md:pt-32 lg:pt-36 pb-10 md:pb-16 overflow-hidden bg-grid">
+      <section className="relative pt-[146px] pb-10 md:pb-16 overflow-hidden bg-grid">
         <div
           className="absolute inset-0 pointer-events-none"
           style={{ background: "var(--grad-chalk)" }}

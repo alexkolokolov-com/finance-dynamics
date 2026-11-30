@@ -126,7 +126,7 @@ const Conference = () => {
       <SiteHeader pageNav={pageNav} />
 
       {/* HERO */}
-      <section className="relative min-h-screen pt-28 pb-20 overflow-hidden bg-grid">
+      <section className="relative min-h-screen pt-[146px] pb-20 overflow-hidden bg-grid">
         <div className="absolute inset-0 pointer-events-none" style={{ background: "var(--grad-chalk)" }} />
         <div className="container-px max-w-7xl mx-auto relative">
           <div className="flex items-center mb-10 animate-fade-up">

@@ -255,7 +255,7 @@ const Calculator = () => {
     <div className="min-h-screen bg-background text-foreground">
       <SiteHeader pageNav={pageNav} />
 
-      <main className="pt-28">
+      <main className="pt-[146px]">
         {/* ============ HERO ============ */}
         <section className="container-px max-w-7xl mx-auto pb-16 md:pb-24 relative">
           <div className="absolute inset-0 -z-10 bg-grid opacity-40 mask-fade-b" />

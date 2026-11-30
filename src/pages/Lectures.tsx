@@ -98,7 +98,7 @@ const Lectures = () => {
       <SiteHeader pageNav={lecturesPageNav} />
 
       {/* Hero */}
-      <section className="relative pt-28 md:pt-36 lg:pt-40 pb-16 md:pb-24 overflow-hidden bg-grid">
+      <section className="relative pt-[146px] lg:pt-40 pb-16 md:pb-24 overflow-hidden bg-grid">
         <div
           className="absolute inset-0 pointer-events-none"
           style={{ background: "var(--grad-chalk)" }}

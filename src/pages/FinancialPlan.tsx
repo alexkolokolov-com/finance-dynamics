@@ -145,7 +145,7 @@ const Wheel = () => {
       <div className="grid lg:grid-cols-[2fr_1fr]">
         {/* Диаграмма */}
         <div className="p-4 md:p-5">
-          <div className="flex flex-wrap gap-x-4 gap-y-1 font-body text-[12px] text-foreground/60">
+          <div className="flex flex-wrap gap-x-4 gap-y-1 font-body text-[12px] text-muted-foreground">
             <span className="inline-flex items-center gap-1.5">
               <span className="w-4 h-[2px] bg-foreground" /> важность
             </span>
@@ -274,7 +274,7 @@ const Wheel = () => {
                   <span className="font-display font-semibold text-[13px] leading-none">
                     {s.name}
                   </span>
-                  <span className="ml-auto font-body text-[12px] tabular-nums text-foreground/60">
+                  <span className="ml-auto font-body text-[12px] tabular-nums text-muted-foreground">
                     {importance[i]} / <span className="text-accent">{result[i]}</span>
                   </span>
                 </div>

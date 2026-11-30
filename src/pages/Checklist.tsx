@@ -256,7 +256,7 @@ const Checklist = () => {
                                 <polyline points="20 6 9 17 4 12" />
                               </svg>
                             </span>
-                            <p className="font-body text-base md:text-lg leading-relaxed text-foreground/85 peer-checked:line-through peer-checked:text-foreground/50 transition-colors">
+                            <p className="font-body text-base md:text-lg leading-relaxed text-foreground/85 peer-checked:line-through peer-checked:text-muted-foreground transition-colors">
                               {item}
                             </p>
                           </label>

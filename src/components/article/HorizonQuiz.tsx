@@ -290,7 +290,7 @@ export const HorizonQuiz = () => {
                 "Мы начнём с ближайших недель и постепенно будем отодвигаться: месяц, несколько месяцев, год, пять лет, пенсия. В какой-то момент ответы обычно становятся менее определёнными. Вот этот момент и интересен."
               )}
             </p>
-            <p className="mt-3 font-body text-sm text-foreground/60">
+            <p className="mt-3 font-body text-sm text-muted-foreground">
               {nbsp("12 вопросов. Баллы считать не нужно.")}
             </p>
             <button
@@ -303,7 +303,7 @@ export const HorizonQuiz = () => {
           </>
         ) : !done ? (
           <>
-            <div className="flex items-center justify-between gap-4 font-body text-[13px] text-foreground/60">
+            <div className="flex items-center justify-between gap-4 font-body text-[13px] text-muted-foreground">
               <span>{nbsp(`Вопрос ${index + 1} из ${questions.length}`)}</span>
               <span>{nbsp(q.time)}</span>
             </div>
@@ -387,7 +387,7 @@ export const HorizonQuiz = () => {
             </div>
 
             <div className="mt-7 border-t border-b border-border py-5">
-              <p className="font-body text-[13px] text-foreground/60">
+              <p className="font-body text-[13px] text-muted-foreground">
                 {nbsp("Где система начинает слабеть")}
               </p>
               <h4 className="mt-2 font-display font-semibold text-xl leading-snug">
@@ -433,7 +433,7 @@ export const HorizonQuiz = () => {
                   setDone(false);
                   setStarted(false);
                 }}
-                className="font-body text-[15px] text-foreground/60 hover:text-foreground transition-colors"
+                className="font-body text-[15px] text-muted-foreground hover:text-foreground transition-colors"
               >
                 {nbsp("Пройти заново")}
               </button>

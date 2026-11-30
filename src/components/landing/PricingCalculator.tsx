@@ -147,21 +147,21 @@ export const PricingCalculator = ({ pdfMode = false, selection, onSelectionChang
         <div className="border border-foreground/15 bg-card">
           <div className="flex items-baseline justify-between gap-6 border-b border-foreground/10 px-6 py-5">
             <div>
-              <div className="font-body text-[11px] uppercase tracking-wide text-foreground/45">Ступень</div>
+              <div className="font-body text-[11px] uppercase tracking-wide text-muted-foreground">Ступень</div>
               <div className="mt-1 font-display text-2xl font-semibold text-foreground">{nbsp(selectedCourse.name)}</div>
-              <div className="mt-1 font-body text-xs text-foreground/55">{nbsp(selectedMode.label)}</div>
+              <div className="mt-1 font-body text-xs text-muted-foreground">{nbsp(selectedMode.label)}</div>
             </div>
             <div className="text-right">
               <div className="font-display text-3xl font-semibold text-foreground">{rub(selectedCourse[state.mode])}</div>
               {state.mode !== "official" && (
-                <del className="mt-1 block font-body text-xs text-foreground/45">{rub(selectedCourse.official)}</del>
+                <del className="mt-1 block font-body text-xs text-muted-foreground">{rub(selectedCourse.official)}</del>
               )}
             </div>
           </div>
 
           <div className="flex items-baseline justify-between gap-6 border-b border-foreground/10 px-6 py-5">
             <div>
-              <div className="font-body text-[11px] uppercase tracking-wide text-foreground/45">Сопровождение</div>
+              <div className="font-body text-[11px] uppercase tracking-wide text-muted-foreground">Сопровождение</div>
               <div className="mt-1 font-display text-2xl font-semibold text-foreground">
                 {selectedSupport ? nbsp(`${selectedSupport.name} · ${supportSteps} ${stepsWord}`) : "Без сопровождения"}
               </div>
@@ -174,7 +174,7 @@ export const PricingCalculator = ({ pdfMode = false, selection, onSelectionChang
           <div className="grid gap-4 bg-foreground px-6 py-5 text-background md:grid-cols-[1fr_auto] md:items-end">
             <div>
               <div className="font-body text-[11px] uppercase tracking-wide text-background/50">Экономия</div>
-              <div className="mt-1 font-display text-xl font-semibold text-accent">{saving > 0 ? rub(saving) : "—"}</div>
+              <div className="mt-1 font-display text-xl font-semibold text-accent-on-dark">{saving > 0 ? rub(saving) : "—"}</div>
             </div>
             <div className="md:text-right">
               <div className="font-body text-[11px] uppercase tracking-wide text-background/50">Итого</div>
@@ -223,7 +223,7 @@ export const PricingCalculator = ({ pdfMode = false, selection, onSelectionChang
         <div className="grid grid-cols-[1.4fr_repeat(3,1fr)] border-b border-foreground/15 bg-muted/45">
           <div className="px-4 py-2.5 font-display text-xs font-semibold text-foreground">Ступень</div>
           {modes.map((mode) => (
-            <div key={mode.id} className="border-l border-foreground/15 px-3 py-2.5 text-center font-body text-xs text-foreground/60">
+            <div key={mode.id} className="border-l border-foreground/15 px-3 py-2.5 text-center font-body text-xs text-muted-foreground">
               {nbsp(mode.label)}
             </div>
           ))}
@@ -255,7 +255,7 @@ export const PricingCalculator = ({ pdfMode = false, selection, onSelectionChang
                   <span>
                     {rub(course[mode.id])}
                     {mode.id !== "official" && (
-                      <del className={`mt-0.5 block font-body text-[10px] font-normal ${active ? "text-background/55" : "text-foreground/45"}`}>
+                      <del className={`mt-0.5 block font-body text-[10px] font-normal ${active ? "text-background/55" : "text-muted-foreground"}`}>
                         {rub(course.official)}
                       </del>
                     )}
@@ -324,7 +324,7 @@ export const PricingCalculator = ({ pdfMode = false, selection, onSelectionChang
         >
           <span>
             <span className="block font-display text-sm font-semibold">Без сопровождения</span>
-            <span className={`mt-1 block font-body text-xs ${state.support === "none" ? "text-background/60" : "text-foreground/55"}`}>Только курс</span>
+            <span className={`mt-1 block font-body text-xs ${state.support === "none" ? "text-background/60" : "text-muted-foreground"}`}>Только курс</span>
           </span>
         </Button>
 
@@ -352,10 +352,10 @@ export const PricingCalculator = ({ pdfMode = false, selection, onSelectionChang
                   {active && <Check className="h-4 w-4 text-accent" />}
                   {support.name}
                 </div>
-                <div className="mt-1 font-body text-[11px] text-foreground/55">{rub(support.unit)} за ступень</div>
+                <div className="mt-1 font-body text-[11px] text-muted-foreground">{rub(support.unit)} за ступень</div>
                 <div className="mt-1 font-display text-base font-semibold text-accent">
                   + {rub(price)}
-                  {saved > 0 && <del className="ml-2 font-body text-[10px] font-normal text-foreground/45">{rub(support.unit * steps)}</del>}
+                  {saved > 0 && <del className="ml-2 font-body text-[10px] font-normal text-muted-foreground">{rub(support.unit * steps)}</del>}
                 </div>
               </div>
               <div className="flex shrink-0 items-center border border-foreground/15 bg-background" onClick={(event) => event.stopPropagation()}>
@@ -401,7 +401,7 @@ export const PricingCalculator = ({ pdfMode = false, selection, onSelectionChang
         </div>
         <div>
           <div className="font-body text-[10px] text-background/50">Экономия</div>
-          <div className="mt-1 font-display text-sm font-semibold text-accent">{saving > 0 ? rub(saving) : "—"}</div>
+          <div className="mt-1 font-display text-sm font-semibold text-accent-on-dark">{saving > 0 ? rub(saving) : "—"}</div>
         </div>
         <div className="md:text-right">
           <div className="font-body text-[10px] text-background/50">Итого</div>

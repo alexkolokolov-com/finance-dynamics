@@ -413,7 +413,7 @@ const Landing = () => {
                   </ul>
 
                   <div className="bg-foreground text-background -mx-7 md:-mx-8 -mb-7 md:-mb-8 px-7 md:px-8 py-5 mt-auto">
-                    <div className="font-mono text-[10px] uppercase tracking-widest text-accent mb-1">
+                    <div className="font-mono text-[10px] uppercase tracking-widest text-accent-on-dark mb-1">
                       результат
                     </div>
                     <p className="text-sm leading-relaxed text-background/90">
@@ -444,7 +444,7 @@ const Landing = () => {
 
             <div className="relative grid grid-cols-12 gap-6 lg:gap-10">
               <div className="col-span-12 lg:col-span-5">
-                <div className="font-mono text-[11px] uppercase tracking-widest text-accent mb-4">
+                <div className="font-mono text-[11px] uppercase tracking-widest text-accent-on-dark mb-4">
                   Выпускной проект
                 </div>
                 <h3 className="font-display text-3xl md:text-5xl font-bold leading-[0.95] tracking-tight">
@@ -458,7 +458,7 @@ const Landing = () => {
                 <ul className="space-y-4">
                   {graduationPoints.map((p, i) => (
                     <li key={i} className="flex gap-4">
-                      <span className="font-mono text-accent text-xs shrink-0 pt-1">
+                      <span className="font-mono text-accent-on-dark text-xs shrink-0 pt-1">
                         —
                       </span>
                       <span className="text-background/90 leading-relaxed">
@@ -469,7 +469,7 @@ const Landing = () => {
                 </ul>
 
                 <div className="mt-8 pt-6 border-t border-background/20">
-                  <div className="font-mono text-[10px] uppercase tracking-widest text-accent mb-2">
+                  <div className="font-mono text-[10px] uppercase tracking-widest text-accent-on-dark mb-2">
                     Результат
                   </div>
                   <div className="font-display text-lg md:text-xl text-background leading-relaxed space-y-3">
@@ -631,7 +631,7 @@ const Landing = () => {
                     "Найдена зона перерасхода, которая годами не\u00A0отслеживалась (какая зона\u00A0— смотрите в\u00A0видео).",
                   ].map((item, i) => (
                     <li key={i} className="flex gap-3">
-                      <span aria-hidden className="font-mono text-accent text-base leading-6 shrink-0">+</span>
+                      <span aria-hidden className="font-mono text-accent-on-dark text-base leading-6 shrink-0">+</span>
                       <span>{item}</span>
                     </li>
                   ))}

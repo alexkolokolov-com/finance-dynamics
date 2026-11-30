@@ -310,13 +310,13 @@ export const IncomeTree = ({ caption }: { caption?: string }) => (
           <Map />
         </div>
       </div>
-      <p className="mt-2 text-center font-body text-xs text-foreground/45">
+      <p className="mt-2 text-center font-body text-xs text-muted-foreground">
         {nbsp("Проведите по карте, чтобы рассмотреть детали")}
       </p>
     </div>
 
     {caption && (
-      <figcaption className="mt-3 text-center font-body text-sm text-foreground/55">
+      <figcaption className="mt-3 text-center font-body text-sm text-muted-foreground">
         {caption}
       </figcaption>
     )}

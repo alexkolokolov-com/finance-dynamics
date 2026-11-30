@@ -78,8 +78,8 @@ const HrWeb = () => {
                   <img src={authorPhoto} alt="Василий Мещеряков" loading="lazy" className="h-16 w-16 shrink-0 rounded-full object-cover object-top md:h-20 md:w-20 lg:h-36 lg:w-36" />
                   <figcaption className="text-sm leading-snug md:text-base">
                     <div className="text-base font-semibold md:text-lg">{nbsp("Василий Мещеряков")}</div>
-                    <div className="mt-2 font-mono text-[11px] uppercase tracking-widest md:text-xs"><span className="font-light text-foreground/55">канал</span> <a href="https://t.me/vasya_lfp" target="_blank" rel="noopener noreferrer" className="whitespace-nowrap font-semibold text-foreground transition-colors hover:text-accent">Вася и&nbsp;финансы</a></div>
-                    <div className="mt-1 font-mono text-[11px] uppercase tracking-widest md:text-xs"><span className="font-light text-foreground/55">книга</span> <a href="/book" className="whitespace-nowrap font-semibold text-foreground transition-colors hover:text-accent">Ленивый бюджет</a></div>
+                    <div className="mt-2 font-mono text-[11px] uppercase tracking-widest md:text-xs"><span className="font-light text-muted-foreground">канал</span> <a href="https://t.me/vasya_lfp" target="_blank" rel="noopener noreferrer" className="whitespace-nowrap font-semibold text-foreground transition-colors hover:text-accent">Вася и&nbsp;финансы</a></div>
+                    <div className="mt-1 font-mono text-[11px] uppercase tracking-widest md:text-xs"><span className="font-light text-muted-foreground">книга</span> <a href="/book" className="whitespace-nowrap font-semibold text-foreground transition-colors hover:text-accent">Ленивый бюджет</a></div>
                   </figcaption>
                 </div>
               </div>
@@ -88,10 +88,10 @@ const HrWeb = () => {
         </section>
 
         <section className="relative overflow-hidden bg-primary text-primary-foreground">
-          <WellbeingSprout className="pointer-events-none absolute inset-y-0 right-0 z-0 h-full w-auto text-accent" />
+          <WellbeingSprout className="pointer-events-none absolute inset-y-0 right-0 z-0 h-full w-auto text-accent-on-dark" />
           <div className={`${sectionClass} relative z-10 md:py-20`}>
             <h2 className="text-3xl font-semibold tracking-normal md:text-4xl">{nbsp("Financial well-being")}</h2>
-            <p className="mt-6 max-w-3xl text-lg font-semibold leading-snug text-accent md:mt-8 md:text-2xl">{nbsp("Можно жить лучше за те же деньги!")}</p>
+            <p className="mt-6 max-w-3xl text-lg font-semibold leading-snug text-accent-on-dark md:mt-8 md:text-2xl">{nbsp("Можно жить лучше за те же деньги!")}</p>
             <p className="mt-3 max-w-3xl text-lg leading-relaxed text-primary-foreground/80 md:text-2xl">{nbsp("Продолжая работать в вашей компании, сотрудники станут увеличивать свой капитал и лояльность к работодателю.")}</p>
           </div>
         </section>
@@ -163,11 +163,11 @@ const HrWeb = () => {
               <HrWebRegisterForm />
             </div>
             <div className="relative isolate min-w-0 overflow-hidden md:col-start-1 md:row-start-2">
-              <RegistrationChecklist className="pointer-events-none absolute right-0 top-0 -z-10 h-full max-h-64 w-auto text-accent" />
+              <RegistrationChecklist className="pointer-events-none absolute right-0 top-0 -z-10 h-full max-h-64 w-auto text-accent-on-dark" />
               <p className="text-lg leading-relaxed">{nbsp("Подарок участника вебинара")}</p>
               <p className="mt-3 text-2xl font-semibold leading-snug">{nbsp("Индекс финансового спокойствия команды")}</p>
               <p className="mt-4 text-lg leading-relaxed">{nbsp("Анонимная диагностика: 10 вопросов, 5 минут на запуск.")}</p>
-              <a href="/hr-web-index" className="mt-5 inline-flex items-center gap-2 font-semibold text-accent underline-offset-4 hover:underline">{nbsp("Пройти диагностику")}<ArrowRight size={18} /></a>
+              <a href="/hr-web-index" className="mt-5 inline-flex items-center gap-2 font-semibold text-accent-on-dark underline-offset-4 hover:underline">{nbsp("Пройти диагностику")}<ArrowRight size={18} /></a>
             </div>
           </div>
         </section>

@@ -40,7 +40,7 @@ export const Contact = () => {
                 { k: "офис", v: "Москва · Долгопрудный" },
               ].map((c) => (
                 <div key={c.k} className="flex items-baseline gap-4 border-b border-foreground/10 pb-3">
-                  <span className="font-mono text-[11px] uppercase tracking-widest text-foreground/50 w-20">{c.k}</span>
+                  <span className="font-mono text-[11px] uppercase tracking-widest text-muted-foreground w-20">{c.k}</span>
                   <span className="font-body">{c.v}</span>
                 </div>
               ))}

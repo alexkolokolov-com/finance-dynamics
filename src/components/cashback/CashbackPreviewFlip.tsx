@@ -144,7 +144,7 @@ export const CashbackPreviewFlip = () => {
       <div className="container-px max-w-7xl mx-auto">
         <div className="flex items-end justify-between gap-6 flex-wrap mb-10">
           <div>
-            <div className="inline-flex text-[11px] uppercase tracking-[0.18em] text-accent border border-accent/40 rounded-full px-3 py-1">
+            <div className="inline-flex text-[11px] uppercase tracking-[0.18em] text-accent-on-dark border border-accent/40 rounded-full px-3 py-1">
               Превью
             </div>
             <h2 className="font-display text-4xl md:text-5xl leading-[1.05] tracking-tight mt-6">

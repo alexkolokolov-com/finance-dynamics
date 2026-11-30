@@ -261,7 +261,7 @@ const Lectures = () => {
                     <div className="font-serif-display font-semibold text-2xl text-accent">
                       {f.k}
                     </div>
-                    <div className="font-mono text-[10px] uppercase tracking-widest text-foreground/60 mt-2">
+                    <div className="font-mono text-[10px] uppercase tracking-widest text-muted-foreground mt-2">
                       {f.v}
                     </div>
                   </div>
@@ -288,7 +288,7 @@ const Lectures = () => {
 
           <div className="mt-16 grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
             <div className="bg-card border border-foreground/15 p-8 md:p-10 hard-shadow animate-fade-up flex flex-col">
-              <div className="font-mono text-xs uppercase tracking-widest text-foreground/55 mb-4">
+              <div className="font-mono text-xs uppercase tracking-widest text-muted-foreground mb-4">
                 Разовое выступление
               </div>
               <h3 className="font-serif-display font-semibold leading-[1.05] tracking-tight text-2xl md:text-3xl">
@@ -298,7 +298,7 @@ const Lectures = () => {
                 45–90 минут + Q&amp;A. Оффлайн или&nbsp;онлайн. Одна тема, подготовка под&nbsp;аудиторию.
               </p>
               <div className="mt-8 flex items-baseline gap-3">
-                <span className="font-mono text-xs uppercase tracking-widest text-foreground/55">от</span>
+                <span className="font-mono text-xs uppercase tracking-widest text-muted-foreground">от</span>
                 <span className="font-serif-display font-semibold text-5xl md:text-6xl leading-none text-accent">
                   50&nbsp;000&nbsp;₽
                 </span>
@@ -306,7 +306,7 @@ const Lectures = () => {
             </div>
 
             <div className="bg-card border border-foreground/15 p-8 md:p-10 hard-shadow animate-fade-up flex flex-col" style={{ animationDelay: "0.1s" }}>
-              <div className="font-mono text-xs uppercase tracking-widest text-foreground/55 mb-4">
+              <div className="font-mono text-xs uppercase tracking-widest text-muted-foreground mb-4">
                 Полноценный курс
               </div>
               <h3 className="font-serif-display font-semibold leading-[1.05] tracking-tight text-2xl md:text-3xl">
@@ -316,7 +316,7 @@ const Lectures = () => {
                 Серия лекций, домашние задания, разборы. Программа под&nbsp;задачи и&nbsp;специфику компании.
               </p>
               <div className="mt-8 flex items-baseline gap-3">
-                <span className="font-mono text-xs uppercase tracking-widest text-foreground/55">от</span>
+                <span className="font-mono text-xs uppercase tracking-widest text-muted-foreground">от</span>
                 <span className="font-serif-display font-semibold text-5xl md:text-6xl leading-none text-accent">
                   300&nbsp;000&nbsp;₽
                 </span>

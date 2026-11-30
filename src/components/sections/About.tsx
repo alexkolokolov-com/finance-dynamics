@@ -17,7 +17,7 @@ export const About = () => {
             <h2 className="font-display text-4xl md:text-6xl font-bold leading-[0.95] tracking-tight">
               Финансы — <span className="italic font-light">это</span> естественная наука.
               <br />
-              <span className="text-foreground/40">Магии нет. Есть метод.</span>
+              <span className="text-muted-foreground">Магии нет. Есть метод.</span>
             </h2>
             <p className="mt-6 font-body text-lg text-foreground/70 max-w-2xl leading-relaxed">
               Мы&nbsp;разбираем личные деньги по&nbsp;тем&nbsp;же принципам, по&nbsp;которым физика разбирает мир: наблюдение, гипотеза, эксперимент, закон.
@@ -31,7 +31,7 @@ export const About = () => {
           {principles.map((p) => (
             <div key={p.n} className="bg-background p-6 md:p-8 group hover:bg-foreground hover:text-background transition-colors duration-300 cursor-default">
               <div className="flex items-start justify-between mb-8">
-                <span className="font-mono text-xs uppercase tracking-widest text-foreground/50 group-hover:text-background/60">шаг {p.n}</span>
+                <span className="font-mono text-xs uppercase tracking-widest text-muted-foreground group-hover:text-background/60">шаг {p.n}</span>
                 <span className="formula text-accent">{p.formula}</span>
               </div>
               <h3 className="font-display text-2xl font-bold mb-3">{p.title}</h3>

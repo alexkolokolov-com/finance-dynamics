@@ -223,7 +223,7 @@ const Conference = () => {
           <span className="badge-tag border-background/30 text-background/70">§ 01 · зачем мы это делаем</span>
           <h2 className="font-display text-4xl md:text-6xl font-bold leading-[0.95] tracking-tight mt-6 max-w-4xl">
             Финансовая грамотность —{" "}
-            <span className="text-accent italic">не&nbsp;роскошь</span>, а&nbsp;способ
+            <span className="text-accent-on-dark italic">не&nbsp;роскошь</span>, а&nbsp;способ
             не&nbsp;терять годы.
           </h2>
 
@@ -235,7 +235,7 @@ const Conference = () => {
                 из&nbsp;воздуха».
               </p>
               <p>
-                Мы&nbsp;собрали конференцию <span className="text-accent italic">«Вася и&nbsp;финансы»</span>, чтобы
+                Мы&nbsp;собрали конференцию <span className="text-accent-on-dark italic">«Вася и&nbsp;финансы»</span>, чтобы
                 выступали практики — люди, которые сами управляют капиталом и&nbsp;ведут учеников
                 к&nbsp;результату. Без волшебных таблеток, маркетинговых масок и&nbsp;курсов «как
                 заработать миллион за&nbsp;месяц».
@@ -294,7 +294,7 @@ const Conference = () => {
                 <blockquote className="font-serif-display text-xl md:text-2xl leading-snug">
                   {q.quote}
                 </blockquote>
-                <figcaption className="mt-4 font-mono text-[11px] uppercase tracking-widest text-foreground/60">
+                <figcaption className="mt-4 font-mono text-[11px] uppercase tracking-widest text-muted-foreground">
                   — {q.author}
                 </figcaption>
               </figure>
@@ -321,7 +321,7 @@ const Conference = () => {
                   className="relative border border-foreground/20 bg-card hard-shadow p-6 md:p-8 flex flex-col"
                 >
                   <div className="flex items-center justify-between">
-                    <span className="font-mono text-[10px] uppercase tracking-widest text-foreground/55">
+                    <span className="font-mono text-[10px] uppercase tracking-widest text-muted-foreground">
                       Секция {s.n}
                     </span>
                     <Icon size={20} className="text-accent" />
@@ -330,7 +330,7 @@ const Conference = () => {
                     {s.title}
                   </h3>
                   <p className="mt-2 text-foreground/70">{s.subtitle}</p>
-                  <div className="mt-4 font-mono text-[10px] uppercase tracking-widest text-foreground/55">
+                  <div className="mt-4 font-mono text-[10px] uppercase tracking-widest text-muted-foreground">
                     Keynote · <span className="text-foreground/80">{s.keynote}</span>
                   </div>
                   <ul className="mt-6 space-y-2.5 text-sm">
@@ -365,7 +365,7 @@ const Conference = () => {
             {speakers.map((sp, i) => (
               <div key={sp.name} className="bg-background p-5 flex flex-col">
                 <div className="flex items-center justify-between">
-                  <div className="font-mono text-[10px] uppercase tracking-widest text-foreground/50">
+                  <div className="font-mono text-[10px] uppercase tracking-widest text-muted-foreground">
                     {String(i + 1).padStart(2, "0")}
                   </div>
                   <div className="font-mono text-[10px] uppercase tracking-widest text-accent">
@@ -373,7 +373,7 @@ const Conference = () => {
                   </div>
                 </div>
                 <div className="font-display text-lg font-bold mt-2 leading-tight">{sp.name}</div>
-                <div className="font-mono text-[10px] uppercase tracking-widest text-foreground/60 mt-1">
+                <div className="font-mono text-[10px] uppercase tracking-widest text-muted-foreground mt-1">
                   {sp.role}
                 </div>
                 <div className="mt-4 text-sm text-foreground/80 border-t border-foreground/10 pt-3">
@@ -399,13 +399,13 @@ const Conference = () => {
           <span className="badge-tag border-background/30 text-background/70">§ 05 · что заберёте</span>
           <h2 className="font-display text-4xl md:text-6xl font-bold leading-[0.95] tracking-tight mt-6 max-w-4xl">
             После конференции у&nbsp;вас будет{" "}
-            <span className="text-accent italic">рабочая система</span>, а&nbsp;не&nbsp;конспект.
+            <span className="text-accent-on-dark italic">рабочая система</span>, а&nbsp;не&nbsp;конспект.
           </h2>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-px bg-background/15 border border-background/15 mt-12">
             {benefits.map((b, i) => (
               <div key={b} className="bg-foreground p-6 flex gap-4">
-                <div className="font-display text-3xl font-bold text-accent leading-none">
+                <div className="font-display text-3xl font-bold text-accent-on-dark leading-none">
                   {String(i + 1).padStart(2, "0")}
                 </div>
                 <p className="text-background/90 leading-relaxed">{b}</p>

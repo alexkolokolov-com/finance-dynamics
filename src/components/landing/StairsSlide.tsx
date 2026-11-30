@@ -43,13 +43,13 @@ export const StairsSlide = () => (
             </p>
 
             <div className="mt-auto pt-3">
-              <del className="block font-display text-2xl font-semibold leading-none text-foreground/55 decoration-foreground/60 lg:text-[1.65rem]">
+              <del className="block font-display text-2xl font-semibold leading-none text-muted-foreground decoration-foreground/60 lg:text-[1.65rem]">
                 {nbsp(level.oldPrice)}
               </del>
               <strong className="mt-1.5 block font-display text-2xl font-semibold leading-none text-accent lg:text-[1.65rem]">
                 {nbsp(level.price)}
               </strong>
-              <p className="mt-1.5 font-body text-xs text-foreground/60 lg:text-sm">{nbsp(priceDeadline)}</p>
+              <p className="mt-1.5 font-body text-xs text-muted-foreground lg:text-sm">{nbsp(priceDeadline)}</p>
             </div>
           </div>
         </article>

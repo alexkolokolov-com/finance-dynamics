@@ -147,7 +147,7 @@ const CashbackReviewCard = ({ r }: { r: CashbackReview }) => {
       <header className="flex items-center gap-4">
         <span
           aria-hidden
-          className="w-14 h-14 md:w-16 md:h-16 rounded-full bg-muted border border-foreground/15 grid place-items-center font-display text-lg text-foreground/55 shrink-0"
+          className="w-14 h-14 md:w-16 md:h-16 rounded-full bg-muted border border-foreground/15 grid place-items-center font-display text-lg text-muted-foreground shrink-0"
         >
           {r.name.charAt(0)}
         </span>
@@ -288,7 +288,7 @@ const Calculator = () => {
             <aside className="bg-foreground text-background rounded-lg p-6 md:p-8 shadow-paper border border-foreground/40">
               <div className="flex items-center justify-between text-xs font-mono uppercase tracking-widest text-background/60">
                 <span>Пример расчёта</span>
-                <span className="px-2 py-1 border border-accent/60 text-accent rounded-full">потенциал</span>
+                <span className="px-2 py-1 border border-accent/60 text-accent-on-dark rounded-full">потенциал</span>
               </div>
               <div className="mt-6 space-y-5">
                 {[
@@ -309,7 +309,7 @@ const Calculator = () => {
               </div>
               <div className="mt-8 pt-6 border-t border-background/15">
                 <div className="text-xs font-mono uppercase tracking-widest text-background/60">Можно недополучать</div>
-                <div className="font-display font-bold text-4xl md:text-5xl mt-2 text-accent">4 850 ₽/мес</div>
+                <div className="font-display font-bold text-4xl md:text-5xl mt-2 text-accent-on-dark">4 850 ₽/мес</div>
                 <div className="text-xs text-background/50 mt-2">или около 58 200 ₽ в год</div>
               </div>
             </aside>
@@ -468,7 +468,7 @@ const Calculator = () => {
               <div className="text-xs font-mono uppercase tracking-widest text-background/60">
                 Ваш предварительный расчёт
               </div>
-              <div className="font-display font-bold text-5xl md:text-6xl mt-3 text-accent leading-none number-display">
+              <div className="font-display font-bold text-5xl md:text-6xl mt-3 text-accent-on-dark leading-none number-display">
                 {rub.format(totalLoss)} <span className="text-3xl md:text-4xl">₽/мес</span>
               </div>
               <p className="mt-4 text-sm text-background/70 leading-relaxed">
@@ -479,7 +479,7 @@ const Calculator = () => {
                 {top.map((it) => (
                   <div key={it.id} className="flex justify-between items-center py-2 border-b border-background/10 text-sm">
                     <span className="text-background/80">{it.name}</span>
-                    <strong className="font-mono text-accent">{rub.format(it.loss)} ₽/мес</strong>
+                    <strong className="font-mono text-accent-on-dark">{rub.format(it.loss)} ₽/мес</strong>
                   </div>
                 ))}
               </div>
@@ -536,7 +536,7 @@ const Calculator = () => {
             <div className="bg-foreground text-background rounded-lg p-8 md:p-14 border border-foreground/30 shadow-paper">
               <div className="grid lg:grid-cols-2 gap-10 lg:gap-16">
                 <div>
-                  <div className="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.18em] text-accent border border-accent/40 rounded-full px-3 py-1">
+                  <div className="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.18em] text-accent-on-dark border border-accent/40 rounded-full px-3 py-1">
                     Как устроен продукт
                   </div>
                   <h2 className="font-serif-display text-4xl md:text-5xl leading-[1.05] mt-6">
@@ -572,7 +572,7 @@ const Calculator = () => {
                       "Обновляем основной выпуск и спецвыпуски, чтобы у подписчиков была актуальная картина, а не устаревший список карт.",
                     ].map((t, i) => (
                       <li key={i} className="flex gap-3 text-sm text-background/85 leading-relaxed">
-                        <span className="text-accent shrink-0 mt-0.5">→</span>
+                        <span className="text-accent-on-dark shrink-0 mt-0.5">→</span>
                         <span>{t}</span>
                       </li>
                     ))}

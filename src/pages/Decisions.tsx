@@ -190,15 +190,15 @@ const Decisions = () => {
               <div className="mt-14 grid grid-cols-3 gap-6 max-w-xl">
                 <div>
                   <div className="number-display text-3xl md:text-4xl text-accent">14&nbsp;лет</div>
-                  <div className="text-xs text-foreground/60 mt-1">в&nbsp;корпоративных финансах</div>
+                  <div className="text-xs text-muted-foreground mt-1">в&nbsp;корпоративных финансах</div>
                 </div>
                 <div>
                   <div className="number-display text-3xl md:text-4xl text-accent">3200+</div>
-                  <div className="text-xs text-foreground/60 mt-1">учеников на&nbsp;программах</div>
+                  <div className="text-xs text-muted-foreground mt-1">учеников на&nbsp;программах</div>
                 </div>
                 <div>
                   <div className="number-display text-3xl md:text-4xl text-accent">6 млрд</div>
-                  <div className="text-xs text-foreground/60 mt-1">управляемые бюджеты</div>
+                  <div className="text-xs text-muted-foreground mt-1">управляемые бюджеты</div>
                 </div>
               </div>
             </div>
@@ -236,7 +236,7 @@ const Decisions = () => {
             </div>
             <div className="col-span-12 md:col-span-5">
               <div className="bg-background border border-foreground/15 rounded-2xl p-8 hard-shadow">
-                <div className="text-xs font-mono uppercase tracking-widest text-foreground/60">
+                <div className="text-xs font-mono uppercase tracking-widest text-muted-foreground">
                   Средняя цена<br />неосознанных решений
                 </div>
                 <div className="number-display text-6xl md:text-7xl text-accent mt-4 leading-none">

@@ -160,7 +160,7 @@ const ReviewCard = ({ r, i }: { r: typeof galleryReviews[0]; i: number }) => {
     >
       <div className="flex items-center gap-4 mb-6">
         {imgError ? (
-          <span className="w-14 h-14 rounded-full bg-muted border border-foreground/15 grid place-items-center font-serif-display text-lg text-foreground/55 shrink-0">
+          <span className="w-14 h-14 rounded-full bg-muted border border-foreground/15 grid place-items-center font-serif-display text-lg text-muted-foreground shrink-0">
             {r.name.charAt(0)}
           </span>
         ) : (
@@ -176,7 +176,7 @@ const ReviewCard = ({ r, i }: { r: typeof galleryReviews[0]; i: number }) => {
           <div className="font-serif-display font-semibold text-lg leading-tight">
             {r.name}
           </div>
-          <div className="font-mono text-[11px] uppercase tracking-widest text-foreground/55 mt-1">
+          <div className="font-mono text-[11px] uppercase tracking-widest text-muted-foreground mt-1">
             {r.role}
           </div>
         </div>
@@ -374,7 +374,7 @@ const Consultations = () => {
                               −{c.discount}%
                             </span>
                           ) : (
-                            <span className="font-body text-foreground/60">—</span>
+                            <span className="font-body text-muted-foreground">—</span>
                           )}
                         </td>
                         <td className="px-6 py-5">
@@ -383,7 +383,7 @@ const Consultations = () => {
                               {formatPrice(price)}
                             </span>
                             {c.discount > 0 && (
-                              <span className="font-body text-sm text-foreground/50 line-through">
+                              <span className="font-body text-sm text-muted-foreground line-through">
                                 {formatPrice(BASE_PRICE)}
                               </span>
                             )}
@@ -418,7 +418,7 @@ const Consultations = () => {
                         −{c.discount}%
                       </span>
                     ) : (
-                      <span className="font-body text-foreground/60">—</span>
+                      <span className="font-body text-muted-foreground">—</span>
                     )}
                   </div>
                   <div className="flex items-baseline justify-between gap-3">
@@ -427,7 +427,7 @@ const Consultations = () => {
                         {formatPrice(price)}
                       </span>
                       {c.discount > 0 && (
-                        <span className="font-body text-sm text-foreground/50 line-through">
+                        <span className="font-body text-sm text-muted-foreground line-through">
                           {formatPrice(BASE_PRICE)}
                         </span>
                       )}
@@ -471,7 +471,7 @@ const Consultations = () => {
                   <div className="font-serif-display font-semibold text-base md:text-lg">
                     Василий Мещеряков
                   </div>
-                  <div className="font-mono text-[11px] uppercase tracking-widest text-foreground/55 md:mt-1">
+                  <div className="font-mono text-[11px] uppercase tracking-widest text-muted-foreground md:mt-1">
                     Вася и&nbsp;финансы
                   </div>
                 </figcaption>

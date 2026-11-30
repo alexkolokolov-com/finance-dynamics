@@ -63,7 +63,7 @@ export const Laws = () => {
                 <div className="relative">
                   <div className="flex items-center justify-between mb-6">
                     <span className="formula text-accent">{l.formula}</span>
-                    <span className="font-mono text-[10px] uppercase tracking-widest text-foreground/50">{l.tag}</span>
+                    <span className="font-mono text-[10px] uppercase tracking-widest text-muted-foreground">{l.tag}</span>
                   </div>
 
                   <h3 className="font-display text-2xl md:text-3xl font-bold leading-tight tracking-tight mb-4">
@@ -73,7 +73,7 @@ export const Laws = () => {
                   <p className="text-sm text-foreground/70 leading-relaxed mb-8">{l.excerpt}</p>
 
                   <div className="flex items-center justify-between pt-6 border-t border-foreground/10">
-                    <span className="font-mono text-[11px] uppercase tracking-widest text-foreground/50">
+                    <span className="font-mono text-[11px] uppercase tracking-widest text-muted-foreground">
                       закон {l.n} · {l.read}
                     </span>
                     <span className="font-mono text-xs group-hover:text-accent transition-colors">читать →</span>

@@ -27,7 +27,7 @@ export const Expert = ({ cta }: ExpertProps) => {
             <h2 className="font-display text-4xl md:text-6xl font-semibold leading-[1] tracking-tight mt-6">
               Василий
               <br />
-              <span className="text-accent">Мещеряков</span>
+              <span className="text-accent-on-dark">Мещеряков</span>
             </h2>
 
             <div className="mt-8 space-y-4 text-base md:text-lg text-background/80 leading-relaxed max-w-2xl">
@@ -58,7 +58,7 @@ export const Expert = ({ cta }: ExpertProps) => {
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-px bg-background/15 border border-background/15 mt-10">
               {facts.map((f) => (
                 <div key={f.k} className="bg-foreground p-5">
-                  <div className="font-display text-2xl font-semibold text-accent">{f.k}</div>
+                  <div className="font-display text-2xl font-semibold text-accent-on-dark">{f.k}</div>
                   <div className="text-xs text-background/70 mt-1">{f.v}</div>
                 </div>
               ))}

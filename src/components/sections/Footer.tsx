@@ -31,7 +31,7 @@ const linkCls = "hover:text-accent transition";
 
 const Column = ({ title, links }: { title: string; links: { href: string; label: string }[] }) => (
   <div className="col-span-6 md:col-span-3">
-    <div className="text-xs uppercase tracking-wider text-foreground/50 mb-4">{title}</div>
+    <div className="text-xs uppercase tracking-wider text-muted-foreground mb-4">{title}</div>
     <ul className="space-y-2 text-sm">
       {links.map((l) => (
         <li key={l.href}>
@@ -86,7 +86,7 @@ export const Footer = () => (
         <Column title="Статьи" links={articles} />
       </div>
 
-      <div className="mt-10 pt-6 border-t border-foreground/10 flex flex-col md:flex-row md:items-center md:justify-between md:flex-wrap gap-2 md:gap-4 text-xs text-foreground/55">
+      <div className="mt-10 pt-6 border-t border-foreground/10 flex flex-col md:flex-row md:items-center md:justify-between md:flex-wrap gap-2 md:gap-4 text-xs text-muted-foreground">
         <div>ООО «ВАСЯ и&nbsp;ФИНАНСЫ»</div>
         <div>ИНН&nbsp;5040197296</div>
         <div>ОГРН&nbsp;1255000069213</div>

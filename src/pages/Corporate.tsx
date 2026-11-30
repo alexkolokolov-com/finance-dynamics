@@ -253,7 +253,7 @@ const Corporate = () => {
                 "«Сотрудники, испытывающие проблемы с личными финансами, в 5 раз чаще отвлекаются на работе»"
               )}
             </blockquote>
-            <figcaption className="mt-3 font-body text-xs md:text-sm text-foreground/50">
+            <figcaption className="mt-3 font-body text-xs md:text-sm text-muted-foreground">
               {nbsp("PwC Employee Financial Wellness Survey")}
             </figcaption>
           </figure>

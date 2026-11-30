@@ -76,7 +76,7 @@ const Book = () => {
           <div className={inner}>
             <h2 className={heading}>{nbsp("Чем будет полезно?")}</h2>
             <ul className="mt-8 grid gap-8 md:grid-cols-3 md:gap-10">
-              {book.benefits.map(benefit => <li key={benefit.title} className="border-t border-primary-foreground/25 pt-6"><Check className="mb-5 text-accent" size={28} aria-hidden="true" /><h3 className="text-xl font-semibold leading-snug tracking-normal md:text-2xl">{nbsp(benefit.title)}</h3><p className="mt-3 text-lg leading-relaxed text-primary-foreground/90">{nbsp(benefit.text)}</p></li>)}
+              {book.benefits.map(benefit => <li key={benefit.title} className="border-t border-primary-foreground/25 pt-6"><Check className="mb-5 text-accent-on-dark" size={28} aria-hidden="true" /><h3 className="text-xl font-semibold leading-snug tracking-normal md:text-2xl">{nbsp(benefit.title)}</h3><p className="mt-3 text-lg leading-relaxed text-primary-foreground/90">{nbsp(benefit.text)}</p></li>)}
             </ul>
           </div>
         </section>

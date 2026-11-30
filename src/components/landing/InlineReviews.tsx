@@ -49,8 +49,8 @@ const toneClasses = (tone: Tone) =>
         quote: "text-foreground border-l-2 border-accent",
         toggle: "text-foreground hover:text-accent",
         section: "text-foreground/85",
-        sectionLabel: "text-foreground/55",
-        avatarFallback: "bg-muted border-foreground/15 text-foreground/55",
+        sectionLabel: "text-muted-foreground",
+        avatarFallback: "bg-muted border-foreground/15 text-muted-foreground",
         avatarBorder: "border-foreground/15",
         divider: "border-foreground/10",
       };

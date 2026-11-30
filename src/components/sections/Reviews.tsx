@@ -46,7 +46,7 @@ export const Reviews = () => {
             <h2 className="font-display text-4xl md:text-6xl font-bold leading-[0.95] tracking-tight">
               Эксперимент
               <br />
-              <span className="text-accent">воспроизводится.</span>
+              <span className="text-accent-on-dark">воспроизводится.</span>
             </h2>
             <p className="mt-6 font-body text-lg text-background/70 max-w-2xl">
               4&nbsp;из&nbsp;4&nbsp;учеников фиксируют рост капитала в&nbsp;первые 6&nbsp;месяцев. Вот&nbsp;что они говорят.
@@ -64,7 +64,7 @@ export const Reviews = () => {
                 <span className="font-mono text-[11px] uppercase tracking-widest text-background/50">
                   замер №{String(i + 1).padStart(2, "0")}
                 </span>
-                <span className="text-accent text-3xl font-display leading-none">"</span>
+                <span className="text-accent-on-dark text-3xl font-display leading-none">"</span>
               </div>
 
               <blockquote className="font-body text-base md:text-lg leading-relaxed text-background/90 mb-8">
@@ -77,7 +77,7 @@ export const Reviews = () => {
                   <div className="font-mono text-[11px] uppercase tracking-widest text-background/55 mt-1">{r.role}</div>
                 </div>
                 <div className="text-right">
-                  <div className="number-display text-2xl text-accent">{r.metric}</div>
+                  <div className="number-display text-2xl text-accent-on-dark">{r.metric}</div>
                   <div className="font-mono text-[10px] uppercase tracking-widest text-background/55 mt-1">{r.label}</div>
                 </div>
               </figcaption>

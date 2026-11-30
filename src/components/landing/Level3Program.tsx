@@ -78,7 +78,7 @@ const LevelProgram = ({ id, number, title, subtitle, lessons }: { id: string; nu
         {lessons.map((lesson, i) => (
           <article key={lesson.title} className="border-t border-foreground/20 py-6">
             <p className="number-display text-5xl text-accent">{String(i + 1).padStart(2, "0")}</p>
-            <p className="mt-4 font-body text-sm font-semibold text-foreground/60">{nbsp(`Урок ${i + 1}`)}</p>
+            <p className="mt-4 font-body text-sm font-semibold text-muted-foreground">{nbsp(`Урок ${i + 1}`)}</p>
             <h3 className="mt-1 font-display text-2xl font-semibold leading-tight">{nbsp(lesson.title)}</h3>
             <ul className="mt-5 space-y-2.5 border-l-2 border-accent pl-4">
               {lesson.points.map((p) => (

@@ -117,14 +117,14 @@ const ReviewCard = ({ r, index }: { r: Review; index: number }) => {
           ) : (
             <span
               aria-hidden
-              className="w-12 h-12 rounded-full bg-muted border border-foreground/15 grid place-items-center font-display text-lg text-foreground/55 shrink-0"
+              className="w-12 h-12 rounded-full bg-muted border border-foreground/15 grid place-items-center font-display text-lg text-muted-foreground shrink-0"
             >
               {r.name.charAt(0)}
             </span>
           )}
           <div className="min-w-0">
             <h2 className="font-display font-bold text-xl leading-tight">{r.name}</h2>
-            <p className="font-mono text-[11px] uppercase tracking-widest text-foreground/55 mt-1">
+            <p className="font-mono text-[11px] uppercase tracking-widest text-muted-foreground mt-1">
               {r.role || "—"}
             </p>
           </div>
@@ -141,7 +141,7 @@ const ReviewCard = ({ r, index }: { r: Review; index: number }) => {
             {r.pains.map((p) => (
               <span
                 key={`p-${p}`}
-                className="font-mono text-[10px] uppercase tracking-widest px-2 py-1 border border-foreground/20 text-foreground/60"
+                className="font-mono text-[10px] uppercase tracking-widest px-2 py-1 border border-foreground/20 text-muted-foreground"
               >
                 {labelFor(p, painLabels)}
               </span>
@@ -173,7 +173,7 @@ const ReviewCard = ({ r, index }: { r: Review; index: number }) => {
             {sections.map((s, i) => (
               <div key={i}>
                 {s.label && (
-                  <div className="font-mono text-[10px] uppercase tracking-widest text-foreground/55 mb-2">
+                  <div className="font-mono text-[10px] uppercase tracking-widest text-muted-foreground mb-2">
                     {s.label}
                   </div>
                 )}
@@ -269,7 +269,7 @@ const Reviews = () => {
           </div>
 
           {filtered.length === 0 && (
-            <p className="font-body text-foreground/60">По этому фильтру пока пусто.</p>
+            <p className="font-body text-muted-foreground">По этому фильтру пока пусто.</p>
           )}
         </section>
       </main>

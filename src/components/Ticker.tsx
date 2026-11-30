@@ -14,7 +14,7 @@ export const Ticker = () => (
       {[...items, ...items].map((t, i) => (
         <span key={i} className="text-sm flex items-center gap-12">
           {t}
-          <span className="text-accent">◆</span>
+          <span className="text-accent-on-dark">◆</span>
         </span>
       ))}
     </div>

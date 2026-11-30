@@ -20,7 +20,7 @@ export const Figure = ({
         md:aspect-auto md:object-contain md:rounded-2xl md:border md:border-border
         md:container-px md:max-w-5xl md:mx-auto"
     />
-    <figcaption className="container-px max-w-3xl mx-auto mt-3 text-center font-body text-sm text-foreground/55">
+    <figcaption className="container-px max-w-3xl mx-auto mt-3 text-center font-body text-sm text-muted-foreground">
       {caption}
     </figcaption>
   </figure>

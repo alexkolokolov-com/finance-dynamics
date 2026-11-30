@@ -8,7 +8,7 @@ export const OrbitDiagram = ({ className = "" }: { className?: string }) => (
     >
       {/* три эллиптические орбиты, каждая со своим вращением */}
       <g style={{ transformOrigin: "120px 120px", animation: "spin 18s linear infinite" }}>
-        <ellipse cx="120" cy="120" rx="100" ry="38" strokeWidth="1.2" className="text-foreground/40" />
+        <ellipse cx="120" cy="120" rx="100" ry="38" strokeWidth="1.2" className="text-muted-foreground" />
         <circle r="5" cx="220" cy="120" className="fill-accent text-accent" stroke="none" />
       </g>
       <g style={{ transformOrigin: "120px 120px", animation: "spin 26s linear infinite reverse" }}>
@@ -20,7 +20,7 @@ export const OrbitDiagram = ({ className = "" }: { className?: string }) => (
           transform="rotate(60 120 120)"
           strokeWidth="1.2"
           strokeDasharray="3 4"
-          className="text-foreground/35"
+          className="text-muted-foreground"
         />
         <circle r="4" cx="170" cy="206.6" className="fill-chalk-coral text-chalk-coral" stroke="none" />
       </g>

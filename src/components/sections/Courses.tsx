@@ -46,7 +46,7 @@ export const Courses = () => {
             <h2 className="font-display text-4xl md:text-6xl font-bold leading-[0.95] tracking-tight">
               Каталог курсов.
               <br />
-              <span className="text-foreground/40">Два контура движения.</span>
+              <span className="text-muted-foreground">Два контура движения.</span>
             </h2>
           </div>
         </div>
@@ -60,21 +60,21 @@ export const Courses = () => {
               }`}
             >
               <div className="flex items-start justify-between mb-8">
-                <span className={`font-mono text-[10px] uppercase tracking-widest ${c.accent ? "text-background/60" : "text-foreground/50"}`}>
+                <span className={`font-mono text-[10px] uppercase tracking-widest ${c.accent ? "text-background/60" : "text-muted-foreground"}`}>
                   {c.code}
                 </span>
-                <span className={`px-2.5 py-1 text-[10px] font-mono uppercase tracking-widest border ${c.accent ? "border-accent text-accent" : "border-foreground/30"}`}>
+                <span className={`px-2.5 py-1 text-[10px] font-mono uppercase tracking-widest border ${c.accent ? "border-accent text-accent-on-dark" : "border-foreground/30"}`}>
                   {c.duration}
                 </span>
               </div>
 
               <h3 className="font-display text-4xl md:text-5xl font-bold leading-tight tracking-tight">{c.name}</h3>
-              <div className={`font-mono text-xs uppercase tracking-widest mt-2 ${c.accent ? "text-accent" : "text-foreground/50"}`}>
+              <div className={`font-mono text-xs uppercase tracking-widest mt-2 ${c.accent ? "text-accent-on-dark" : "text-muted-foreground"}`}>
                 {c.sub}
               </div>
 
               <div className={`formula mt-6 pb-6 border-b ${c.accent ? "border-background/20" : "border-foreground/15"}`}>
-                <span className={c.accent ? "text-background/70" : "text-foreground/60"}>{c.formula}</span>
+                <span className={c.accent ? "text-background/70" : "text-muted-foreground"}>{c.formula}</span>
               </div>
 
               <p className={`mt-6 leading-relaxed ${c.accent ? "text-background/85" : "text-foreground/75"}`}
@@ -84,7 +84,7 @@ export const Courses = () => {
               <ul className="mt-6 space-y-2.5">
                 {c.items.map((i) => (
                   <li key={i} className={`flex items-start gap-3 text-sm ${c.accent ? "text-background/85" : "text-foreground/80"}`}>
-                    <span className={`font-mono mt-0.5 ${c.accent ? "text-accent" : "text-accent"}`}>◆</span>
+                    <span className={`font-mono mt-0.5 ${c.accent ? "text-accent-on-dark" : "text-accent"}`}>◆</span>
                     {i}
                   </li>
                 ))}

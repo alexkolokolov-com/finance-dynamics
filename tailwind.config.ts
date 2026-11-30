@@ -42,6 +42,7 @@ export default {
           DEFAULT: "hsl(var(--accent))",
           foreground: "hsl(var(--accent-foreground))",
           soft: "hsl(var(--accent-soft))",
+          "on-dark": "hsl(var(--accent-on-dark))",
         },
         popover: {
           DEFAULT: "hsl(var(--popover))",

@@ -146,7 +146,7 @@ export const RegisterDialog = ({
             {title}
           </h2>
           {subtitle && (
-            <p className="mt-2 font-mono text-[11px] uppercase tracking-widest text-foreground/55">
+            <p className="mt-2 font-mono text-[11px] uppercase tracking-widest text-muted-foreground">
               {subtitle}
             </p>
           )}
@@ -154,7 +154,7 @@ export const RegisterDialog = ({
         <div className="relative">
           <div className="absolute inset-0 flex flex-col items-center justify-center gap-4 bg-card pointer-events-none">
             <Loader2 className="h-8 w-8 text-accent animate-spin" strokeWidth={1.5} />
-            <div className="font-mono text-[10px] uppercase tracking-[0.25em] text-foreground/55">
+            <div className="font-mono text-[10px] uppercase tracking-[0.25em] text-muted-foreground">
               форма загружается
             </div>
           </div>

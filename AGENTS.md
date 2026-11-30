@@ -1,5 +1,7 @@
 # Project architecture
 
+- Use the accent-on-dark token for accent text on dark surfaces, keeping the standard accent on light surfaces so both remain readable.
+
 - Initialize the site Metrika counter only in index.html, keeping the informational cookie notice independent of analytics loaders and goal helpers, to avoid duplicate counter initialization.
 - Use the same scoped legal-document layout for the offer and Markdown legal pages; change presentation without rewriting legal source text.
 

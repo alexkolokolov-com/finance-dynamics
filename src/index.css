@@ -29,7 +29,8 @@
     --muted-foreground: 32 9% 40%;   /* #6E665B */
 
     /* Тёплая глина — основной акцент */
-    --accent: 12 56% 50%;            /* #C2553B терракота */
+    --accent: 12 56% 46%;            /* #B74E34 терракота */
+    --accent-on-dark: 12 70% 60%;
     --accent-foreground: 36 38% 97%;
     --accent-soft: 14 60% 78%;       /* #E8B8A4 peach */
 
@@ -39,28 +40,28 @@
     --longevity-second: 14 60% 78%;
     --longevity-third: 30 5% 82%;
     --longevity-third-foreground: 30 5% 34%;
-    --longevity-crisis: 12 56% 50%;
+    --longevity-crisis: 12 56% 46%;
 
     /* Совместимость со старыми классами — нейтрализованы */
     --chalk: 32 9% 40%;
     --chalk-blue: 32 9% 40%;
-    --chalk-coral: 12 56% 50%;
+    --chalk-coral: 12 56% 46%;
 
     --destructive: 0 65% 48%;
     --destructive-foreground: 36 38% 97%;
 
     --border: 32 22% 86%;            /* #E8E0D2 */
     --input: 32 22% 86%;
-    --ring: 12 56% 50%;
+    --ring: 12 56% 46%;
 
     --radius: 0.75rem;
 
     /* Мягкие эффекты */
-    --grad-chalk: radial-gradient(circle at 30% 20%, hsl(12 56% 50% / 0.06), transparent 60%);
+    --grad-chalk: radial-gradient(circle at 30% 20%, hsl(12 56% 46% / 0.06), transparent 60%);
     --grad-board: linear-gradient(180deg, hsl(28 16% 11%) 0%, hsl(28 16% 8%) 100%);
     --shadow-paper: 0 1px 0 hsl(28 16% 11% / 0.04), 0 24px 48px -24px hsl(28 16% 11% / 0.18);
     --shadow-hard: 0 12px 32px -16px hsl(28 16% 11% / 0.22);
-    --shadow-hard-amber: 0 16px 36px -18px hsl(12 56% 50% / 0.35);
+    --shadow-hard-amber: 0 16px 36px -18px hsl(12 56% 46% / 0.35);
 
     --sidebar-background: 36 38% 97%;
     --sidebar-foreground: 28 16% 11%;
@@ -69,7 +70,7 @@
     --sidebar-accent: 34 18% 92%;
     --sidebar-accent-foreground: 28 16% 11%;
     --sidebar-border: 32 22% 86%;
-    --sidebar-ring: 12 56% 50%;
+    --sidebar-ring: 12 56% 46%;
   }
 }
 

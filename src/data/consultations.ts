@@ -12,12 +12,12 @@ export type ConsultationSlot = {
 };
 
 export const consultationCalendar: ConsultationSlot[] = [
-  { month: "Ноябрь", discount: 0, seats: 4 },
   { month: "Декабрь", discount: 20, seats: 1 },
-  { month: "Январь 2027", discount: 30, seats: 5 },
-  { month: "Февраль 2027", discount: 40, seats: 2 },
-  { month: "Март 2027", discount: 60, seats: 10 },
-  { month: "Апрель 2027", discount: 60, seats: 10 },
+  { month: "Январь 2027", discount: 20, seats: 4 },
+  { month: "Февраль 2027", discount: 30, seats: 2 },
+  { month: "Март 2027", discount: 40, seats: 9 },
+  { month: "Апрель 2027", discount: 50, seats: 10 },
+  { month: "Май 2027", discount: 60, seats: 10 },
 ];
 
 export const consultationPrice = (discount: number) =>

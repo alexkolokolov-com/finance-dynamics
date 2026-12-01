@@ -13,37 +13,44 @@ const slot = (month: string) => {
 };
 
 describe("consultation calendar prices", () => {
-  it("has six months from November to April 2027", () => {
+  it("has six months from December to May 2027", () => {
     expect(consultationCalendar.map((c) => c.month)).toEqual([
-      "Ноябрь",
       "Декабрь",
       "Январь 2027",
       "Февраль 2027",
       "Март 2027",
       "Апрель 2027",
+      "Май 2027",
     ]);
-  });
-
-  it("sells November at full price", () => {
-    expect(slot("Ноябрь").discount).toBe(0);
-    expect(consultationPrice(slot("Ноябрь").discount)).toBe(20000);
   });
 
   it("sells December at 16 000", () => {
     expect(consultationPrice(slot("Декабрь").discount)).toBe(16000);
   });
 
-  it("sells January 2027 at 14 000", () => {
-    expect(consultationPrice(slot("Январь 2027").discount)).toBe(14000);
+  it("sells January 2027 at 16 000 with 4 seats", () => {
+    expect(consultationPrice(slot("Январь 2027").discount)).toBe(16000);
+    expect(slot("Январь 2027").seats).toBe(4);
   });
 
-  it("sells February 2027 at 12 000", () => {
-    expect(consultationPrice(slot("Февраль 2027").discount)).toBe(12000);
+  it("sells February 2027 at 14 000 with 2 seats", () => {
+    expect(consultationPrice(slot("Февраль 2027").discount)).toBe(14000);
+    expect(slot("Февраль 2027").seats).toBe(2);
   });
 
-  it("sells March and April 2027 at 8 000", () => {
-    expect(consultationPrice(slot("Март 2027").discount)).toBe(8000);
-    expect(consultationPrice(slot("Апрель 2027").discount)).toBe(8000);
+  it("sells March 2027 at 12 000 with 9 seats", () => {
+    expect(consultationPrice(slot("Март 2027").discount)).toBe(12000);
+    expect(slot("Март 2027").seats).toBe(9);
+  });
+
+  it("sells April 2027 at 10 000 with 10 seats", () => {
+    expect(consultationPrice(slot("Апрель 2027").discount)).toBe(10000);
+    expect(slot("Апрель 2027").seats).toBe(10);
+  });
+
+  it("sells May 2027 at 8 000 with 10 seats", () => {
+    expect(consultationPrice(slot("Май 2027").discount)).toBe(8000);
+    expect(slot("Май 2027").seats).toBe(10);
   });
 
   it("never discounts below 60%", () => {
@@ -55,7 +62,7 @@ describe("consultation calendar prices", () => {
 
 describe("consultation calendar remaining seats", () => {
   it("matches the booking widget", () => {
-    expect(consultationCalendar.map((c) => c.seats)).toEqual([4, 1, 5, 2, 10, 10]);
+    expect(consultationCalendar.map((c) => c.seats)).toEqual([1, 4, 2, 9, 10, 10]);
   });
 
   it("counts seats in Russian", () => {

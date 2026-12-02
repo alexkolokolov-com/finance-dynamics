@@ -92,7 +92,7 @@ export const Marathon = () => {
             </p>
 
             <p className="mt-6 font-body text-base sm:text-lg text-[hsl(var(--chalk))]/60 max-w-2xl mx-auto">
-              Без магии — только реальные законы движения денег:
+              Без магии – только реальные законы движения денег:
             </p>
 
             <div className="mt-5 flex flex-wrap justify-center gap-2 sm:gap-3">

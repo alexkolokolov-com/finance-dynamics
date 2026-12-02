@@ -167,14 +167,14 @@ export const PricingCalculator = ({ pdfMode = false, selection, onSelectionChang
               </div>
             </div>
             <div className="text-right font-display text-3xl font-semibold text-foreground">
-              {supportCost > 0 ? `+ ${rub(supportCost)}` : "—"}
+              {supportCost > 0 ? `+ ${rub(supportCost)}` : "–"}
             </div>
           </div>
 
           <div className="grid gap-4 bg-foreground px-6 py-5 text-background md:grid-cols-[1fr_auto] md:items-end">
             <div>
               <div className="font-body text-[11px] uppercase tracking-wide text-background/50">Экономия</div>
-              <div className="mt-1 font-display text-xl font-semibold text-accent-on-dark">{saving > 0 ? rub(saving) : "—"}</div>
+              <div className="mt-1 font-display text-xl font-semibold text-accent-on-dark">{saving > 0 ? rub(saving) : "–"}</div>
             </div>
             <div className="md:text-right">
               <div className="font-body text-[11px] uppercase tracking-wide text-background/50">Итого</div>
@@ -401,7 +401,7 @@ export const PricingCalculator = ({ pdfMode = false, selection, onSelectionChang
         </div>
         <div>
           <div className="font-body text-[10px] text-background/50">Экономия</div>
-          <div className="mt-1 font-display text-sm font-semibold text-accent-on-dark">{saving > 0 ? rub(saving) : "—"}</div>
+          <div className="mt-1 font-display text-sm font-semibold text-accent-on-dark">{saving > 0 ? rub(saving) : "–"}</div>
         </div>
         <div className="md:text-right">
           <div className="font-body text-[10px] text-background/50">Итого</div>

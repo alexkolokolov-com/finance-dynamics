@@ -25,12 +25,12 @@ const audience = [
   {
     title: "Копить не получается",
     text:
-      "Пробовал бюджеты и таблицы — забрасываю через месяц. Нужна модель, которая работает годами.",
+      "Пробовал бюджеты и таблицы – забрасываю через месяц. Нужна модель, которая работает годами.",
   },
   {
     title: "Хочу собрать капитал",
     text:
-      "Есть цель — квартира, обучение детей, финансовая независимость. Нужен понятный план и скорость.",
+      "Есть цель – квартира, обучение детей, финансовая независимость. Нужен понятный план и скорость.",
   },
   {
     title: "Планирую следующий год",
@@ -48,12 +48,12 @@ const stages = [
   {
     n: "02",
     title: "Модель бюджета",
-    text: "Собираем персональную систему учёта — простую, которой вы будете пользоваться годами.",
+    text: "Собираем персональную систему учёта – простую, которой вы будете пользоваться годами.",
   },
   {
     n: "03",
     title: "Стратегия капитала",
-    text: "Строим план накопления: подушка, цели, инвестиции — под ваш доход и образ жизни.",
+    text: "Строим план накопления: подушка, цели, инвестиции – под ваш доход и образ жизни.",
   },
 ];
 
@@ -64,7 +64,7 @@ const results = [
   },
   {
     title: "Рабочая система учёта",
-    text: "Простая модель бюджета, которую не нужно вести часами — 10 минут в неделю.",
+    text: "Простая модель бюджета, которую не нужно вести часами – 10 минут в неделю.",
   },
   {
     title: "План накопления",
@@ -292,7 +292,7 @@ const Consultations = () => {
               Как проходит
             </h2>
             <div className="font-mono text-xs uppercase tracking-widest text-accent">
-              Длительность — 90 минут
+              Длительность – 90 минут
             </div>
           </div>
 
@@ -330,7 +330,7 @@ const Consultations = () => {
             </h2>
             <div className="mt-8 flex flex-col md:flex-row md:items-end md:justify-between gap-8">
               <p className="font-serif-display text-xl md:text-2xl leading-snug text-foreground/80 max-w-3xl">
-                Забронируйте консультацию сейчас по&nbsp;выгодной цене и&nbsp;воспользуйтесь ею к&nbsp;концу года — когда будете планировать стратегию на&nbsp;следующий.
+                Забронируйте консультацию сейчас по&nbsp;выгодной цене и&nbsp;воспользуйтесь ею к&nbsp;концу года – когда будете планировать стратегию на&nbsp;следующий.
               </p>
               <BookButton className="shrink-0 w-full md:w-auto" />
             </div>
@@ -373,7 +373,7 @@ const Consultations = () => {
                               −{c.discount}%
                             </span>
                           ) : (
-                            <span className="font-body text-muted-foreground">—</span>
+                            <span className="font-body text-muted-foreground">–</span>
                           )}
                         </td>
                         <td className="px-6 py-5">
@@ -417,7 +417,7 @@ const Consultations = () => {
                         −{c.discount}%
                       </span>
                     ) : (
-                      <span className="font-body text-muted-foreground">—</span>
+                      <span className="font-body text-muted-foreground">–</span>
                     )}
                   </div>
                   <div className="flex items-baseline justify-between gap-3">
@@ -454,7 +454,7 @@ const Consultations = () => {
             Логика цены
           </div>
           <h2 className="font-serif-display font-semibold leading-[0.95] tracking-tight text-4xl md:text-6xl animate-fade-up max-w-4xl">
-            Почему чем дальше — тем дешевле?
+            Почему чем дальше – тем дешевле?
           </h2>
 
           <figure className="mt-12 bg-card border border-foreground/15 p-6 md:p-12 hard-shadow animate-fade-up">
@@ -491,7 +491,7 @@ const Consultations = () => {
                     Этот подход я хочу продемонстрировать на&nbsp;своих консультациях: чем длиннее горизонт планирования, тем лучше.
                   </p>
                   <p className="mt-4">
-                    Если вы сейчас задумаетесь о&nbsp;подведении итогов года и&nbsp;финансовом плане на&nbsp;следующий{"\u00A0"}— то сделаете это вместе со&nbsp;мной в&nbsp;разы эффективнее и&nbsp;на&nbsp;60% дешевле.
+                    Если вы сейчас задумаетесь о&nbsp;подведении итогов года и&nbsp;финансовом плане на&nbsp;следующий{"\u00A0"}– то сделаете это вместе со&nbsp;мной в&nbsp;разы эффективнее и&nbsp;на&nbsp;60% дешевле.
                   </p>
                 </blockquote>
                 <div className="mt-8">

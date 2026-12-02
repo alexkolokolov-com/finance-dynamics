@@ -68,7 +68,7 @@ const ReviewCard = ({ r, index }: { r: Review; index: number }) => {
         ) : img ? (
           <img
             src={img}
-            alt={`${r.name} — ${r.role}`}
+            alt={`${r.name} – ${r.role}`}
             loading="lazy"
             className="absolute inset-0 w-full h-full object-cover"
             onError={(e) => {
@@ -125,7 +125,7 @@ const ReviewCard = ({ r, index }: { r: Review; index: number }) => {
           <div className="min-w-0">
             <h2 className="font-display font-bold text-xl leading-tight">{r.name}</h2>
             <p className="font-mono text-[11px] uppercase tracking-widest text-muted-foreground mt-1">
-              {r.role || "—"}
+              {r.role || "–"}
             </p>
           </div>
         </header>
@@ -223,7 +223,7 @@ const Reviews = () => {
               </h1>
               <p className="mt-6 font-body text-lg md:text-xl text-foreground/70 max-w-2xl">
                 {reviews.length}&nbsp;историй учеников: как было до, что изменилось после, и какие
-                инструменты сработали. Фото, видео и полные тексты&nbsp;— без&nbsp;монтажа.
+                инструменты сработали. Фото, видео и полные тексты&nbsp;– без&nbsp;монтажа.
               </p>
             </div>
           </div>

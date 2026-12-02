@@ -32,7 +32,7 @@ export const Expert = ({ cta }: ExpertProps) => {
 
             <div className="mt-8 space-y-4 text-base md:text-lg text-background/80 leading-relaxed max-w-2xl">
               <p>
-                14&nbsp;лет проработал в&nbsp;корпорациях, последние годы — финансовым
+                14&nbsp;лет проработал в&nbsp;корпорациях, последние годы – финансовым
                 руководителем с&nbsp;бюджетом в&nbsp;6&nbsp;млрд&nbsp;₽. Потом перенёс этот
                 опыт в&nbsp;личные финансы обычных людей.
               </p>

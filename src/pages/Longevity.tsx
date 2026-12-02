@@ -9,12 +9,12 @@ import longevityHero from "@/assets/longevity-hero.jpg";
 import { usePageMeta } from "@/hooks/usePageMeta";
 
 const Longevity = () => {
-  usePageMeta({ title: "Финансовое долголетие — интерактивный таймлайн", description: "Финансовое долголетие: как планировать деньги на горизонте 120 лет. Интерактивный таймлайн и примеры известных людей." });
+  usePageMeta({ title: "Финансовое долголетие – интерактивный таймлайн", description: "Финансовое долголетие: как планировать деньги на горизонте 120 лет. Интерактивный таймлайн и примеры известных людей." });
   const [headlineWord, setHeadlineWord] = useState("");
   const [headlineIsFinal, setHeadlineIsFinal] = useState(false);
 
   useEffect(() => {
-    document.title = "Финансовое долголетие — интерактивный таймлайн";
+    document.title = "Финансовое долголетие – интерактивный таймлайн";
     const description = "Интерактивная история о длинной жизни и финансовом горизонте от 0 до 120 лет.";
     let meta = document.querySelector<HTMLMetaElement>('meta[name="description"]');
     if (!meta) {

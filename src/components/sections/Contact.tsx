@@ -30,7 +30,7 @@ export const Contact = () => {
               <span className="text-accent">Поймаем волну.</span>
             </h2>
             <p className="mt-6 font-body text-foreground/70 max-w-md leading-relaxed">
-              Расскажите, что хотите изменить в&nbsp;своих финансах. Мы&nbsp;подберём подходящий формат — марафон, курс или личное сопровождение.
+              Расскажите, что хотите изменить в&nbsp;своих финансах. Мы&nbsp;подберём подходящий формат – марафон, курс или личное сопровождение.
             </p>
 
             <div className="mt-10 space-y-4">

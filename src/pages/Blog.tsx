@@ -26,7 +26,7 @@ const Blog = () => {
               <span className="italic font-normal">Блог</span>
             </h1>
             <p className="mt-8 font-serif-display text-xl md:text-2xl leading-snug text-foreground/80 max-w-3xl">
-              Заметки, инструменты и&nbsp;разборы — то, что помогает увидеть деньги
+              Заметки, инструменты и&nbsp;разборы – то, что помогает увидеть деньги
               как&nbsp;систему, а&nbsp;не&nbsp;как&nbsp;череду случайностей.
             </p>
           </div>

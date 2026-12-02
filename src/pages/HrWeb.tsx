@@ -33,11 +33,11 @@ const expertFacts: FactCard[] = [
   { kind: "metric", value: "14", unit: "лет", sub: nbsp("в Procter & Gamble") },
   { kind: "metric", value: "3", unit: "года", sub: nbsp("консалтинга по личным финансам") },
   { kind: "metric", value: "1500", sub: nbsp("семей прошли программы и консультации") },
-  { kind: "metric", value: "200", unit: "тыс.", sub: nbsp("от 200 тысяч до 1,2 млн рублей — ежемесячные бюджеты семей") },
+  { kind: "metric", value: "200", unit: "тыс.", sub: nbsp("от 200 тысяч до 1,2 млн рублей – ежемесячные бюджеты семей") },
 ];
 
 const HrWeb = () => {
-   usePageMeta({ title: "Финансовое благополучие сотрудников — вебинар для HR", description: "Бесплатный вебинар Василия Мещерякова 23 октября в 19:00 Мск: как financial wellbeing дополняет корпоративные бенефиты. Практические упражнения и диагностика команды. 60 минут.", path: "/hr-web", image: `https://vasyaifin.lovable.app${socialImage.url}`, imageAlt: "Финансовый стресс сотрудника — иллюстрация программы вебинара для HR" });
+   usePageMeta({ title: "Финансовое благополучие сотрудников – вебинар для HR", description: "Бесплатный вебинар Василия Мещерякова 23 октября в 19:00 Мск: как financial wellbeing дополняет корпоративные бенефиты. Практические упражнения и диагностика команды. 60 минут.", path: "/hr-web", image: `https://vasyaifin.lovable.app${socialImage.url}`, imageAlt: "Финансовый стресс сотрудника – иллюстрация программы вебинара для HR" });
   return (
     <>
       <SiteHeader pageNav={pageNav} />
@@ -146,7 +146,7 @@ const HrWeb = () => {
                 </p>
               </div>
               <p className="mt-6 text-lg leading-relaxed">
-                {nbsp("Понятный язык для всех уровней — от рядовых специалистов до топ\u2011менеджеров")}
+                {nbsp("Понятный язык для всех уровней – от рядовых специалистов до топ\u2011менеджеров")}
               </p>
             </div>
           </div>

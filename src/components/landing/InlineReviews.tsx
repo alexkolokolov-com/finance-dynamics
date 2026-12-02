@@ -234,7 +234,7 @@ export const InlineReviewFeature = ({
                 {thumb ? (
                   <img
                     src={thumb}
-                    alt={`${r.name} — видео отзыв`}
+                    alt={`${r.name} – видео отзыв`}
                     loading="lazy"
                     className="absolute inset-0 w-full h-full object-cover"
                     onError={(e) => {

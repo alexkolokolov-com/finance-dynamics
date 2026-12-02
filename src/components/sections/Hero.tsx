@@ -14,7 +14,7 @@ export const Hero = () => {
           <div className="col-span-12 lg:col-span-4 lg:pb-4 animate-fade-up" style={{ animationDelay: '0.25s' }}>
             <p className="font-body text-base md:text-lg text-foreground/75 max-w-md leading-relaxed">
               Авторский проект Василия&nbsp;Мещерякова. Помогаю обычным людям спокойно
-              разобраться с&nbsp;деньгами — без паники и громких обещаний.
+              разобраться с&nbsp;деньгами – без паники и громких обещаний.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
               <a href="#marathon" className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-foreground text-background text-sm hover:bg-accent transition-colors">

@@ -16,7 +16,7 @@ const inner = "container-px mx-auto max-w-7xl";
 const heading = "font-display text-3xl font-semibold leading-tight tracking-normal md:text-4xl";
 
 const Book = () => {
-  usePageMeta({ title: "Ленивый бюджет — книга Василия Мещерякова", description: "Книга «Ленивый бюджет»: личный бюджет, умные расходы, рост дохода, активы для жизни и инвестиции. Вступление автора и содержание 11 глав.", path: "/book" });
+  usePageMeta({ title: "Ленивый бюджет – книга Василия Мещерякова", description: "Книга «Ленивый бюджет»: личный бюджет, умные расходы, рост дохода, активы для жизни и инвестиции. Вступление автора и содержание 11 глав.", path: "/book" });
 
   return (
     <>

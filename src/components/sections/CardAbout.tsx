@@ -79,7 +79,7 @@ type CardAboutProps = {
 
 const defaultHeading = (
   <>
-    Личные финансы — это <span className="italic font-normal">физика</span>,
+    Личные финансы – это <span className="italic font-normal">физика</span>,
     а не <span className="italic font-normal">магия</span>.
   </>
 );

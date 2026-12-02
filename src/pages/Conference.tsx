@@ -16,11 +16,11 @@ const pageNav: HeaderNavLink[] = [
 
 const painQuotes = [
   {
-    quote: "Бюджет был «нулевой и минусовой» — одна мысль о нём вызывала ужас.",
+    quote: "Бюджет был «нулевой и минусовой» – одна мысль о нём вызывала ужас.",
     author: "Татьяна, врач",
   },
   {
-    quote: "Зарабатываю, но не могу точно посчитать — куда уходят деньги. Это давит даже физически.",
+    quote: "Зарабатываю, но не могу точно посчитать – куда уходят деньги. Это давит даже физически.",
     author: "Владимир, IT-предприниматель",
   },
   {
@@ -28,7 +28,7 @@ const painQuotes = [
     author: "Сергей, проектировщик",
   },
   {
-    quote: "Хочется накапливать быстрее, но непонятно — с какой стороны вообще зайти.",
+    quote: "Хочется накапливать быстрее, но непонятно – с какой стороны вообще зайти.",
     author: "Алексей, аналитик",
   },
 ];
@@ -38,7 +38,7 @@ const sections = [
     n: "01",
     icon: Compass,
     title: "Капитал",
-    subtitle: "Как на самом деле работают деньги — без мистики и «схем»",
+    subtitle: "Как на самом деле работают деньги – без мистики и «схем»",
     keynote: "Яков Миркин",
     talks: [
       "Фундаментальный взгляд на деньги и капитал",
@@ -77,7 +77,7 @@ const sections = [
 
 const speakers = [
   // Секция 1 — Капитал
-  { section: "Капитал", name: "Яков Миркин", role: "Keynote · ИМЭМО РАН, профессор, д.э.н.", topic: "Фундаментальный взгляд на деньги — без мистики" },
+  { section: "Капитал", name: "Яков Миркин", role: "Keynote · ИМЭМО РАН, профессор, д.э.н.", topic: "Фундаментальный взгляд на деньги – без мистики" },
   { section: "Капитал", name: "Гузелия Имаева", role: "Гендиректор Аналитического центра НАФИ", topic: "Финансовое поведение россиян: данные против мифов" },
   { section: "Капитал", name: "Наталья Смирнова", role: "Независимый финансовый советник, 20+ лет", topic: "Личное финансовое планирование без схем" },
   { section: "Капитал", name: "Анна Харнас", role: "Руководитель Центра финграмотности НИФИ Минфина", topic: "Здоровые привычки и защита от мошенничества" },
@@ -97,16 +97,16 @@ const speakers = [
 ];
 
 const benefits = [
-  "Рабочая модель личного бюджета — забираете шаблон сразу после конференции",
+  "Рабочая модель личного бюджета – забираете шаблон сразу после конференции",
   "Карта долгосрочного плана: цели, активы, защита, пенсия",
   "Чек-листы по налоговым льготам и инструментам с понятной логикой",
   "Разбор реальных кейсов участников «Физики финансов»",
   "Запись всех выступлений и материалы спикеров",
-  "Доступ к сообществу — без продаж «волшебных таблеток»",
+  "Доступ к сообществу – без продаж «волшебных таблеток»",
 ];
 
 const Conference = () => {
-  usePageMeta({ title: "Конференция — бесплатно", description: "Бесплатная онлайн-конференция «Вася и финансы»: практические инструменты личных финансов от Василия Мещерякова." });
+  usePageMeta({ title: "Конференция – бесплатно", description: "Бесплатная онлайн-конференция «Вася и финансы»: практические инструменты личных финансов от Василия Мещерякова." });
   useEffect(() => {
     document.title = "Конференция «Вася и финансы» · бесплатно";
     const desc = document.querySelector('meta[name="description"]');
@@ -144,7 +144,7 @@ const Conference = () => {
                 <span className="text-accent italic">финансов</span>
               </h1>
               <p className="mt-6 font-serif-display italic font-normal leading-[1.15] tracking-tight text-[clamp(1.4rem,3.6vw,3rem)] max-w-3xl">
-                Конференция для тех, кто хочет уверенно смотреть в&nbsp;будущее —
+                Конференция для тех, кто хочет уверенно смотреть в&nbsp;будущее –
                 <span className="underline-accent"> с&nbsp;цифрами, а&nbsp;не&nbsp;обещаниями</span>.
               </p>
             </div>
@@ -222,7 +222,7 @@ const Conference = () => {
         <div className="container-px max-w-7xl mx-auto relative">
           <span className="badge-tag border-background/30 text-background/70">§ 01 · зачем мы это делаем</span>
           <h2 className="font-display text-4xl md:text-6xl font-bold leading-[0.95] tracking-tight mt-6 max-w-4xl">
-            Финансовая грамотность —{" "}
+            Финансовая грамотность –{" "}
             <span className="text-accent-on-dark italic">не&nbsp;роскошь</span>, а&nbsp;способ
             не&nbsp;терять годы.
           </h2>
@@ -236,14 +236,14 @@ const Conference = () => {
               </p>
               <p>
                 Мы&nbsp;собрали конференцию <span className="text-accent-on-dark italic">«Вася и&nbsp;финансы»</span>, чтобы
-                выступали практики — люди, которые сами управляют капиталом и&nbsp;ведут учеников
+                выступали практики – люди, которые сами управляют капиталом и&nbsp;ведут учеников
                 к&nbsp;результату. Без волшебных таблеток, маркетинговых масок и&nbsp;курсов «как
                 заработать миллион за&nbsp;месяц».
               </p>
               <p>
-                Конференция бесплатная — потому что грамотность не&nbsp;должна быть привилегией.
+                Конференция бесплатная – потому что грамотность не&nbsp;должна быть привилегией.
                 Хотим, чтобы каждый, кто пришёл, мог уверенно смотреть в&nbsp;будущее своей
-                семьи&nbsp;— и&nbsp;принимать решения, опираясь на&nbsp;цифры, а&nbsp;не&nbsp;на&nbsp;страх.
+                семьи&nbsp;– и&nbsp;принимать решения, опираясь на&nbsp;цифры, а&nbsp;не&nbsp;на&nbsp;страх.
               </p>
             </div>
 
@@ -277,11 +277,11 @@ const Conference = () => {
         <div className="container-px max-w-7xl mx-auto relative">
           <span className="badge-tag">§ 02 · знакомо?</span>
           <h2 className="font-serif-display font-semibold leading-[0.95] tracking-tight text-4xl md:text-6xl mt-6 max-w-4xl">
-            С&nbsp;чем приходят люди — словами{" "}
+            С&nbsp;чем приходят люди – словами{" "}
             <span className="italic text-accent">самих участников</span>.
           </h2>
           <p className="mt-5 max-w-2xl text-foreground/70">
-            Эти цитаты — из&nbsp;отзывов учеников «Физики финансов». Если хотя&nbsp;бы одна откликается, конференция для&nbsp;вас.
+            Эти цитаты – из&nbsp;отзывов учеников «Физики финансов». Если хотя&nbsp;бы одна откликается, конференция для&nbsp;вас.
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-5 mt-12">
@@ -295,7 +295,7 @@ const Conference = () => {
                   {q.quote}
                 </blockquote>
                 <figcaption className="mt-4 font-mono text-[11px] uppercase tracking-widest text-muted-foreground">
-                  — {q.author}
+                  – {q.author}
                 </figcaption>
               </figure>
             ))}
@@ -308,7 +308,7 @@ const Conference = () => {
         <div className="container-px max-w-7xl mx-auto">
           <span className="badge-tag">§ 03 · программа</span>
           <h2 className="font-serif-display font-semibold leading-[0.95] tracking-tight text-4xl md:text-6xl mt-6 max-w-4xl">
-            Три секции — от&nbsp;основ до&nbsp;уверенности
+            Три секции – от&nbsp;основ до&nbsp;уверенности
             <span className="text-accent italic"> в&nbsp;будущем</span>.
           </h2>
 
@@ -358,7 +358,7 @@ const Conference = () => {
             <span className="italic text-accent">продавцов мечты</span>.
           </h2>
           <p className="mt-5 max-w-2xl text-foreground/70">
-            Учёные, финансовые советники, психологи и&nbsp;эксперты по&nbsp;карьере и&nbsp;переговорам — каждый говорит из&nbsp;своей практики и&nbsp;данных.
+            Учёные, финансовые советники, психологи и&nbsp;эксперты по&nbsp;карьере и&nbsp;переговорам – каждый говорит из&nbsp;своей практики и&nbsp;данных.
           </p>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-px bg-foreground/15 border border-foreground/15 mt-12">
@@ -425,7 +425,7 @@ const Conference = () => {
             <span className="text-accent italic">на&nbsp;конференцию</span>
           </h2>
           <p className="mt-5 text-foreground/70 max-w-xl mx-auto">
-            Пришлём программу, ссылки на&nbsp;эфиры и&nbsp;материалы спикеров. Без спама — только по&nbsp;делу.
+            Пришлём программу, ссылки на&nbsp;эфиры и&nbsp;материалы спикеров. Без спама – только по&nbsp;делу.
           </p>
           <div className="mt-10 flex flex-col sm:flex-row gap-3 justify-center">
             <a

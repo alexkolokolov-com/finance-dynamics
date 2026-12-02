@@ -1,9 +1,9 @@
 export const About = () => {
   const principles = [
-    { n: "01", title: "Наблюдение", desc: "Замеряем все денежные потоки. Без эмоций — только данные.", formula: "Σx → данные" },
+    { n: "01", title: "Наблюдение", desc: "Замеряем все денежные потоки. Без эмоций – только данные.", formula: "Σx → данные" },
     { n: "02", title: "Гипотеза", desc: "Формулируем закон, по которому ваши деньги работают именно так.", formula: "H₀ → модель" },
     { n: "03", title: "Эксперимент", desc: "Запускаем стратегию на контролируемом отрезке времени.", formula: "Δt → проверка" },
-    { n: "04", title: "Закон", desc: "То, что воспроизводится — становится вашей финансовой константой.", formula: "k → результат" },
+    { n: "04", title: "Закон", desc: "То, что воспроизводится – становится вашей финансовой константой.", formula: "k → результат" },
   ];
 
   return (
@@ -15,13 +15,13 @@ export const About = () => {
           </div>
           <div className="col-span-12 md:col-span-9">
             <h2 className="font-display text-4xl md:text-6xl font-bold leading-[0.95] tracking-tight">
-              Финансы — <span className="italic font-light">это</span> естественная наука.
+              Финансы – <span className="italic font-light">это</span> естественная наука.
               <br />
               <span className="text-muted-foreground">Магии нет. Есть метод.</span>
             </h2>
             <p className="mt-6 font-body text-lg text-foreground/70 max-w-2xl leading-relaxed">
               Мы&nbsp;разбираем личные деньги по&nbsp;тем&nbsp;же принципам, по&nbsp;которым физика разбирает мир: наблюдение, гипотеза, эксперимент, закон.
-              Никакой мотивационной воды — только воспроизводимые модели поведения с&nbsp;капиталом.
+              Никакой мотивационной воды – только воспроизводимые модели поведения с&nbsp;капиталом.
             </p>
           </div>
         </div>

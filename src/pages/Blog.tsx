@@ -68,7 +68,7 @@ const Blog = () => {
               );
 
               const baseClass =
-                "col-span-12 md:col-span-4 group relative bg-card border border-foreground/15 p-8 md:p-10 flex flex-col animate-fade-up hover:border-accent transition-colors";
+                "col-span-12 md:col-span-6 lg:col-span-4 group relative bg-card border border-foreground/15 p-8 md:p-10 flex flex-col animate-fade-up hover:border-accent transition-colors";
 
               return p.href ? (
                 <Link

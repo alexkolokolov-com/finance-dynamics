@@ -298,7 +298,7 @@ const Lectures = () => {
               </p>
               <div className="mt-8 flex items-baseline gap-3">
                 <span className="font-mono text-xs uppercase tracking-widest text-muted-foreground">от</span>
-                <span className="font-serif-display font-semibold text-5xl md:text-6xl leading-none text-accent">
+                <span className="font-serif-display font-semibold text-5xl lg:text-6xl leading-none text-accent">
                   50&nbsp;000&nbsp;₽
                 </span>
               </div>
@@ -316,7 +316,7 @@ const Lectures = () => {
               </p>
               <div className="mt-8 flex items-baseline gap-3">
                 <span className="font-mono text-xs uppercase tracking-widest text-muted-foreground">от</span>
-                <span className="font-serif-display font-semibold text-5xl md:text-6xl leading-none text-accent">
+                <span className="font-serif-display font-semibold text-5xl lg:text-6xl leading-none text-accent">
                   300&nbsp;000&nbsp;₽
                 </span>
               </div>

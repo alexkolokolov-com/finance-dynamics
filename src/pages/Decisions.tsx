@@ -153,7 +153,7 @@ const Decisions = () => {
       <SiteHeader pageNav={decisionsPageNav} />
 
       {/* HERO */}
-      <section className="relative min-h-screen pt-[146px] lg:pt-[139px] pb-16 overflow-hidden">
+      <section className="relative min-h-screen pt-[146px] pb-16 overflow-hidden">
         <div className="container-px max-w-7xl mx-auto relative">
           <div className="grid grid-cols-12 gap-8 lg:gap-12 items-center min-h-[80vh]">
             <div

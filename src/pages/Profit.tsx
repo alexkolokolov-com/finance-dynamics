@@ -119,7 +119,7 @@ const Profit = () => {
           </div>
 
           {/* Три акцентных подзаголовка — как на /landing */}
-          <div className="mb-8 space-y-1 md:mb-12 md:space-y-2">
+          <div className="mb-8 space-y-1 md:mb-12 md:space-y-2 lg:mb-0">
             {["Планирование\u00A0Роста", "Оптимизация\u00A0Финансов", "и\u00A0Трат"].map((t) => (
               <p key={t} className="font-serif-display text-2xl leading-[1.05] tracking-tight text-foreground sm:text-3xl md:text-5xl lg:text-6xl">
                 {t}
@@ -139,11 +139,11 @@ const Profit = () => {
             <span className="block">ФИТ</span>
           </div>
 
-          <p className="mt-8 max-w-4xl font-display text-3xl font-semibold leading-tight md:mt-10 md:text-5xl">
+          <p className="mt-8 max-w-4xl font-display text-3xl font-semibold leading-tight md:mt-10 md:text-5xl lg:mt-2">
             {nbsp("Разные финансовые задачи требуют разных инструментов")}
           </p>
 
-          <div className="mt-10 md:mt-14">
+          <div className="mt-10 md:mt-14 lg:mt-3">
             <a href="#levels" className="btn-primary hard-shadow">Записаться&nbsp;→</a>
           </div>
 

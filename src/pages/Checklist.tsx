@@ -152,7 +152,7 @@ const Checklist = () => {
           <h1 className="font-serif-display font-semibold leading-[0.95] tracking-tight text-[clamp(2.5rem,8vw,6rem)] animate-fade-up">
             Финансы{" "}
             <br />
-            <span className="italic font-normal">в&nbsp;семье</span>.
+            <span className="italic font-normal">в&nbsp;семье</span>
           </h1>
 
           <p

@@ -179,7 +179,7 @@ const Profit = () => {
         afterIntro={(
           <article className="grid gap-6 bg-accent-soft p-6 md:grid-cols-[minmax(0,1fr)_auto] md:items-center md:gap-10 md:p-9">
             <div>
-              <h2 className="max-w-3xl font-display text-2xl font-semibold leading-tight md:text-4xl">{nbsp("Если вы хотите получить скидку на прохождение курса, это можно сделать через созвон с командой.")}</h2>
+              <h2 className="max-w-3xl font-display text-2xl font-semibold leading-tight md:text-4xl">{nbsp("Если вы хотите получить скидку на прохождение курса, это можно сделать через созвон с командой")}</h2>
               <p className="mt-4 max-w-2xl font-body text-base leading-relaxed text-foreground/80 md:text-lg">{nbsp("Заполните короткую анкету и мы свяжемся с вами в течение суток.")}</p>
             </div>
             <div className="flex flex-col items-start gap-4">

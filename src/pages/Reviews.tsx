@@ -218,7 +218,7 @@ const Reviews = () => {
               <h1 className="font-display text-5xl md:text-7xl font-bold leading-[0.95] tracking-tight">
                 Галерея{" "}
                 <br />
-                <span className="text-accent">отзывов.</span>
+                <span className="text-accent">отзывов</span>
               </h1>
               <p className="mt-6 font-body text-lg md:text-xl text-foreground/70 max-w-2xl">
                 {reviews.length}&nbsp;историй учеников: как было до, что изменилось после, и какие

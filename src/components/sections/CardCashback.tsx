@@ -39,7 +39,7 @@ export const CardCashback = () => {
         <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-8 animate-fade-up">
           <div>
             <h2 className="font-serif-display font-semibold leading-[0.95] tracking-tight text-[clamp(2.5rem,8vw,6rem)]">
-              Кэшбэк-гайд.
+              Кэшбэк-гайд
             </h2>
             <p className="mt-8 font-serif-display text-xl md:text-2xl leading-snug text-foreground/80 max-w-2xl">
               {nbsp(

@@ -55,7 +55,7 @@ const BudgetMethods = () => {
           <h1 className="mt-4 font-serif-display font-semibold leading-[0.95] tracking-tight text-[clamp(2.25rem,7vw,5.5rem)] animate-fade-up">
             <span className="italic font-normal">19&nbsp;способов</span>{" "}
             <br />
-            ведения бюджета.
+            ведения бюджета
           </h1>
 
           <p

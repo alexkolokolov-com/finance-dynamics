@@ -226,7 +226,7 @@ const Decisions = () => {
             <div className="col-span-12 md:col-span-7">
               <h2 className="font-display font-semibold leading-[1.05] tracking-tight text-[clamp(1.75rem,4vw,3rem)]">
                 Финансовая ошибка редко стоит{" "}
-                <span className="text-accent">одну зарплату.</span>
+                <span className="text-accent">одну зарплату</span>
               </h2>
               <p className="mt-5 font-body text-base md:text-lg text-foreground/75 leading-relaxed max-w-2xl">
                 Одно неверное решение по ипотеке, кредитке или «перспективной инвестиции»

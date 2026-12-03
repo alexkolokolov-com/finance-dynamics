@@ -151,7 +151,7 @@ const Lectures = () => {
             § 01 · Для&nbsp;организаций
           </div>
           <h2 className="font-serif-display font-semibold leading-[0.95] tracking-tight text-4xl md:text-6xl animate-fade-up max-w-4xl">
-            Лекции и&nbsp;курсы для&nbsp;сотрудников.
+            Лекции и&nbsp;курсы для&nbsp;сотрудников
           </h2>
           <p className="mt-8 font-serif-display text-xl md:text-2xl leading-snug text-foreground/70 max-w-3xl animate-fade-up">
             Провожу лекции и&nbsp;полноценные образовательные курсы для&nbsp;команд – от&nbsp;одного выступления до&nbsp;программы на&nbsp;несколько месяцев. Форматы адаптирую под&nbsp;задачи компании.
@@ -190,7 +190,7 @@ const Lectures = () => {
             § 02 · Для&nbsp;сообществ
           </div>
           <h2 className="font-serif-display font-semibold leading-[0.95] tracking-tight text-4xl md:text-6xl animate-fade-up max-w-4xl">
-            Разовые выступления.
+            Разовые выступления
           </h2>
           <p className="mt-8 font-serif-display text-xl md:text-2xl leading-snug text-foreground/70 max-w-3xl animate-fade-up">
             Выступаю в&nbsp;клубах, бизнес-сообществах и&nbsp;на&nbsp;конференциях – 45–90 минут о&nbsp;деньгах с&nbsp;живой Q&amp;A-частью.
@@ -243,7 +243,7 @@ const Lectures = () => {
                 § 03 · Обо&nbsp;мне
               </div>
               <h2 className="font-serif-display font-semibold leading-[0.95] tracking-tight text-4xl md:text-6xl">
-                Василий <span className="italic font-normal">Мещеряков</span>.
+                Василий <span className="italic font-normal">Мещеряков</span>
               </h2>
               <div className="mt-8 space-y-5 font-body text-lg text-foreground/80 leading-relaxed max-w-2xl">
                 <p>
@@ -285,7 +285,7 @@ const Lectures = () => {
             § 04 · Стоимость
           </div>
           <h2 className="font-serif-display font-semibold leading-[0.95] tracking-tight text-4xl md:text-6xl animate-fade-up max-w-4xl">
-            Форматы и&nbsp;цены.
+            Форматы и&nbsp;цены
           </h2>
 
           <div className="mt-16 grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">

@@ -153,7 +153,7 @@ const Decisions = () => {
       <SiteHeader pageNav={decisionsPageNav} />
 
       {/* HERO */}
-      <section className="relative min-h-screen pt-[146px] pb-16 overflow-hidden">
+      <section className="relative min-h-screen pt-[146px] lg:pt-[139px] pb-16 overflow-hidden">
         <div className="container-px max-w-7xl mx-auto relative">
           <div className="grid grid-cols-12 gap-8 lg:gap-12 items-center min-h-[80vh]">
             <div
@@ -161,17 +161,17 @@ const Decisions = () => {
               style={{ animationDelay: "0.1s" }}
             >
               <span className="badge-tag">Личные финансы без&nbsp;паники</span>
-              <h1 className="mt-6 font-display font-semibold leading-[0.98] tracking-tight text-[clamp(2.5rem,7vw,6rem)]">
+              <h1 className="mt-6 lg:mt-0 font-display font-semibold leading-[0.98] lg:leading-[0.95] tracking-tight text-[clamp(2.5rem,7vw,6rem)]">
                 Как перестать совершать{" "}
                 <span className="text-accent">дорогие</span> финансовые ошибки
               </h1>
 
-              <p className="mt-8 font-display font-light leading-[1.25] tracking-tight text-[clamp(1.15rem,2.4vw,1.75rem)] text-foreground/85 max-w-2xl">
+              <p className="mt-8 lg:mt-4 font-display font-light leading-[1.25] tracking-tight text-[clamp(1.15rem,2.4vw,1.75rem)] text-foreground/85 max-w-2xl">
                 Восемь типичных решений, которые тихо съедают миллионы за&nbsp;жизнь –
                 и&nbsp;спокойный метод, как их&nbsp;больше не&nbsp;повторять.
               </p>
 
-              <div className="mt-10 flex flex-wrap gap-3">
+              <div className="mt-10 lg:mt-4 flex flex-wrap gap-3">
                 <a
                   href="#mistakes"
                   className="btn-primary hard-shadow"

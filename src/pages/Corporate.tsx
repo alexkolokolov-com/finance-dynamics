@@ -208,6 +208,10 @@ const Corporate = () => {
                 )}
               </p>
 
+              <div className="lg:hidden mt-10" style={{ animationDelay: "0.2s" }}>
+                <RequestButton className="w-full" />
+              </div>
+
               <div className="hidden lg:block mt-10" style={{ animationDelay: "0.2s" }}>
                 <RequestButton />
               </div>
@@ -225,10 +229,6 @@ const Corporate = () => {
                   loading="eager"
                 />
                 <ExpertPhotoBadge />
-              </div>
-
-              <div className="lg:hidden mt-4 w-full max-w-[320px] sm:max-w-[380px] mx-auto">
-                <RequestButton className="w-full" />
               </div>
             </div>
           </div>

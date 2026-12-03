@@ -143,6 +143,10 @@ const Profit = () => {
             {nbsp("Разные финансовые задачи требуют разных инструментов")}
           </p>
 
+          <div className="mt-10 md:mt-14">
+            <a href="#levels" className="btn-primary hard-shadow">Записаться&nbsp;→</a>
+          </div>
+
         </div>
       </header>
 

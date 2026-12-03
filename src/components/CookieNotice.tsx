@@ -26,10 +26,10 @@ export function CookieNotice() {
 
   return (
     <div ref={panel} className="cookie-notice fixed inset-x-0 bottom-0 z-[90] border-t border-border bg-background text-foreground font-body" role="region" aria-label="Cookie">
-      <div className="mx-auto flex max-w-4xl items-center gap-4 px-4 py-3">
+      <div className="mx-auto flex max-w-4xl items-center gap-4 px-4 py-2">
         <p className="min-w-0 flex-1 text-sm leading-relaxed">
-          Мы используем cookie. Подробнее в{" "}
-          <Link to="/privacy" className="underline underline-offset-2 hover:text-accent">Политике обработки персональных данных</Link>
+          Мы используем куки.{" "}
+          <Link to="/privacy" className="underline underline-offset-2 hover:text-accent">Подробнее</Link>
         </p>
         <Button onClick={acceptCookies} className="h-11 shrink-0 px-5">ОК</Button>
       </div>

@@ -109,3 +109,5 @@
 - [x] SEO-правки по аудиту (03.12.2026): пробелы в H1 пяти страниц, один H1 на /longevity, /landing, /profit и главной (подпись на фото со второй строкой), названия пяти страниц до 60 знаков, alt у фото на /financial-plan и /reviews; скилы seo-new-page и law-new-page в .agents/skills.
 
 - [x] Аудит (03.12.2026): этапы консультации из одного файла данных (главная 4, /consultations 3); разметка цен JSON-LD на /consultations, /calculator, /lectures из данных карточек; скилы numbered-cards и price-block в .agents/skills.
+
+- [x] Аудит первых экранов (03.12.2026): короткая cookie-плашка 61 px; кнопка /corporate над фото до lg; кнопка «Записаться →» на /profit; компактные отступы первого экрана /decisions от lg; скил page-hero скопирован дословно. Проверены 390/768/1440 px, кнопки выше плашки, прокрутки вбок нет.

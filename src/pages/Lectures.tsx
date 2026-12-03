@@ -1,4 +1,6 @@
 import { usePageMeta } from "@/hooks/usePageMeta";
+import { useJsonLd } from "@/hooks/useJsonLd";
+import { lectureFormats, lecturesJsonLd, formatLecturePrice } from "@/data/lectureFormats";
 import { SiteHeader } from "@/components/SiteHeader";
 import { Footer } from "@/components/sections/Footer";
 import { TrafficRegisterDialog } from "@/components/traffic/TrafficRegisterDialog";
@@ -92,6 +94,7 @@ const lecturesPageNav = [
 
 const Lectures = () => {
   usePageMeta({ title: "Лекции о личных финансах", description: "Лекции и выступления Василия Мещерякова для компаний и открытых мероприятий: финансовая грамотность, психология денег, рост дохода." });
+  useJsonLd(lecturesJsonLd());
   return (
     <div className="min-h-screen bg-background text-foreground">
       <SiteHeader pageNav={lecturesPageNav} />
@@ -286,41 +289,29 @@ const Lectures = () => {
           </h2>
 
           <div className="mt-16 grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
-            <div className="bg-card border border-foreground/15 p-8 md:p-10 hard-shadow animate-fade-up flex flex-col">
-              <div className="font-mono text-xs uppercase tracking-widest text-muted-foreground mb-4">
-                Разовое выступление
+            {lectureFormats.map((f, i) => (
+              <div
+                key={f.name}
+                className="bg-card border border-foreground/15 p-8 md:p-10 hard-shadow animate-fade-up flex flex-col"
+                style={i ? { animationDelay: `${i * 0.1}s` } : undefined}
+              >
+                <div className="font-mono text-xs uppercase tracking-widest text-muted-foreground mb-4">
+                  {f.kicker}
+                </div>
+                <h3 className="font-serif-display font-semibold leading-[1.05] tracking-tight text-2xl md:text-3xl">
+                  {f.title}
+                </h3>
+                <p className="mt-4 font-body text-base text-foreground/75 leading-relaxed">
+                  {f.text}
+                </p>
+                <div className="mt-8 flex items-baseline gap-3">
+                  <span className="font-mono text-xs uppercase tracking-widest text-muted-foreground">от</span>
+                  <span className="font-serif-display font-semibold text-5xl lg:text-6xl leading-none text-accent">
+                    {formatLecturePrice(f.minPrice)}
+                  </span>
+                </div>
               </div>
-              <h3 className="font-serif-display font-semibold leading-[1.05] tracking-tight text-2xl md:text-3xl">
-                Лекция для&nbsp;сообщества или&nbsp;команды.
-              </h3>
-              <p className="mt-4 font-body text-base text-foreground/75 leading-relaxed">
-                45–90 минут + Q&amp;A. Оффлайн или&nbsp;онлайн. Одна тема, подготовка под&nbsp;аудиторию.
-              </p>
-              <div className="mt-8 flex items-baseline gap-3">
-                <span className="font-mono text-xs uppercase tracking-widest text-muted-foreground">от</span>
-                <span className="font-serif-display font-semibold text-5xl lg:text-6xl leading-none text-accent">
-                  50&nbsp;000&nbsp;₽
-                </span>
-              </div>
-            </div>
-
-            <div className="bg-card border border-foreground/15 p-8 md:p-10 hard-shadow animate-fade-up flex flex-col" style={{ animationDelay: "0.1s" }}>
-              <div className="font-mono text-xs uppercase tracking-widest text-muted-foreground mb-4">
-                Полноценный курс
-              </div>
-              <h3 className="font-serif-display font-semibold leading-[1.05] tracking-tight text-2xl md:text-3xl">
-                Программа для&nbsp;сотрудников.
-              </h3>
-              <p className="mt-4 font-body text-base text-foreground/75 leading-relaxed">
-                Серия лекций, домашние задания, разборы. Программа под&nbsp;задачи и&nbsp;специфику компании.
-              </p>
-              <div className="mt-8 flex items-baseline gap-3">
-                <span className="font-mono text-xs uppercase tracking-widest text-muted-foreground">от</span>
-                <span className="font-serif-display font-semibold text-5xl lg:text-6xl leading-none text-accent">
-                  300&nbsp;000&nbsp;₽
-                </span>
-              </div>
-            </div>
+            ))}
           </div>
 
           <div className="mt-16 animate-fade-up">

@@ -20,3 +20,5 @@
 - Vertical padding of non-first sections on public pages uses only three steps (py-12/16/24 on phones, md:py-16/24/32 from 768 px); shared blocks reused by closed pages opt in via a prop (CardAbout unifiedSpacing), so closed pages keep their spacing.
 - Render ExpertPhotoBadge text once and switch its stacked/single-pill layouts with the .expert-badge media rules in src/index.css; only the home page passes withH1 (second line, badge becomes the page H1), so every page keeps exactly one H1.
 - When a heading's visual form is not plain text (icon instead of a letter, animated word), keep the real phrase in a single sr-only H1 and render the visual as an aria-hidden sibling carrying the former H1 classes plus tracking-tight, so prerendered HTML reads correctly and the look is unchanged.
+- Keep consultation stage cards in src/data/consultationStages.ts (home shows all, /consultations the first three) so the same text is never typed twice.
+- Emit price schema.org JSON-LD through useJsonLd with a builder exported next to the page's price data in src/data (consultations, calculatorTariffs, lectureFormats), so markup numbers always equal the numbers the cards render.

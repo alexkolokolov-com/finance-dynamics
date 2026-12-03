@@ -25,3 +25,22 @@ export const consultationPrice = (discount: number) =>
 
 export const seatWord = (seats: number) =>
   seats === 1 ? "место" : seats >= 2 && seats <= 4 ? "места" : "мест";
+
+/** Разметка цены для поисковиков: строится из того же календаря, что и страница. */
+export const consultationJsonLd = () => {
+  const prices = consultationCalendar.map((c) => consultationPrice(c.discount));
+  return {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name: "Персональная консультация",
+    provider: { "@type": "Person", name: "Василий Мещеряков" },
+    url: "https://vasyaifin.ru/consultations/",
+    offers: {
+      "@type": "AggregateOffer",
+      priceCurrency: "RUB",
+      lowPrice: Math.min(...prices),
+      highPrice: Math.max(...prices),
+      offerCount: consultationCalendar.length,
+    },
+  };
+};

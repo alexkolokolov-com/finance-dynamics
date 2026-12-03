@@ -1,31 +1,5 @@
 import { Link } from "react-router-dom";
-
-const stages = [
-  {
-    n: "01",
-    title: "Диагностика",
-    text:
-      "Разбираем доходы, расходы и активы. Находим точки утечки и оцениваем реальную скорость накопления.",
-  },
-  {
-    n: "02",
-    title: "Модель бюджета",
-    text:
-      "Собираем персональную систему учёта – без таблиц-монстров. Простая модель, которой вы будете пользоваться годами.",
-  },
-  {
-    n: "03",
-    title: "Стратегия капитала",
-    text:
-      "Строим план накопления и распределения: подушка безопасности, цели, инвестиции. Всё под ваш доход и образ жизни.",
-  },
-  {
-    n: "04",
-    title: "Сопровождение",
-    text:
-      "Сверяем траекторию каждый месяц. Корректируем модель, когда меняется доход, состав семьи или цели.",
-  },
-];
+import { consultationStages } from "@/data/consultationStages";
 
 export const CardConsultations = () => {
   return (
@@ -59,7 +33,7 @@ export const CardConsultations = () => {
 
         {/* 2×2 матрица карточек */}
         <div className="mt-16 grid grid-cols-1 sm:grid-cols-2 gap-6 lg:gap-8">
-          {stages.map((s, i) => (
+          {consultationStages.map((s, i) => (
             <div
               key={s.n}
               className="bg-card border border-foreground/15 p-7 md:p-8 hard-shadow animate-fade-up flex flex-col"

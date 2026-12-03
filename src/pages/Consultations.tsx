@@ -1,4 +1,6 @@
 import { usePageMeta } from "@/hooks/usePageMeta";
+import { useJsonLd } from "@/hooks/useJsonLd";
+import { consultationStages } from "@/data/consultationStages";
 import { useState } from "react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { Footer } from "@/components/sections/Footer";
@@ -13,6 +15,7 @@ import {
   BASE_PRICE,
   consultationCalendar as calendar,
   consultationPrice,
+  consultationJsonLd,
   seatWord,
 } from "@/data/consultations";
 
@@ -36,24 +39,6 @@ const audience = [
     title: "Планирую следующий год",
     text:
       "Хочу зайти в новый год со стратегией: подушка, накопления, инвестиции, крупные покупки.",
-  },
-];
-
-const stages = [
-  {
-    n: "01",
-    title: "Диагностика",
-    text: "Разбираем доходы, расходы и активы. Находим точки утечки и оцениваем скорость накопления.",
-  },
-  {
-    n: "02",
-    title: "Модель бюджета",
-    text: "Собираем персональную систему учёта – простую, которой вы будете пользоваться годами.",
-  },
-  {
-    n: "03",
-    title: "Стратегия капитала",
-    text: "Строим план накопления: подушка, цели, инвестиции – под ваш доход и образ жизни.",
   },
 ];
 
@@ -190,6 +175,7 @@ const ReviewCard = ({ r, i }: { r: typeof galleryReviews[0]; i: number }) => {
 
 const Consultations = () => {
   usePageMeta({ title: "Личные финансовые консультации", description: "Индивидуальные консультации по личным финансам с Василием Мещеряковым: диагностика, бюджет, накопления, план на год. Онлайн, по записи." });
+  useJsonLd(consultationJsonLd());
   return (
     <div className="min-h-screen bg-background text-foreground">
       <SiteHeader />
@@ -297,7 +283,7 @@ const Consultations = () => {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
-            {stages.map((s, i) => (
+            {consultationStages.slice(0, 3).map((s, i) => (
               <div
                 key={s.n}
                 className="bg-card border border-foreground/15 p-7 md:p-8 hard-shadow animate-fade-up flex flex-col h-full"

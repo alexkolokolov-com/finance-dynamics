@@ -1,4 +1,6 @@
 import { usePageMeta } from "@/hooks/usePageMeta";
+import { useJsonLd } from "@/hooks/useJsonLd";
+import { calculatorTariffs, calculatorJsonLd, formatTariffPrice } from "@/data/calculatorTariffs";
 import { useEffect, useMemo, useState } from "react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { Footer } from "@/components/sections/Footer";
@@ -193,6 +195,7 @@ const CashbackReviewGrid = ({ items, columns = 2 }: { items: CashbackReview[]; c
 // ====== Page ======
 const Calculator = () => {
   usePageMeta({ title: "Калькулятор потерянного кэшбэка", description: "Посчитайте, сколько денег вы теряете на кэшбэке за год, и как это исправить за несколько шагов." });
+  useJsonLd(calculatorJsonLd());
   const [mode, setMode] = useState<"quick" | "detail">("quick");
   const [totalSpend, setTotalSpend] = useState(120000);
   const [profile, setProfile] = useState<"family" | "city" | "auto" | "balanced">("family");
@@ -649,7 +652,7 @@ const Calculator = () => {
           {/* Promo info block */}
           <div className="mt-8 max-w-3xl border border-foreground/15 bg-card p-6 md:p-7 rounded-md">
             <p className="font-display text-lg md:text-xl leading-snug">
-              Первый месяц доступа&nbsp;– <span className="text-accent font-semibold">490&nbsp;₽</span> вместо <span className="line-through text-muted-foreground">1000&nbsp;₽</span>
+              Первый месяц доступа&nbsp;– <span className="text-accent font-semibold">{`${calculatorTariffs[0].price}\u00A0₽`}</span> вместо <span className="line-through text-muted-foreground">{`${calculatorTariffs[0].oldPrice}\u00A0₽`}</span>
             </p>
             <p className="mt-4 text-sm md:text-[15px] text-muted-foreground leading-relaxed">
               Если оформляете подписку сразу на&nbsp;квартал или год, получаете дополнительную скидку:
@@ -664,50 +667,7 @@ const Calculator = () => {
           </div>
 
           <div className="mt-12 grid md:grid-cols-3 gap-5">
-            {[
-              {
-                title: "Месяц",
-                old: "1 000 ₽",
-                price: "490 ₽",
-                per: null as string | null,
-                note: "Чтобы проверить гайд на своих расходах и понять, насколько вам подходит формат.",
-                bullets: ["Доступ на 30 дней", "Основной выпуск месяца", "Спецвыпуски и архив на период доступа."],
-                renewNote: "После окончания акции стоимость продления – 1000 ₽/мес.",
-                cta: "Оформить доступ",
-                featured: false,
-                widgetId: 1621375,
-                scriptHash: "2f41da3e5af8ff88280570e177ab427e35ce06a6",
-              },
-              {
-                title: "Квартал",
-                old: "2 490 ₽",
-                price: "1 990 ₽",
-                per: "Экономия 500 ₽ (20%)",
-                note: "Три обновления подряд: удобно спокойно внедрить подход и не принимать решение каждый месяц.",
-                bullets: ["Доступ на 3 месяца", "3 ежемесячных выпуска", "Спецвыпуски и архив на период доступа."],
-                renewNote: "",
-
-                cta: "Оформить доступ",
-                featured: false,
-                widgetId: 1621378,
-                scriptHash: "cf181ba313b7d0d0d9bd33a3bb9846f932e37d24",
-              },
-              {
-                title: "Год",
-                old: "11 490 ₽",
-                price: "5 990 ₽",
-                per: "Экономия 5500 ₽ (48%)",
-                note: "Для тех, кто хочет весь год получать обновления без ежемесячного продления.",
-                bullets: ["Доступ на 12 месяцев", "12 ежемесячных выпусков", "Все спецвыпуски и архив на период доступа."],
-                renewNote: "",
-
-                cta: "Оформить доступ",
-                featured: true,
-                badge: "Двойная выгода",
-                widgetId: 1621380,
-                scriptHash: "26ca5b0f38d10d912ac517ee8471423fbaf59584",
-              },
-            ].map((p) => (
+            {calculatorTariffs.map((p) => (
               <article
                 key={p.title}
                 className={`relative bg-card rounded-lg p-7 flex flex-col ${
@@ -723,8 +683,8 @@ const Calculator = () => {
                 )}
                 <h3 className="font-display font-bold text-2xl">{p.title}</h3>
                 <div className="mt-4 flex items-baseline gap-3">
-                  <div className="font-display font-bold text-4xl">{p.price}</div>
-                  <div className="font-mono text-sm text-muted-foreground line-through">{p.old}</div>
+                  <div className="font-display font-bold text-4xl">{formatTariffPrice(p.price)}</div>
+                  <div className="font-mono text-sm text-muted-foreground line-through">{formatTariffPrice(p.oldPrice)}</div>
                 </div>
                 {p.per && <div className="mt-1 text-xs font-mono text-accent">{p.per}</div>}
                 <p className="mt-4 text-sm text-muted-foreground leading-relaxed">{p.note}</p>

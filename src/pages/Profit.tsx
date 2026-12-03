@@ -128,15 +128,16 @@ const Profit = () => {
           </div>
 
           {/* ===== DESKTOP / TABLET: одна строка ===== */}
-          <h1 className="relative hidden text-left sm:block" style={{ ...heroOutlineStyle, fontSize: "clamp(5rem, 19vw, 17rem)" }}>
+          <h1 className="sr-only">ПРОФИТ</h1>
+          <div aria-hidden="true" className="relative hidden text-left sm:block" style={{ ...heroOutlineStyle, fontSize: "clamp(5rem, 19vw, 17rem)" }}>
             П<RubleLetter />ОФИТ
-          </h1>
+          </div>
 
           {/* ===== MOBILE: две строки П₽О / ФИТ ===== */}
-          <h1 className="relative leading-[0.85] sm:hidden" style={{ ...heroOutlineStyle, fontSize: "clamp(5rem, 30vw, 9rem)" }}>
+          <div aria-hidden="true" className="relative leading-[0.85] sm:hidden" style={{ ...heroOutlineStyle, fontSize: "clamp(5rem, 30vw, 9rem)" }}>
             <span className="block">П<RubleLetter />О</span>
             <span className="block">ФИТ</span>
-          </h1>
+          </div>
 
           <p className="mt-8 max-w-4xl font-display text-3xl font-semibold leading-tight md:mt-10 md:text-5xl">
             {nbsp("Разные финансовые задачи требуют разных инструментов")}

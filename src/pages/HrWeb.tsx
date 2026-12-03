@@ -37,7 +37,7 @@ const expertFacts: FactCard[] = [
 ];
 
 const HrWeb = () => {
-   usePageMeta({ title: "Финансовое благополучие сотрудников – вебинар для HR", description: "Бесплатный вебинар Василия Мещерякова 23 октября в 19:00 Мск: как financial wellbeing дополняет корпоративные бенефиты. Практические упражнения и диагностика команды. 60 минут.", path: "/hr-web", image: `https://vasyaifin.lovable.app${socialImage.url}`, imageAlt: "Финансовый стресс сотрудника – иллюстрация программы вебинара для HR" });
+   usePageMeta({ title: "Финансовое благополучие сотрудников для HR", description: "Бесплатный вебинар Василия Мещерякова 23 октября в 19:00 Мск: как financial wellbeing дополняет корпоративные бенефиты. Практические упражнения и диагностика команды. 60 минут.", path: "/hr-web", image: `https://vasyaifin.lovable.app${socialImage.url}`, imageAlt: "Финансовый стресс сотрудника – иллюстрация программы вебинара для HR" });
   return (
     <>
       <SiteHeader pageNav={pageNav} />

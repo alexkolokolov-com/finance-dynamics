@@ -92,9 +92,9 @@ const Longevity = () => {
               className="aspect-[16/10] w-full object-cover sm:aspect-[3/1]"
             />
           </div>
-          <h1 className="mx-auto mt-8 max-w-7xl font-display text-[clamp(2.7rem,7.3vw,7rem)] font-semibold leading-[0.93] sm:mt-12">
-            <span className="sr-only">После 40 жизнь может стать... Лучше</span>
-            <span aria-hidden="true">
+          <h1 className="sr-only">После 40 жизнь может стать лучше или сложнее</h1>
+          <div aria-hidden="true" className="mx-auto mt-8 max-w-7xl font-display tracking-tight text-[clamp(2.7rem,7.3vw,7rem)] font-semibold leading-[0.93] sm:mt-12">
+            <span>
               <span className="block whitespace-nowrap">{nbsp("После 40 жизнь")}</span>
               <span className="mt-1 block whitespace-nowrap">
                 {nbsp("может стать")}
@@ -109,7 +109,7 @@ const Longevity = () => {
                 </span>
               </span>
             </span>
-          </h1>
+          </div>
           <p className="mx-auto mt-7 max-w-4xl font-body text-[clamp(1.125rem,2vw,1.7rem)] leading-snug text-foreground/80">{nbsp("Вторая половина жизни – это не подготовка к пенсии. Загляните вперёд – это не страшно.")}</p>
           <Button asChild size="lg" className="mt-7 rounded-full px-7 text-base">
             <a href="#timeline">{nbsp("Посмотреть")}</a>

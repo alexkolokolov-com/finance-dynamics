@@ -31,7 +31,7 @@ const Plan2027 = () => {
           <div className={`${inner} grid items-center gap-8 md:grid-cols-[1.1fr_1fr] lg:gap-12`}>
             <div className="min-w-0">
               <span className="badge-tag mb-5 inline-flex normal-case font-body tracking-normal">{nbsp("Стратегическая сессия")}</span>
-              <h1 className="font-display text-[36px] font-semibold leading-[1.1] lg:text-5xl xl:text-6xl"><span className="block whitespace-nowrap">Год в деньгах</span><span className="block text-accent">2027</span></h1>
+              <h1 className="font-display text-[36px] font-semibold leading-[1.1] lg:text-5xl xl:text-6xl"><span className="block whitespace-nowrap">Год в деньгах</span>{" "}<span className="block text-accent">2027</span></h1>
               <p className="mt-6 text-xl leading-relaxed lg:text-2xl">{nbsp("За 5 дней составьте финансовый план на 2027 год: переведите цели в цифры, рассчитайте бюджет и задачи, чтобы планы сбылись.")}</p>
               <a href="#prices" className="btn-primary mt-7">Регистрация <ArrowUpRight size={16} /></a>
             </div>

@@ -38,9 +38,9 @@ const Card = () => {
               className="col-span-12 md:col-span-6 animate-fade-up"
               style={{ animationDelay: "0.1s" }}
             >
-              <h1 className="font-display font-semibold leading-[0.95] tracking-tight text-[clamp(2rem,7vw,4.5rem)]">
+              <p className="font-display font-semibold leading-[0.95] tracking-tight text-[clamp(2rem,7vw,4.5rem)]">
                 Вася <span className="text-accent">и&nbsp;финансы</span>
-              </h1>
+              </p>
 
               <p className="mt-4 md:mt-8 font-display font-semibold leading-[1.2] tracking-tight text-foreground/85 max-w-2xl text-[clamp(1.35rem,3.2vw,2.5rem)]">
                 Простыми словами о&nbsp;том, как избавиться от&nbsp;финансовой тревоги и&nbsp;<span className="italic">жить лучше за&nbsp;те&nbsp;же&nbsp;деньги</span>
@@ -70,7 +70,7 @@ const Card = () => {
                   className="absolute inset-0 w-full h-full object-cover object-center scale-[0.9]"
                 />
 
-                <ExpertPhotoBadge />
+                <ExpertPhotoBadge withH1 />
               </div>
 
               <div className="md:hidden mt-6 w-full max-w-[360px] sm:max-w-[420px] mx-auto">

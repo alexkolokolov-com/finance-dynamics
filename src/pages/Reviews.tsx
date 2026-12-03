@@ -106,9 +106,8 @@ const ReviewCard = ({ r, index }: { r: Review; index: number }) => {
           {img ? (
             <img
               src={img}
-              alt=""
+              alt={`Фото: ${r.name}`}
               loading="lazy"
-              aria-hidden
               className="w-12 h-12 rounded-full object-cover border border-foreground/15 shrink-0"
               onError={(e) => {
                 (e.currentTarget as HTMLImageElement).style.display = "none";
@@ -217,7 +216,7 @@ const Reviews = () => {
             </div>
             <div className="col-span-12 md:col-span-9">
               <h1 className="font-display text-5xl md:text-7xl font-bold leading-[0.95] tracking-tight">
-                Галерея
+                Галерея{" "}
                 <br />
                 <span className="text-accent">отзывов.</span>
               </h1>

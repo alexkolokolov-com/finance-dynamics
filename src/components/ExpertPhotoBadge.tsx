@@ -1,22 +1,40 @@
-/** Подпись эксперта поверх фото: одна пилюля от 360 px, на узких телефонах — две друг под другом. */
-const pill = "badge-tag bg-card/95 backdrop-blur-sm shadow-sm font-medium whitespace-nowrap px-2.5 py-1.5 inline-flex items-center gap-1.5";
-
+/**
+ * Подпись эксперта поверх фото. Текст в разметке один раз, вид переключают классы
+ * .expert-badge в src/index.css: одна пилюля на 360–767 px и от 1024 px,
+ * отдельные пилюли друг под другом на телефонах уже 360 px и на 768–1023 px.
+ */
 const Role = () => (
   <span className="text-foreground/80">ex-Sales Director <span className="text-accent">P&amp;G</span></span>
 );
-const Dot = () => <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-accent" aria-hidden="true" />;
+const Dot = () => <span className="expert-badge__dot h-1.5 w-1.5 shrink-0 rounded-full bg-accent" aria-hidden="true" />;
+const Comma = () => <span className="sr-only">, </span>;
 
-/** inline — плашка стоит отдельным блоком (например, над фото на телефоне), а не поверх снимка. */
-export const ExpertPhotoBadge = ({ className = "", inline = false }: { className?: string; inline?: boolean }) => (
-  <div className={inline ? `flex justify-center gap-1.5 ${className}` : `absolute inset-x-0 bottom-3 z-10 flex px-3 sm:bottom-4 sm:px-4 ${className}`}>
-    <div className="flex flex-col items-start gap-1.5 text-xs min-[360px]:hidden md:flex lg:hidden">
-      <span className={pill}>Василий Мещеряков</span>
-      <span className={pill}><Role /></span>
+type ExpertPhotoBadgeProps = {
+  className?: string;
+  /** inline — плашка стоит отдельным блоком (например, над фото на телефоне), а не поверх снимка. */
+  inline?: boolean;
+  /** Подпись становится единственным H1 страницы и получает вторую строку с ролью (только главная). */
+  withH1?: boolean;
+};
+
+export const ExpertPhotoBadge = ({ className = "", inline = false, withH1 = false }: ExpertPhotoBadgeProps) => {
+  const Tag = withH1 ? "h1" : "div";
+  return (
+    <div className={inline ? `flex justify-center gap-1.5 ${className}` : `absolute inset-x-0 bottom-3 z-10 flex px-3 sm:bottom-4 sm:px-4 ${className}`}>
+      <Tag className="expert-badge">
+        <span className="expert-badge__row">
+          <span className="expert-badge__part">Василий Мещеряков</span>
+          {withH1 && <Comma />}
+          <Dot />
+          <span className="expert-badge__part"><Role /></span>
+        </span>
+        {withH1 && (
+          <>
+            <Comma />
+            <span className="expert-badge__part expert-badge__line"><span>консультант по&nbsp;личным</span>{" "}<span>и&nbsp;семейным финансам</span></span>
+          </>
+        )}
+      </Tag>
     </div>
-    <span className={`${pill} hidden text-xs min-[360px]:inline-flex sm:text-sm md:hidden lg:inline-flex`}>
-      <span>Василий Мещеряков</span>
-      <Dot />
-      <Role />
-    </span>
-  </div>
-);
+  );
+};

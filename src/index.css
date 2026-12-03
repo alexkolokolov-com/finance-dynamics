@@ -149,6 +149,32 @@
     @apply inline-flex items-center gap-2 px-3 py-1.5 text-sm font-body border border-border rounded-full text-foreground/80 bg-card;
   }
 
+  /* Подпись эксперта на фото (ExpertPhotoBadge): текст один раз, вид переключается по ширине. */
+  .expert-badge {
+    @apply m-0 font-body text-sm font-medium tracking-normal text-foreground/80;
+  }
+  /* Отдельные пилюли друг под другом: телефоны уже 360 px и 768–1023 px. */
+  @media (max-width: 359.98px), (min-width: 768px) and (max-width: 1023.98px) {
+    .expert-badge { @apply flex flex-col items-start gap-1.5; }
+    .expert-badge__row { display: contents; }
+    .expert-badge__dot { display: none; }
+    .expert-badge__part {
+      @apply inline-flex max-w-full items-center gap-1.5 whitespace-nowrap rounded-full border border-border bg-card/95 px-2.5 py-1.5 shadow-sm backdrop-blur-sm;
+    }
+    .expert-badge__line { @apply flex-col items-start gap-0 rounded-2xl px-3; }
+  }
+  /* Одна пилюля: 360–767 px и от 1024 px. */
+  @media (min-width: 360px) and (max-width: 767.98px), (min-width: 1024px) {
+    .expert-badge {
+      @apply inline-flex flex-col items-start whitespace-nowrap rounded-full border border-border bg-card/95 px-2.5 py-1.5 shadow-sm backdrop-blur-sm;
+    }
+    .expert-badge:has(.expert-badge__line) { @apply rounded-2xl px-3; }
+    .expert-badge__row { @apply flex items-center gap-1.5; }
+  }
+  @media (min-width: 360px) and (max-width: 639.98px) {
+    .expert-badge { @apply text-xs; }
+  }
+
   .hard-shadow {
     box-shadow: var(--shadow-paper);
     transition: transform 0.25s ease, box-shadow 0.25s ease;

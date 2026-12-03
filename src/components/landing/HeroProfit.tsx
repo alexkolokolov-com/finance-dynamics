@@ -99,21 +99,24 @@ export const HeroProfit = ({ pdfMode = false, ctaTarget = "pricing", unifiedButt
         </div>
 
         {/* ===== DESKTOP / TABLET: одна строка ===== */}
-        <h1
+        <h1 className="sr-only">ПРОФИТ</h1>
+        <div
+          aria-hidden="true"
           className={`hidden sm:block relative text-left ${profitOffsetCls}`}
           style={{ ...outlineStyle, fontSize: "clamp(5rem, 19vw, 17rem)" }}
         >
           П<RubleLetter />ОФИТ
-        </h1>
+        </div>
 
         {/* ===== MOBILE: две строки П₽О / ФИТ ===== */}
-        <h1
+        <div
+          aria-hidden="true"
           className={`sm:hidden relative leading-[0.85] ${profitOffsetCls}`}
           style={{ ...outlineStyle, fontSize: "clamp(5rem, 30vw, 9rem)" }}
         >
           <span className="block">П<RubleLetter />О</span>
           <span className="block">ФИТ</span>
-        </h1>
+        </div>
 
         {/* CTA — только в браузерной версии */}
         {!pdfMode && (

@@ -139,7 +139,7 @@ const Conference = () => {
           <div className="grid grid-cols-12 gap-6 lg:gap-10 items-end">
             <div className="col-span-12 lg:col-span-8 animate-fade-up" style={{ animationDelay: "0.1s" }}>
               <h1 className="font-serif-display font-semibold leading-[0.92] tracking-tight text-[clamp(2.75rem,9vw,7.5rem)]">
-                Физика
+                Физика{" "}
                 <br />
                 <span className="text-accent italic">финансов</span>
               </h1>

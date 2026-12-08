@@ -1,7 +1,6 @@
 import { useEffect, useState } from "react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { Footer } from "@/components/sections/Footer";
-import { Varioqub } from "@/components/Varioqub";
 import { LifeTimeline } from "@/components/longevity/LifeTimeline";
 import { Button } from "@/components/ui/button";
 import { nbsp } from "@/lib/nbsp";
@@ -125,7 +124,6 @@ const Longevity = () => {
         </div>
       </section>
       <LifeTimeline />
-      <Varioqub antiFlicker />
       <Footer />
     </main>
   );

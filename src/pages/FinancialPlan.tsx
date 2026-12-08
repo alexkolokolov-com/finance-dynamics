@@ -9,7 +9,6 @@ import { Pull } from "@/components/article/Pull";
 import { Figure } from "@/components/article/Figure";
 import { ArticleToc } from "@/components/article/ArticleToc";
 import { nbsp } from "@/lib/nbsp";
-import { Varioqub } from "@/components/Varioqub";
 import { handleDiagnosticClick } from "@/lib/ymGoals";
 import heroImg from "@/assets/plan-hero.jpg";
 import sellersImg from "@/assets/plan-sellers.jpg";
@@ -859,8 +858,6 @@ const FinancialPlan = () => {
         </ArticleFlow>
       </ArticleSection>
 
-
-      <Varioqub antiFlicker />
 
       <Footer />
     </main>

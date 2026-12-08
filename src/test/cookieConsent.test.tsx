@@ -4,20 +4,17 @@ import { readFileSync } from "node:fs";
 import { MemoryRouter } from "react-router-dom";
 import { CookieNotice } from "@/components/CookieNotice";
 import { acceptCookies, hasCookieConsent } from "@/lib/cookieConsent";
-import { Varioqub } from "@/components/Varioqub";
 import { trackDiagnosticCart, trackFizfinCart, trackGuideCart } from "@/lib/ymGoals";
 
 beforeEach(() => {
   localStorage.clear();
   sessionStorage.clear();
   delete window.ym;
-  delete window.ymab;
 });
 
 afterEach(() => {
   cleanup();
-  document.querySelectorAll('script[src*="yandex"], #varioqub-antiflicker-style').forEach((node) => node.remove());
-  document.documentElement.classList.remove("varioqub-antiflicker");
+  document.querySelectorAll('script[src*="yandex"]').forEach((node) => node.remove());
   vi.useRealTimers();
   vi.restoreAllMocks();
 });
@@ -49,18 +46,6 @@ describe("Informational cookie notice and immediate Yandex tracking", () => {
     });
     expect(document.querySelectorAll('script[src*="mc.yandex.ru"]')).toHaveLength(1);
     anchor.remove();
-  });
-
-  it("loads Varioqub immediately without waiting for OK, preserving anti-flicker", () => {
-    render(<Varioqub antiFlicker />);
-    expect(localStorage.getItem("cookie_consent")).toBeNull();
-    expect(document.querySelectorAll('script[src*="abt.s3.yandex.net"]')).toHaveLength(1);
-    expect(document.documentElement.classList.contains("varioqub-antiflicker")).toBe(true);
-  });
-
-  it("does not duplicate the Varioqub script", () => {
-    render(<><Varioqub /><Varioqub /></>);
-    expect(document.querySelectorAll('script[src*="abt.s3.yandex.net"]')).toHaveLength(1);
   });
 
   it.each([

@@ -6,7 +6,6 @@ import { ArticleSection } from "@/components/article/ArticleSection";
 import { ArticleFlow } from "@/components/article/ArticleFlow";
 import { H2 } from "@/components/article/H2";
 import { Figure } from "@/components/article/Figure";
-import { Varioqub } from "@/components/Varioqub";
 import { handleDiagnosticClick } from "@/lib/ymGoals";
 import heroImg from "@/assets/krizis-hero.jpg";
 import cardsImg from "@/assets/krizis-cards.jpg";
@@ -511,8 +510,6 @@ const CrisisDecisions = () => {
           </div>
         </div>
       </section>
-
-      <Varioqub />
 
       <Footer />
     </main>

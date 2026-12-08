@@ -36,7 +36,7 @@ description: Personal data law checklist for every new or reworked public page o
 
 - Картинки - только файлами сайта (`src/assets`, `public/`). Не вставлять по ссылкам с Google Диска, Яндекс Диска, Pinterest, чужих сайтов и сервисов картинок.
 - Шрифт - только файлами сайта через `/fonts/fonts.css`. Никаких Google Fonts и шрифтов с чужих серверов (`AGENTS.md`).
-- Из чужих сервисов на сайте разрешены только: Яндекс Метрика (`mc.yandex.ru`, подключена один раз в `index.html`), Varioqub в статьях (`abt.s3.yandex.net`, через `ArticlePage`), виджеты GetCourse (`nivz.getcourse.ru`). Новый внешний сервис (видео, карта, чат, счётчик) - только по прямому решению владельца сайта, не по ходу вёрстки.
+- Из чужих сервисов на сайте разрешены только: Яндекс Метрика (`mc.yandex.ru`, подключена один раз в `index.html`), виджеты GetCourse (`nivz.getcourse.ru`). Новый внешний сервис (видео, карта, чат, счётчик) - только по прямому решению владельца сайта, не по ходу вёрстки.
 
 ## Проверка перед выкладкой
 
@@ -47,4 +47,4 @@ description: Personal data law checklist for every new or reworked public page o
 
 ## Проверка после выкладки
 
-`view-source:https://vasyaifin.ru/<адрес>/`, поиск `http`: каждый адрес - `vasyaifin.ru` или `mc.yandex.ru`, `abt.s3.yandex.net`, `nivz.getcourse.ru`. В подвале четыре ссылки: `/privacy`, `/consent`, `/consent-ads`, `/oferta`.
+`view-source:https://vasyaifin.ru/<адрес>/`, поиск `http`: каждый адрес - `vasyaifin.ru` или `mc.yandex.ru`, `nivz.getcourse.ru`. В подвале четыре ссылки: `/privacy`, `/consent`, `/consent-ads`, `/oferta`.

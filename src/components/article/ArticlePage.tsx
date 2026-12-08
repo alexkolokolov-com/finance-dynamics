@@ -2,12 +2,11 @@ import { useEffect, type ReactNode } from "react";
 import { usePageMeta } from "@/hooks/usePageMeta";
 import { SiteHeader } from "@/components/SiteHeader";
 import { Footer } from "@/components/sections/Footer";
-import { Varioqub } from "@/components/Varioqub";
 import { ArticleToc } from "./ArticleToc";
 
 /**
  * Каркас страницы-статьи блога: шапка сайта, содержание статьи,
- * контент, антифликер Varioqub и подвал. Заголовок вкладки и описание
+ * контент и подвал. Заголовок вкладки и описание
  * страницы проставляются автоматически.
  */
 export const ArticlePage = ({
@@ -51,7 +50,6 @@ export const ArticlePage = ({
 
       {children}
 
-      <Varioqub antiFlicker />
       <Footer />
     </main>
   );

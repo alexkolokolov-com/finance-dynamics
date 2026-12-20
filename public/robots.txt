@@ -28,8 +28,5 @@ Disallow: /old
 Disallow: /support-2026
 Disallow: /negotiations
 Disallow: /bigbudget
-Disallow: /event
-# Юридические страницы - без поисковой ценности
-Disallow: /oferta
 
 Sitemap: https://vasyaifin.ru/sitemap.xml

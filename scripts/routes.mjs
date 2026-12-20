@@ -21,7 +21,6 @@ const EXCLUDED = new Set([
   "/support-2026",
   "/negotiations",
   "/bigbudget",
-  "/event",
 ]);
 
 // Приоритет и частота обновления по смыслу страницы.

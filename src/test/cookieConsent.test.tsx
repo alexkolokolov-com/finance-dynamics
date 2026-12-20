@@ -29,7 +29,7 @@ describe("Informational cookie notice and immediate Yandex tracking", () => {
     expect(hasCookieConsent()).toBe(true);
   });
 
-  it("initializes Metrika 109783521 immediately with the original settings", () => {
+  const runMetrikaBootstrap = (hostname: string) => {
     const html = readFileSync("index.html", "utf8");
     const bootstrap = html.match(/<!-- Yandex\.Metrika counter -->\s*<script[^>]*>([\s\S]*?)<\/script>/)?.[1];
     if (!bootstrap) throw new Error("Metrika bootstrap is missing");
@@ -37,16 +37,35 @@ describe("Informational cookie notice and immediate Yandex tracking", () => {
     document.head.appendChild(anchor);
     const ym = vi.fn();
     window.ym = ym;
-    new Function("window", "document", "location", "ym", bootstrap)(window, document, window.location, ym);
-    expect(localStorage.getItem("cookie_consent")).toBeNull();
-    expect(ym).toHaveBeenCalledExactlyOnceWith(109783521, "init", {
-      ssr: true, webvisor: true, clickmap: true, ecommerce: "dataLayer",
-      referrer: document.referrer, url: location.href,
-      accurateTrackBounce: true, trackLinks: true,
-    });
-    expect(document.querySelectorAll('script[src*="mc.yandex.ru"]')).toHaveLength(1);
+    const location = { hostname, href: `https://${hostname}/` };
+    new Function("window", "document", "location", "ym", bootstrap)(window, document, location, ym);
+    const scripts = document.querySelectorAll('script[src*="mc.yandex.ru"]').length;
     anchor.remove();
-  });
+    return { ym, scripts, location };
+  };
+
+  it.each(["vasyaifin.ru", "www.vasyaifin.ru"])(
+    "initializes Metrika 109783521 immediately with the original settings on %s",
+    (hostname) => {
+      const { ym, scripts, location } = runMetrikaBootstrap(hostname);
+      expect(localStorage.getItem("cookie_consent")).toBeNull();
+      expect(ym).toHaveBeenCalledExactlyOnceWith(109783521, "init", {
+        ssr: true, webvisor: true, clickmap: true, ecommerce: "dataLayer",
+        referrer: document.referrer, url: location.href,
+        accurateTrackBounce: true, trackLinks: true,
+      });
+      expect(scripts).toBe(1);
+    },
+  );
+
+  it.each(["localhost", "id-preview--x.lovable.app", "x.lovableproject.com", "evil-vasyaifin.ru"])(
+    "does not load or call Metrika on %s",
+    (hostname) => {
+      const { ym, scripts } = runMetrikaBootstrap(hostname);
+      expect(ym).not.toHaveBeenCalled();
+      expect(scripts).toBe(0);
+    },
+  );
 
   it.each([
     [trackFizfinCart, "fizfin_cart"],

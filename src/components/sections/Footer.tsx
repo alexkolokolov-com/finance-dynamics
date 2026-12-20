@@ -1,30 +1,30 @@
 import { LogoMark } from "@/components/LogoMark";
 
 const services = [
-  { href: "/consultations", label: "Консультации" },
-  { href: "/landing", label: "Сопровождение «Профит»" },
-  { href: "/profit", label: "Курс «Профит»" },
-  { href: "/corporate", label: "Для компаний" },
-  { href: "/lectures", label: "Лекции" },
-  { href: "/decisions", label: "Бизнес-решения" },
-  { href: "/conference", label: "Конференция" },
+  { href: "/consultations/", label: "Консультации" },
+  { href: "/landing/", label: "Сопровождение «Профит»" },
+  { href: "/profit/", label: "Курс «Профит»" },
+  { href: "/corporate/", label: "Для компаний" },
+  { href: "/lectures/", label: "Лекции" },
+  { href: "/decisions/", label: "Бизнес-решения" },
+  { href: "/conference/", label: "Конференция" },
 ];
 
 const materials = [
-  { href: "/cashback", label: "Кэшбэк-гайд" },
-  { href: "/checklist", label: "Чек-лист" },
-  { href: "/calculator", label: "Калькулятор" },
-  { href: "/reviews", label: "Отзывы" },
+  { href: "/cashback/", label: "Кэшбэк-гайд" },
+  { href: "/checklist/", label: "Чек-лист" },
+  { href: "/calculator/", label: "Калькулятор" },
+  { href: "/reviews/", label: "Отзывы" },
 ];
 
 const articles = [
-  { href: "/blog", label: "Блог" },
-  { href: "/financial-plan", label: "Личный финансовый план" },
-  { href: "/financial-horizon", label: "Финансовый горизонт" },
-  { href: "/longevity", label: "Финансовое долголетие" },
-  { href: "/crisis-decisions", label: "Решения в кризис" },
-  { href: "/budget-methods", label: "Способы вести бюджет" },
-  { href: "/gears", label: "Шестерёнки финансов" },
+  { href: "/blog/", label: "Блог" },
+  { href: "/financial-plan/", label: "Личный финансовый план" },
+  { href: "/financial-horizon/", label: "Финансовый горизонт" },
+  { href: "/longevity/", label: "Финансовое долголетие" },
+  { href: "/crisis-decisions/", label: "Решения в кризис" },
+  { href: "/budget-methods/", label: "Способы вести бюджет" },
+  { href: "/gears/", label: "Шестерёнки финансов" },
 ];
 
 const linkCls = "hover:text-accent transition";
@@ -91,18 +91,18 @@ export const Footer = () => (
         <div>ИНН&nbsp;5040197296</div>
         <div>ОГРН&nbsp;1255000069213</div>
         <a
-          href="/privacy"
+          href="/privacy/"
           className={linkCls}
         >
           Политика обработки персональных&nbsp;данных
         </a>
-        <a href="/oferta" className={linkCls}>
+        <a href="/oferta/" className={linkCls}>
           Оферта
         </a>
-        <a href="/consent" className={linkCls}>
+        <a href="/consent/" className={linkCls}>
           Согласие на обработку персональных&nbsp;данных
         </a>
-        <a href="/consent-ads" className={linkCls}>
+        <a href="/consent-ads/" className={linkCls}>
           Согласие на рекламную&nbsp;рассылку
         </a>
       </div>

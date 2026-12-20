@@ -14,12 +14,12 @@ export type HeaderNavLink = {
 // Единое глобальное меню сайта. pageNav, если передан, всегда выводится
 // отдельным вторым уровнем и не заменяет основные ссылки.
 export const globalNav: HeaderNavLink[] = [
-  { href: "/consultations", label: "Консультации" },
-  { href: "/profit", label: "Сопровождение" },
-  { href: "/corporate", label: "Для компаний" },
-  { href: "/cashback", label: "Кэшбэк-гайд" },
-  { href: "/blog", label: "Блог" },
-  { href: "/reviews", label: "Отзывы" },
+  { href: "/consultations/", label: "Консультации" },
+  { href: "/profit/", label: "Сопровождение" },
+  { href: "/corporate/", label: "Для компаний" },
+  { href: "/cashback/", label: "Кэшбэк-гайд" },
+  { href: "/blog/", label: "Блог" },
+  { href: "/reviews/", label: "Отзывы" },
 ];
 
 export const SiteHeader = ({ pageNav }: { pageNav?: HeaderNavLink[] }) => {

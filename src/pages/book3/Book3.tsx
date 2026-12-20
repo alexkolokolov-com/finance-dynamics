@@ -89,8 +89,8 @@ export default function Book3() {
             <div className="tc"><div className="big pg"><img src={pgLogo} width="52" height="52" alt="P&G" /></div><div className="cap">Ex-директор по&nbsp;продажам</div></div>
             <div className="tc"><div className="big"><span data-count="1500">1 500</span>+</div><div className="cap">Личных бюджетов разобрано</div></div>
             <div className="tc"><div className="big"><span data-count="13000">13 000</span></div><div className="cap">Читателей канала</div></div>
-            <div className="tc"><div className="big"><span data-count="14">14</span><em>лет</em></div><div className="cap">Корпоративной карьеры</div></div>
-            <div className="tc"><div className="big"><span data-count="6">6</span><em>млрд ₽</em></div><div className="cap">Бюджет в&nbsp;управлении</div></div>
+            <div className="tc"><div className="big"><span data-count="14">14</span><span className="sr-only">&nbsp;</span><em>лет</em></div><div className="cap">Корпоративной карьеры</div></div>
+            <div className="tc"><div className="big"><span data-count="6">6</span><span className="sr-only">&nbsp;</span><em>млрд ₽</em></div><div className="cap">Бюджет в&nbsp;управлении</div></div>
           </div>
         </div>
       </section>

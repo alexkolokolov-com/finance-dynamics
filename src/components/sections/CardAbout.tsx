@@ -279,9 +279,12 @@ export const CardAbout = ({
                     <div className={`font-serif-display font-semibold leading-none text-accent ${isDeck ? "text-3xl lg:text-4xl" : "text-4xl lg:text-5xl"}`}>
                       {f.value}
                       {f.unit && (
+                        <>
+                        <span className="sr-only">&nbsp;</span>
                         <span className="font-serif-display italic font-normal text-foreground text-xl lg:text-2xl ml-1">
                           {f.unit}
                         </span>
+                        </>
                       )}
                     </div>
                     <div className="font-mono text-[10px] uppercase tracking-widest text-muted-foreground mt-3 leading-snug">

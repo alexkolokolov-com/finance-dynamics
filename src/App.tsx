@@ -14,6 +14,16 @@ import BudgetMethods from "./pages/BudgetMethods.tsx";
 import Blog from "./pages/Blog.tsx";
 import CrisisDecisions from "./pages/CrisisDecisions.tsx";
 import FinancialPlan from "./pages/FinancialPlan.tsx";
+import EnvelopesOrExcel from "./pages/EnvelopesOrExcel.tsx";
+import CashbackCardChoice from "./pages/CashbackCardChoice.tsx";
+import AnnualFinancialPlan from "./pages/AnnualFinancialPlan.tsx";
+import InvestingAfterReserve from "./pages/InvestingAfterReserve.tsx";
+import MoneyTalkBeforeLivingTogether from "./pages/MoneyTalkBeforeLivingTogether.tsx";
+import FamilyCrisisDecisions from "./pages/FamilyCrisisDecisions.tsx";
+import SavingForChild from "./pages/SavingForChild.tsx";
+import PreschoolMoneySkills from "./pages/PreschoolMoneySkills.tsx";
+import OnlineFinanceCourseChecklist from "./pages/OnlineFinanceCourseChecklist.tsx";
+import PersonalFinancialConsultant from "./pages/PersonalFinancialConsultant.tsx";
 import PersonalFinanceCourse from "./pages/PersonalFinanceCourse.tsx";
 import EmployeeFinancialLiteracy from "./pages/EmployeeFinancialLiteracy.tsx";
 import ChooseBudgetMethod from "./pages/ChooseBudgetMethod.tsx";
@@ -73,6 +83,16 @@ const App = () => (
           <Route path="/blog" element={<Blog />} />
           <Route path="/crisis-decisions" element={<CrisisDecisions />} />
           <Route path="/financial-plan" element={<FinancialPlan />} />
+          <Route path="/envelopes-or-excel" element={<EnvelopesOrExcel />} />
+          <Route path="/cashback-card-choice" element={<CashbackCardChoice />} />
+          <Route path="/annual-financial-plan" element={<AnnualFinancialPlan />} />
+          <Route path="/investing-after-reserve" element={<InvestingAfterReserve />} />
+          <Route path="/money-talk-before-living-together" element={<MoneyTalkBeforeLivingTogether />} />
+          <Route path="/family-crisis-decisions" element={<FamilyCrisisDecisions />} />
+          <Route path="/saving-for-child" element={<SavingForChild />} />
+          <Route path="/preschool-money-skills" element={<PreschoolMoneySkills />} />
+          <Route path="/online-finance-course-checklist" element={<OnlineFinanceCourseChecklist />} />
+          <Route path="/personal-financial-consultant" element={<PersonalFinancialConsultant />} />
           <Route path="/personal-finance-course" element={<PersonalFinanceCourse />} />
           <Route path="/employee-financial-literacy" element={<EmployeeFinancialLiteracy />} />
           <Route path="/choose-budget-method" element={<ChooseBudgetMethod />} />

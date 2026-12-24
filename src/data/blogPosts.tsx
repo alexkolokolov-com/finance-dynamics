@@ -1,3 +1,13 @@
+import EnvelopesOrExcelCover from "@/assets/envelopes-or-excel.asset.json";
+import CashbackCardChoiceCover from "@/assets/cashback-card-choice.asset.json";
+import AnnualFinancialPlanCover from "@/assets/annual-financial-plan.asset.json";
+import InvestingAfterReserveCover from "@/assets/investing-after-reserve.asset.json";
+import MoneyTalkBeforeLivingTogetherCover from "@/assets/money-talk-before-living-together.asset.json";
+import FamilyCrisisDecisionsCover from "@/assets/family-crisis-decisions.asset.json";
+import SavingForChildCover from "@/assets/saving-for-child.asset.json";
+import PreschoolMoneySkillsCover from "@/assets/preschool-money-skills.asset.json";
+import OnlineFinanceCourseChecklistCover from "@/assets/online-finance-course-checklist.asset.json";
+import PersonalFinancialConsultantCover from "@/assets/personal-financial-consultant.asset.json";
 import PersonalFinanceCourseCover from "@/assets/personal-finance-course.asset.json";
 import EmployeeFinancialLiteracyCover from "@/assets/employee-financial-literacy.asset.json";
 import ChooseBudgetMethodCover from "@/assets/choose-budget-method.asset.json";
@@ -107,6 +117,86 @@ const horizonIllustration = (
 );
 
 export const blogPosts: BlogPost[] = [
+  {
+    tag: "лонгрид",
+    title: nbsp("Метод конвертов или Excel: что выбрать для семейного бюджета"),
+    text: nbsp("Как совместить план в таблице и счета-конверты, чтобы видеть будущие траты и контролировать покупки"),
+    cta: "Читать статью",
+    href: "/envelopes-or-excel/",
+    illustration: <img src={EnvelopesOrExcelCover.url} alt="Конверты с монетами и ноутбук с таблицей бюджета" loading="lazy" width={1600} height={912} className="w-full h-auto rounded-lg" />,
+  },
+  {
+    tag: "лонгрид",
+    title: nbsp("Какую карту с кэшбэком выбрать под продукты и маркетплейсы"),
+    text: nbsp("Начните со своих расходов, проверьте условия текущего банка и соберите понятное правило оплаты"),
+    cta: "Читать статью",
+    href: "/cashback-card-choice/",
+    illustration: <img src={CashbackCardChoiceCover.url} alt="Банковские карты рядом с продуктами, посылкой и монетами" loading="lazy" width={1600} height={912} className="w-full h-auto rounded-lg" />,
+  },
+  {
+    tag: "лонгрид",
+    title: nbsp("Финансовый план на год: как составить и не бросить через месяц"),
+    text: nbsp("События ближайших месяцев, план дохода и регулярная сверка помогут смотреть вперёд"),
+    cta: "Читать статью",
+    href: "/annual-financial-plan/",
+    illustration: <img src={AnnualFinancialPlanCover.url} alt="Календарь рядом с конвертами, монетами и чемоданом" loading="lazy" width={1600} height={912} className="w-full h-auto rounded-lg" />,
+  },
+  {
+    tag: "лонгрид",
+    title: nbsp("Подушка есть – с чего начать инвестировать и сколько вкладывать"),
+    text: nbsp("Разделите деньги по целям и срокам, прежде чем выбирать инвестиционные инструменты"),
+    cta: "Читать статью",
+    href: "/investing-after-reserve/",
+    illustration: <img src={InvestingAfterReserveCover.url} alt="Рука распределяет монеты между тремя отдельными стопками, рядом конверт и ключ" loading="lazy" width={1600} height={912} className="w-full h-auto rounded-lg" />,
+  },
+  {
+    tag: "лонгрид",
+    title: nbsp("Какие вопросы про деньги обсудить с партнёром до совместной жизни"),
+    text: nbsp("Прошлое, настоящее, будущее и риски: как сравнить ответы и договориться без спора о том, кто прав"),
+    cta: "Читать статью",
+    href: "/money-talk-before-living-together/",
+    illustration: <img src={MoneyTalkBeforeLivingTogetherCover.url} alt="Пара обсуждает деньги за столом с блокнотами, монетами и конвертами" loading="lazy" width={1600} height={912} className="w-full h-auto rounded-lg" />,
+  },
+  {
+    tag: "лонгрид",
+    title: nbsp("Финансовые решения в кризис: порядок действий для семьи"),
+    text: nbsp("Выпишите нерешённые вопросы, сравните цену ошибки и разбирайте их по очереди"),
+    cta: "Читать статью",
+    href: "/family-crisis-decisions/",
+    illustration: <img src={FamilyCrisisDecisionsCover.url} alt="Рука выстраивает разбросанные конверты и монеты в очередь рядом с блокнотом" loading="lazy" width={1600} height={912} className="w-full h-auto rounded-lg" />,
+  },
+  {
+    tag: "лонгрид",
+    title: nbsp("Как накопить на ребёнка: сколько откладывать и где хранить деньги"),
+    text: nbsp("Определите цель и срок, рассчитайте взнос и отделите детские накопления от повседневных денег"),
+    cta: "Читать статью",
+    href: "/saving-for-child/",
+    illustration: <img src={SavingForChildCover.url} alt="Рука кладёт монету в отдельную банку рядом с учебной книгой и ключом" loading="lazy" width={1600} height={912} className="w-full h-auto rounded-lg" />,
+  },
+  {
+    tag: "лонгрид",
+    title: nbsp("Финансовая грамотность для дошкольников: с чего начать"),
+    text: nbsp("Регулярные карманные деньги и простые ответы на вопросы дают ребёнку опыт обращения с деньгами"),
+    cta: "Читать статью",
+    href: "/preschool-money-skills/",
+    illustration: <img src={PreschoolMoneySkillsCover.url} alt="Ребёнок кладёт монеты в копилку, мама передаёт ему конверт" loading="lazy" width={1600} height={912} className="w-full h-auto rounded-lg" />,
+  },
+  {
+    tag: "лонгрид",
+    title: nbsp("Онлайн-курсы по финансовой грамотности: что проверить до оплаты"),
+    text: nbsp("Ваша задача, практика с обратной связью и время на обучение важнее количества уроков"),
+    cta: "Читать статью",
+    href: "/online-finance-course-checklist/",
+    illustration: <img src={OnlineFinanceCourseChecklistCover.url} alt="Ноутбук с видеосвязью рядом с открытой книгой, монетами и конвертами" loading="lazy" width={1600} height={912} className="w-full h-auto rounded-lg" />,
+  },
+  {
+    tag: "лонгрид",
+    title: nbsp("Личный финансовый консультант: что он делает и когда нужен"),
+    text: nbsp("Как подготовиться к встрече, что происходит на разборе и как применять полученный план"),
+    cta: "Читать статью",
+    href: "/personal-financial-consultant/",
+    illustration: <img src={PersonalFinancialConsultantCover.url} alt="Женщина обсуждает план с консультантом за столом с монетами и конвертами" loading="lazy" width={1600} height={912} className="w-full h-auto rounded-lg" />,
+  },
   {
     tag: "лонгрид",
     title: nbsp("Курс по личным финансам для тех, кто не разбирается в инвестициях"),

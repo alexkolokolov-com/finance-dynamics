@@ -14,6 +14,12 @@ import BudgetMethods from "./pages/BudgetMethods.tsx";
 import Blog from "./pages/Blog.tsx";
 import CrisisDecisions from "./pages/CrisisDecisions.tsx";
 import FinancialPlan from "./pages/FinancialPlan.tsx";
+import PersonalFinanceCourse from "./pages/PersonalFinanceCourse.tsx";
+import EmployeeFinancialLiteracy from "./pages/EmployeeFinancialLiteracy.tsx";
+import ChooseBudgetMethod from "./pages/ChooseBudgetMethod.tsx";
+import IndependentFinancialConsultant from "./pages/IndependentFinancialConsultant.tsx";
+import BudgetYourselfOrConsultant from "./pages/BudgetYourselfOrConsultant.tsx";
+import FinanceMentorProgram from "./pages/FinanceMentorProgram.tsx";
 import FamilyBudgetReview from "./pages/FamilyBudgetReview.tsx";
 import FinancialLiteracyCourse from "./pages/FinancialLiteracyCourse.tsx";
 import FinancialHorizon from "./pages/FinancialHorizon.tsx";
@@ -67,6 +73,12 @@ const App = () => (
           <Route path="/blog" element={<Blog />} />
           <Route path="/crisis-decisions" element={<CrisisDecisions />} />
           <Route path="/financial-plan" element={<FinancialPlan />} />
+          <Route path="/personal-finance-course" element={<PersonalFinanceCourse />} />
+          <Route path="/employee-financial-literacy" element={<EmployeeFinancialLiteracy />} />
+          <Route path="/choose-budget-method" element={<ChooseBudgetMethod />} />
+          <Route path="/independent-financial-consultant" element={<IndependentFinancialConsultant />} />
+          <Route path="/budget-yourself-or-consultant" element={<BudgetYourselfOrConsultant />} />
+          <Route path="/finance-mentor-program" element={<FinanceMentorProgram />} />
           <Route path="/family-budget-review" element={<FamilyBudgetReview />} />
           <Route path="/financial-literacy-course" element={<FinancialLiteracyCourse />} />
           <Route path="/financial-horizon" element={<FinancialHorizon />} />

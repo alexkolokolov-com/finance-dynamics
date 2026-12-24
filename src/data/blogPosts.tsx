@@ -1,3 +1,9 @@
+import PersonalFinanceCourseCover from "@/assets/personal-finance-course.asset.json";
+import EmployeeFinancialLiteracyCover from "@/assets/employee-financial-literacy.asset.json";
+import ChooseBudgetMethodCover from "@/assets/choose-budget-method.asset.json";
+import IndependentFinancialConsultantCover from "@/assets/independent-financial-consultant.asset.json";
+import BudgetYourselfOrConsultantCover from "@/assets/budget-yourself-or-consultant.asset.json";
+import FinanceMentorProgramCover from "@/assets/finance-mentor-program.asset.json";
 import krizisCover from "@/assets/krizis-hero.jpg";
 import longevityCover from "@/assets/longevity-hero.jpg";
 import horizonCover from "@/assets/horizon-hero.jpg";
@@ -101,6 +107,54 @@ const horizonIllustration = (
 );
 
 export const blogPosts: BlogPost[] = [
+  {
+    tag: "лонгрид",
+    title: nbsp("Курс по личным финансам для тех, кто не разбирается в инвестициях"),
+    text: nbsp("Что выбрать в начале: бюджет и подушку, практику на своих цифрах и возможность задать вопрос. Как отличить обучение от рекламы."),
+    cta: "Читать статью",
+    href: "/personal-finance-course/",
+    illustration: <img src={PersonalFinanceCourseCover.url} alt="Женщина изучает бюджет: рядом блокнот, банка с монетами и закрытая книга об инвестициях" loading="lazy" width={1600} height={912} className="w-full h-auto rounded-lg" />,
+  },
+  {
+    tag: "лонгрид",
+    title: nbsp("Как выбрать программу финансовой грамотности для сотрудников"),
+    text: nbsp("Чем лекция отличается от программы, как проверить специалиста и что измерять после обучения сотрудников."),
+    cta: "Читать статью",
+    href: "/employee-financial-literacy/",
+    illustration: <img src={EmployeeFinancialLiteracyCover.url} alt="Двое коллег на практикуме разбирают свои бюджеты: на столе блокноты, монеты и конверты" loading="lazy" width={1600} height={912} className="w-full h-auto rounded-lg" />,
+  },
+  {
+    tag: "лонгрид",
+    title: nbsp("Какой способ вести семейный бюджет выбрать под свою ситуацию"),
+    text: nbsp("Финансовый чекап, конверты, 50/30/20 или денежный поток: выбираем под доход, долги и привычки пары."),
+    cta: "Читать статью",
+    href: "/choose-budget-method/",
+    illustration: <img src={ChooseBudgetMethodCover.url} alt="Рука выбирает конверт с монетами: рядом другие конверты, блокнот и банковская карта" loading="lazy" width={1600} height={912} className="w-full h-auto rounded-lg" />,
+  },
+  {
+    tag: "лонгрид",
+    title: nbsp("Как найти финансового консультанта, который не навязывает продукты"),
+    text: nbsp("Как отличить консультанта от продавца: модель оплаты, вопросы на первой встрече и результат в виде понятного плана."),
+    cta: "Читать статью",
+    href: "/independent-financial-consultant/",
+    illustration: <img src={IndependentFinancialConsultantCover.url} alt="Консультант показывает клиентке план в блокноте: на столе монеты и конверты" loading="lazy" width={1600} height={912} className="w-full h-auto rounded-lg" />,
+  },
+  {
+    tag: "лонгрид",
+    title: nbsp("Нужен ли финансовый консультант, или с бюджетом справиться самому"),
+    text: nbsp("Когда можно разобраться самому, когда стоит показать бюджет специалисту и что сделать уже в этом месяце."),
+    cta: "Читать статью",
+    href: "/budget-yourself-or-consultant/",
+    illustration: <img src={BudgetYourselfOrConsultantCover.url} alt="Мужчина разбирает бюджет с блокнотом, монетами и конвертами: рядом свободный стул для консультанта" loading="lazy" width={1600} height={912} className="w-full h-auto rounded-lg" />,
+  },
+  {
+    tag: "лонгрид",
+    title: nbsp("Программа с наставником по финансам: как проверить, что он есть"),
+    text: nbsp("Чем наставник отличается от чата поддержки, какие бывают форматы обратной связи и что спросить до оплаты."),
+    cta: "Читать статью",
+    href: "/finance-mentor-program/",
+    illustration: <img src={FinanceMentorProgramCover.url} alt="Женщина обсуждает свой бюджет с наставником по видеосвязи: перед ней блокнот, монеты и конверты" loading="lazy" width={1600} height={912} className="w-full h-auto rounded-lg" />,
+  },
   {
     tag: "лонгрид",
     title: nbsp("Разбор семейного бюджета с экспертом: как проходит и что даёт"),

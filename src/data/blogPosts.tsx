@@ -3,6 +3,8 @@ import longevityCover from "@/assets/longevity-hero.jpg";
 import horizonCover from "@/assets/horizon-hero.jpg";
 import gearsCover from "@/assets/gears-hero.jpg";
 import planCover from "@/assets/plan-hero.jpg";
+import courseCover from "@/assets/financial-literacy-hero.asset.json";
+import { nbsp } from "@/lib/nbsp";
 
 export type BlogPost = {
   tag: string;
@@ -98,6 +100,14 @@ const horizonIllustration = (
 );
 
 export const blogPosts: BlogPost[] = [
+  {
+    tag: "лонгрид",
+    title: nbsp("Курс обучения финансовой грамотности: 5 ситуаций, когда он нужен"),
+    text: nbsp("Бросаете бюджет, живёте в ноль, хотите разобраться в инвестициях, накопились долги или тревожитесь из-за денег. Как выбрать обучение под свою задачу."),
+    cta: "Читать статью",
+    href: "/financial-literacy-course/",
+    illustration: <img src={courseCover.url} alt="Женщина распределяет монеты по конвертам рядом с блокнотом для бюджета" loading="lazy" width={1600} height={912} className="w-full h-auto rounded-lg" />,
+  },
   {
     tag: "лонгрид + таймлайн",
     title: "Финансовое долголетие: три половины одной жизни",

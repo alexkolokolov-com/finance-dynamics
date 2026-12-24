@@ -12,6 +12,10 @@ import { ArticleToc } from "./ArticleToc";
 export const ArticlePage = ({
   title,
   description,
+  published,
+  modified,
+  image,
+  imageAlt,
   toc = true,
   children,
 }: {
@@ -19,10 +23,15 @@ export const ArticlePage = ({
   title: string;
   /** Описание страницы для поиска и соцсетей */
   description?: string;
+  published?: string;
+  modified?: string;
+  image?: string;
+  imageAlt?: string;
   toc?: boolean;
   children: ReactNode;
 }) => {
-  usePageMeta({ title, description });
+  const absoluteImage = image?.startsWith("/") ? `https://vasyaifin.ru${image}` : image;
+  usePageMeta({ title, description, image: absoluteImage, imageAlt });
 
   // Разметка статьи для поисковиков и AI-ассистентов
   useEffect(() => {
@@ -34,14 +43,17 @@ export const ArticlePage = ({
       "@type": "Article",
       headline: title,
       description,
+      ...(published ? { datePublished: published } : {}),
+      ...(modified ? { dateModified: modified } : {}),
+      ...(absoluteImage ? { image: absoluteImage } : {}),
       inLanguage: "ru-RU",
       mainEntityOfPage: `https://vasyaifin.ru${window.location.pathname}`,
-      author: { "@type": "Person", name: "Василий Мещеряков" },
+      author: { "@type": "Person", name: "Василий Мещеряков", url: "https://vasyaifin.ru/", sameAs: ["https://t.me/Vasily_Mescheryakov"] },
       publisher: { "@type": "Organization", name: "Вася и финансы", url: "https://vasyaifin.ru/" },
     });
     document.head.appendChild(script);
     return () => script.remove();
-  }, [title, description]);
+  }, [title, description, published, modified, absoluteImage]);
 
   return (
     <main className="bg-background text-foreground">

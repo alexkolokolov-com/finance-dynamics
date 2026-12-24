@@ -3,6 +3,7 @@ import longevityCover from "@/assets/longevity-hero.jpg";
 import horizonCover from "@/assets/horizon-hero.jpg";
 import gearsCover from "@/assets/gears-hero.jpg";
 import planCover from "@/assets/plan-hero.jpg";
+import familyBudgetCover from "@/assets/family-budget-hero.asset.json";
 import courseCover from "@/assets/financial-literacy-hero.asset.json";
 import { nbsp } from "@/lib/nbsp";
 
@@ -100,6 +101,14 @@ const horizonIllustration = (
 );
 
 export const blogPosts: BlogPost[] = [
+  {
+    tag: "лонгрид",
+    title: nbsp("Разбор семейного бюджета с экспертом: как проходит и что даёт"),
+    text: nbsp("Как подготовиться к встрече, увидеть доходы, расходы, долги и цели целиком и выбрать систему учёта, которую не захочется бросить."),
+    cta: "Читать статью",
+    href: "/family-budget-review/",
+    illustration: <img src={familyBudgetCover.url} alt="Пара обсуждает семейный бюджет с консультантом: на столе монеты, конверты и блокнот" loading="lazy" width={1600} height={912} className="w-full h-auto rounded-lg" />,
+  },
   {
     tag: "лонгрид",
     title: nbsp("Курс обучения финансовой грамотности: 5 ситуаций, когда он нужен"),
